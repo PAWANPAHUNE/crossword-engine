@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Overprint: a news crossword that learns</title>
+<meta name="description" content="Play three crosswords made from one day's news, then see how three artificial readers did and how the maker learned from them.">
+<link rel="icon" href="icon.svg">
+<link rel="preload" href="fonts/schibsted-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script src="theme.js"></script>
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="brand" href="#/play"><svg viewBox="0 0 32 28" aria-hidden="true"><circle class="c" cx="11" cy="10" r="8.5"/><circle class="m" cx="21" cy="10" r="8.5"/><circle class="y" cx="16" cy="18" r="8.5"/></svg>Overprint</a>
+  <nav aria-label="Main">
+    <a href="#/play">Play</a>
+    <a href="#/watch">Watch</a>
+    <a href="#/learning">Learning</a>
+    <a href="#/how">How<span class="wide"> it works</span></a>
+    <a href="#/live">Live</a>
+  </nav>
+  <button class="theme" type="button"></button>
+</header>
+<p class="sample" hidden>Sample data: <span class="wide">the news, clues, scores and lessons on this site are </span>made up</p>
+<main id="main" tabindex="-1">
+  <div class="page"><h1>Loading the puzzles</h1>
+  <p>If this stays here, the page was opened as a file. Start the local server with <code>python3 -m engine serve</code> and open the address it prints.</p></div>
+</main>
+<footer class="foot">
+  <p>News from The New Indian Express and Cinema Express. Clues link to the original articles. The readers are artificial.</p>
+</footer>
+<div id="tip" role="status" hidden></div>
+</body>
+</html>

@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "round-1",
+ "news_date": "2026-12-21",
+ "grid": [
+  "#######T#",
+  "SERVE##E#",
+  "#X###GOAL",
+  "#P####V#Y",
+  "#O####E#R",
+  "#RUNNER#I",
+  "#T##E#S#C",
+  "####T###S",
+  "#########"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "direction": "down",
+   "row": 1,
+   "col": 8,
+   "answer": "TEA",
+   "clue": "Leaves now sold by online bids",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Tea auction moves online",
+    "url": "https://example.com/sample/tea-auction-moves-online",
+    "published_date": "2026-12-21"
+   }
+  },
+  {
+   "id": "2A",
+   "direction": "across",
+   "row": 2,
+   "col": 1,
+   "answer": "SERVE",
+   "clue": "Tennis stroke a qualifier rebuilt over the winter",
+   "topic": "sports",
+   "source": {
+    "title": "New serve takes qualifier into the quarterfinals",
+    "url": "https://example.com/sample/new-serve-takes-qualifier-into-the-quarterfinals",
+    "published_date": "2026-12-21"
+   }
+  },
+  {
+   "id": "3D",
+   "direction": "down",
+   "row": 2,
+   "col": 2,
+   "answer": "EXPORT",
+   "clue": "Selling abroad; for spices it grew again",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Spice export rises for fifth month",
+    "url": "https://example.com/sample/spice-export-rises-for-fifth-month",
+    "published_date": "2026-12-21"
+   }
+  },
+  {
+   "id": "4A",
+   "direction": "across",
+   "row": 3,
+   "col": 6,
+   "answer": "GOAL",
+   "clue": "It came in added time and moved Harbour FC up",
+   "topic": "sports",
+   "source": {
+    "title": "Injury-time goal lifts Harbour FC off the bottom",
+    "url": "https://example.com/sample/injury-time-goal-lifts-harbour-fc-off-the-bottom",
+    "published_date": "2026-12-21"
+   }
+  },
+  {
+   "id": "5D",
+   "direction": "down",
+   "row": 3,
+   "col": 7,
+   "answer": "OVERS",
+   "clue": "Sets of six balls; rain left each side only twelve",
+   "topic": "sports",
+   "source": {
+    "title": "Match cut to twelve overs a side",
+    "url": "https://example.com/sample/match-cut-to-twelve-overs-a-side",
+    "published_date": "2026-12-21"
+   }
+  },
+  {
+   "id": "6D",
+   "direction": "down",
+   "row": 3,
+   "col": 9,
+   "answer": "LYRICS",
+   "clue": "An 82-year-old poet supplied them for a dance tune",
+   "topic": "entertainment",
+   "source": {
+    "title": "Poet, 82, writes lyrics for a dance hit",
+    "url": "https://example.com/sample/poet--82--writes-lyrics-for-a-dance-hit",
+    "published_date": "2026-12-21"
+   }
+  },
+  {
+   "id": "7A",
+   "direction": "across",
+   "row": 6,
+   "col": 2,
+   "answer": "RUNNER",
+   "clue": "He crossed a desert course in worn sandals",
+   "topic": "sports",
+   "source": {
+    "title": "Runner completes desert race in old sandals",
+    "url": "https://example.com/sample/runner-completes-desert-race-in-old-sandals",
+    "published_date": "2026-12-21"
+   }
+  },
+  {
+   "id": "8D",
+   "direction": "down",
+   "row": 6,
+   "col": 5,
+   "answer": "NET",
+   "clue": "A hole in this held up a cup final",
+   "topic": "sports",
+   "source": {
+    "title": "Broken net delays cup final",
+    "url": "https://example.com/sample/broken-net-delays-cup-final",
+    "published_date": "2026-12-21"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "5D",
+     "guess": "OVERS"
+    },
+    {
+     "word": "4A",
+     "guess": "GOAL"
+    },
+    {
+     "word": "7A",
+     "guess": "STUMPS"
+    },
+    {
+     "word": "6D",
+     "guess": "LYRICS"
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "8D",
+     "guess": ""
+    },
+    {
+     "word": "2A",
+     "guess": "SERVE"
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 4
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "6D",
+     "guess": "LYRICS"
+    },
+    {
+     "word": "5D",
+     "guess": "COACH"
+    },
+    {
+     "word": "4A",
+     "guess": "LOAN"
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": "EXPORT"
+    },
+    {
+     "word": "1D",
+     "guess": "TEA"
+    },
+    {
+     "word": "8D",
+     "guess": ""
+    },
+    {
+     "word": "2A",
+     "guess": "RELAY"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 3
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "3D",
+     "guess": "EXPORT"
+    },
+    {
+     "word": "5D",
+     "guess": "OVERS"
+    },
+    {
+     "word": "6D",
+     "guess": "STREAM"
+    },
+    {
+     "word": "4A",
+     "guess": "GOAL"
+    },
+    {
+     "word": "7A",
+     "guess": "RUNNER"
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    },
+    {
+     "word": "8D",
+     "guess": "NET"
+    },
+    {
+     "word": "2A",
+     "guess": "CAMEO"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  }
+ ]
+}

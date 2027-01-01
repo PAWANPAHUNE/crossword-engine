@@ -1,0 +1,244 @@
+{
+ "puzzle_id": "round-2",
+ "news_date": "2026-12-22",
+ "grid": [
+  "###KEEPER",
+  "######O#U",
+  "######S#P",
+  "SITAR#T#E",
+  "T##R##E#E",
+  "R#ACTOR##",
+  "E##H#####",
+  "A##E#####",
+  "METRO####"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "direction": "across",
+   "row": 1,
+   "col": 4,
+   "answer": "KEEPER",
+   "clue": "The one in gloves who stopped three spot kicks",
+   "topic": "sports",
+   "source": {
+    "title": "Keeper saves three penalties in cup shootout",
+    "url": "https://example.com/sample/keeper-saves-three-penalties-in-cup-shootout",
+    "published_date": "2026-12-22"
+   }
+  },
+  {
+   "id": "2D",
+   "direction": "down",
+   "row": 1,
+   "col": 7,
+   "answer": "POSTER",
+   "clue": "Painted film advert that fetched a record price",
+   "topic": "entertainment",
+   "source": {
+    "title": "Hand-painted poster sells for a record sum",
+    "url": "https://example.com/sample/hand-painted-poster-sells-for-a-record-sum",
+    "published_date": "2026-12-22"
+   }
+  },
+  {
+   "id": "3D",
+   "direction": "down",
+   "row": 1,
+   "col": 9,
+   "answer": "RUPEE",
+   "clue": "Currency that stopped sliding after three weeks",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Rupee steadies after three weak weeks",
+    "url": "https://example.com/sample/rupee-steadies-after-three-weak-weeks",
+    "published_date": "2026-12-22"
+   }
+  },
+  {
+   "id": "4A",
+   "direction": "across",
+   "row": 4,
+   "col": 1,
+   "answer": "SITAR",
+   "clue": "Long-necked string instrument taught on Sundays",
+   "topic": "entertainment",
+   "source": {
+    "title": "Sitar lessons fill town hall every Sunday",
+    "url": "https://example.com/sample/sitar-lessons-fill-town-hall-every-sunday",
+    "published_date": "2026-12-22"
+   }
+  },
+  {
+   "id": "4D",
+   "direction": "down",
+   "row": 4,
+   "col": 1,
+   "answer": "STREAM",
+   "clue": "Watch online, as millions did with a village drama",
+   "topic": "entertainment",
+   "source": {
+    "title": "Viewers stream village drama eight million times",
+    "url": "https://example.com/sample/viewers-stream-village-drama-eight-million-times",
+    "published_date": "2026-12-22"
+   }
+  },
+  {
+   "id": "5D",
+   "direction": "down",
+   "row": 4,
+   "col": 4,
+   "answer": "ARCHER",
+   "clue": "One point short of gold, bow in hand",
+   "topic": "sports",
+   "source": {
+    "title": "Archer misses gold by a single point",
+    "url": "https://example.com/sample/archer-misses-gold-by-a-single-point",
+    "published_date": "2026-12-22"
+   }
+  },
+  {
+   "id": "6A",
+   "direction": "across",
+   "row": 6,
+   "col": 3,
+   "answer": "ACTOR",
+   "clue": "Performer who learned to sign for a part",
+   "topic": "entertainment",
+   "source": {
+    "title": "Actor learns sign language for lead role",
+    "url": "https://example.com/sample/actor-learns-sign-language-for-lead-role",
+    "published_date": "2026-12-22"
+   }
+  },
+  {
+   "id": "7A",
+   "direction": "across",
+   "row": 9,
+   "col": 1,
+   "answer": "METRO",
+   "clue": "City railway that will now run at night",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Metro line adds night trains",
+    "url": "https://example.com/sample/metro-line-adds-night-trains",
+    "published_date": "2026-12-22"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "1A",
+     "guess": "KEEPER"
+    },
+    {
+     "word": "5D",
+     "guess": "ARCHER"
+    },
+    {
+     "word": "4D",
+     "guess": "STREAM"
+    },
+    {
+     "word": "3D",
+     "guess": "RUPEE"
+    },
+    {
+     "word": "6A",
+     "guess": "ACTOR"
+    },
+    {
+     "word": "4A",
+     "guess": "SITAR"
+    },
+    {
+     "word": "7A",
+     "guess": "METRO"
+    },
+    {
+     "word": "2D",
+     "guess": "TARIFF"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "4D",
+     "guess": "STREAM"
+    },
+    {
+     "word": "6A",
+     "guess": "DANCE"
+    },
+    {
+     "word": "1A",
+     "guess": "KEEPER"
+    },
+    {
+     "word": "3D",
+     "guess": "DERBY"
+    },
+    {
+     "word": "5D",
+     "guess": "PORTAL"
+    },
+    {
+     "word": "4A",
+     "guess": "RALLY"
+    },
+    {
+     "word": "2D",
+     "guess": "SINGER"
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 2
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "3D",
+     "guess": "RUPEE"
+    },
+    {
+     "word": "1A",
+     "guess": "KEEPER"
+    },
+    {
+     "word": "4D",
+     "guess": "STREAM"
+    },
+    {
+     "word": "5D",
+     "guess": "ARCHER"
+    },
+    {
+     "word": "6A",
+     "guess": "ACTOR"
+    },
+    {
+     "word": "7A",
+     "guess": "METRO"
+    },
+    {
+     "word": "4A",
+     "guess": "RALLY"
+    },
+    {
+     "word": "2D",
+     "guess": "POSTER"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  }
+ ]
+}

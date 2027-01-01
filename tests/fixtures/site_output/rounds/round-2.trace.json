@@ -1,0 +1,356 @@
+{
+ "id": "round-2",
+ "news_date": "2026-12-22",
+ "creator_version": 1,
+ "candidates_considered": 41,
+ "rejected": [
+  {
+   "answer": "GUITAR",
+   "reason": "evidence is not in the article"
+  },
+  {
+   "answer": "SAILOR",
+   "reason": "answer is not in the evidence"
+  },
+  {
+   "answer": "MERGER",
+   "reason": "evidence is not in the article"
+  },
+  {
+   "answer": "PITCH",
+   "reason": "answer is not in the evidence"
+  },
+  {
+   "answer": "LOAN",
+   "reason": "answer is not in the evidence"
+  },
+  {
+   "answer": "GOAL",
+   "reason": "the clue contains the answer"
+  },
+  {
+   "answer": "INNINGS",
+   "reason": "answer is not in the evidence"
+  },
+  {
+   "answer": "TRAILER",
+   "reason": "clue check: asks for a person, the answer is a place"
+  },
+  {
+   "answer": "OFFICE",
+   "reason": "clue check: the article says this happened last year"
+  },
+  {
+   "answer": "SENATE",
+   "reason": "clue check: asks for a person, the answer is a place"
+  },
+  {
+   "answer": "BUDGET",
+   "reason": "clue check: two readings are possible"
+  },
+  {
+   "answer": "LOAN",
+   "reason": "clue check: asks for a person, the answer is a place"
+  },
+  {
+   "answer": "LITHIUM",
+   "reason": "clue check: also fits another common word"
+  },
+  {
+   "answer": "ALBUM",
+   "reason": "clue check: asks for a person, the answer is a place"
+  },
+  {
+   "answer": "CAMEO",
+   "reason": "clue check: needs the article to make sense"
+  },
+  {
+   "answer": "CINEMA",
+   "reason": "clue check: needs the article to make sense"
+  },
+  {
+   "answer": "KEEPER",
+   "reason": "clue check: also fits another common word"
+  }
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "answer": "KEEPER",
+   "clue": "The one in gloves who stopped three spot kicks",
+   "style": "direct",
+   "in_headline": true,
+   "topic": "sports",
+   "predicted": {
+    "sports_fan": 0.8,
+    "entertainment_fan": 0.745,
+    "current_affairs_fan": 0.77
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "POSTER",
+   "clue": "Painted film advert that fetched a record price",
+   "style": "body",
+   "in_headline": true,
+   "topic": "entertainment",
+   "predicted": {
+    "sports_fan": 0.51,
+    "entertainment_fan": 0.651,
+    "current_affairs_fan": 0.577
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "RUPEE",
+   "clue": "Currency that stopped sliding after three weeks",
+   "style": "direct",
+   "in_headline": true,
+   "topic": "current_affairs",
+   "predicted": {
+    "sports_fan": 0.7,
+    "entertainment_fan": 0.728,
+    "current_affairs_fan": 0.827
+   }
+  },
+  {
+   "id": "4A",
+   "answer": "SITAR",
+   "clue": "Long-necked string instrument taught on Sundays",
+   "style": "body",
+   "in_headline": true,
+   "topic": "entertainment",
+   "predicted": {
+    "sports_fan": 0.515,
+    "entertainment_fan": 0.656,
+    "current_affairs_fan": 0.582
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "STREAM",
+   "clue": "Watch online, as millions did with a village drama",
+   "style": "direct",
+   "in_headline": true,
+   "topic": "entertainment",
+   "predicted": {
+    "sports_fan": 0.719,
+    "entertainment_fan": 0.821,
+    "current_affairs_fan": 0.77
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "ARCHER",
+   "clue": "One point short of gold, bow in hand",
+   "style": "headline",
+   "in_headline": true,
+   "topic": "sports",
+   "predicted": {
+    "sports_fan": 0.766,
+    "entertainment_fan": 0.705,
+    "current_affairs_fan": 0.732
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "ACTOR",
+   "clue": "Performer who learned to sign for a part",
+   "style": "headline",
+   "in_headline": true,
+   "topic": "entertainment",
+   "predicted": {
+    "sports_fan": 0.656,
+    "entertainment_fan": 0.774,
+    "current_affairs_fan": 0.714
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "METRO",
+   "clue": "City railway that will now run at night",
+   "style": "body",
+   "in_headline": true,
+   "topic": "current_affairs",
+   "predicted": {
+    "sports_fan": 0.515,
+    "entertainment_fan": 0.549,
+    "current_affairs_fan": 0.686
+   }
+  }
+ ],
+ "predicted_solves": {
+  "sports_fan": 5.18,
+  "entertainment_fan": 5.63,
+  "current_affairs_fan": 5.66
+ },
+ "turns": {
+  "sports_fan": [
+   {
+    "word": "1A",
+    "pattern_before": "_ _ _ _ _ _",
+    "guess": "KEEPER",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "5D",
+    "pattern_before": "_ _ _ _ _ _",
+    "guess": "ARCHER",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "4D",
+    "pattern_before": "_ _ _ _ _ _",
+    "guess": "STREAM",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "3D",
+    "pattern_before": "R _ _ _ _",
+    "guess": "RUPEE",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "6A",
+    "pattern_before": "_ C _ _ _",
+    "guess": "ACTOR",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "4A",
+    "pattern_before": "S _ _ A _",
+    "guess": "SITAR",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "7A",
+    "pattern_before": "M _ _ R _",
+    "guess": "METRO",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "2D",
+    "pattern_before": "P _ _ _ _ R",
+    "guess": "TARIFF",
+    "correct": false,
+    "miss_streak": 1
+   }
+  ],
+  "entertainment_fan": [
+   {
+    "word": "4D",
+    "pattern_before": "_ _ _ _ _ _",
+    "guess": "STREAM",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "6A",
+    "pattern_before": "_ _ _ _ _",
+    "guess": "DANCE",
+    "correct": false,
+    "miss_streak": 1
+   },
+   {
+    "word": "1A",
+    "pattern_before": "_ _ _ _ _ _",
+    "guess": "KEEPER",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "3D",
+    "pattern_before": "R _ _ _ _",
+    "guess": "DERBY",
+    "correct": false,
+    "miss_streak": 1
+   },
+   {
+    "word": "5D",
+    "pattern_before": "_ _ _ _ _ _",
+    "guess": "PORTAL",
+    "correct": false,
+    "miss_streak": 2
+   },
+   {
+    "word": "4A",
+    "pattern_before": "S _ _ _ _",
+    "guess": "RALLY",
+    "correct": false,
+    "miss_streak": 3
+   },
+   {
+    "word": "2D",
+    "pattern_before": "P _ _ _ _ _",
+    "guess": "SINGER",
+    "correct": false,
+    "miss_streak": 4
+   }
+  ],
+  "current_affairs_fan": [
+   {
+    "word": "3D",
+    "pattern_before": "_ _ _ _ _",
+    "guess": "RUPEE",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "1A",
+    "pattern_before": "_ _ _ _ _ R",
+    "guess": "KEEPER",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "4D",
+    "pattern_before": "_ _ _ _ _ _",
+    "guess": "STREAM",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "5D",
+    "pattern_before": "_ _ _ _ _ _",
+    "guess": "ARCHER",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "6A",
+    "pattern_before": "_ C _ _ _",
+    "guess": "ACTOR",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "7A",
+    "pattern_before": "M _ _ R _",
+    "guess": "METRO",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "4A",
+    "pattern_before": "S _ _ A _",
+    "guess": "RALLY",
+    "correct": false,
+    "miss_streak": 1
+   },
+   {
+    "word": "2D",
+    "pattern_before": "P _ _ _ _ R",
+    "guess": "POSTER",
+    "correct": true,
+    "miss_streak": 0
+   }
+  ]
+ }
+}

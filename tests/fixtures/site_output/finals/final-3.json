@@ -1,0 +1,236 @@
+{
+ "puzzle_id": "final-3",
+ "news_date": "2026-12-31",
+ "grid": [
+  "PORTAL###",
+  "#F#######",
+  "#F##ALBUM",
+  "#I##N####",
+  "#CABINET#",
+  "#E##M##I#",
+  "###SENATE",
+  "#######L#",
+  "###SEQUEL"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "direction": "across",
+   "row": 1,
+   "col": 1,
+   "answer": "PORTAL",
+   "clue": "Tax website that now speaks five more languages",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Tax portal adds five languages",
+    "url": "https://example.com/sample/tax-portal-adds-five-languages",
+    "published_date": "2026-12-31"
+   }
+  },
+  {
+   "id": "2D",
+   "direction": "down",
+   "row": 1,
+   "col": 2,
+   "answer": "OFFICE",
+   "clue": "Place for letters that will also handle money",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Post office to double as a bank branch",
+    "url": "https://example.com/sample/post-office-to-double-as-a-bank-branch",
+    "published_date": "2026-12-31"
+   }
+  },
+  {
+   "id": "3A",
+   "direction": "across",
+   "row": 3,
+   "col": 5,
+   "answer": "ALBUM",
+   "clue": "Eleven new songs arrived together at midnight",
+   "topic": "entertainment",
+   "source": {
+    "title": "Band drops surprise eleven-song album at midnight",
+    "url": "https://example.com/sample/band-drops-surprise-eleven-song-album-at-midnight",
+    "published_date": "2026-12-31"
+   }
+  },
+  {
+   "id": "3D",
+   "direction": "down",
+   "row": 3,
+   "col": 5,
+   "answer": "ANIME",
+   "clue": "Japanese animation that pulled in a record crowd",
+   "topic": "entertainment",
+   "source": {
+    "title": "Anime festival draws record crowd",
+    "url": "https://example.com/sample/anime-festival-draws-record-crowd",
+    "published_date": "2026-12-31"
+   }
+  },
+  {
+   "id": "4A",
+   "direction": "across",
+   "row": 5,
+   "col": 2,
+   "answer": "CABINET",
+   "clue": "Ministers' group that approved a coastal railway",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Cabinet clears plan for coastal rail",
+    "url": "https://example.com/sample/cabinet-clears-plan-for-coastal-rail",
+    "published_date": "2026-12-31"
+   }
+  },
+  {
+   "id": "5D",
+   "direction": "down",
+   "row": 5,
+   "col": 8,
+   "answer": "TITLE",
+   "clue": "What a 14-year-old chess player kept",
+   "topic": "sports",
+   "source": {
+    "title": "Chess prodigy, 14, defends national title",
+    "url": "https://example.com/sample/chess-prodigy--14--defends-national-title",
+    "published_date": "2026-12-31"
+   }
+  },
+  {
+   "id": "6A",
+   "direction": "across",
+   "row": 7,
+   "col": 4,
+   "answer": "SENATE",
+   "clue": "Campus body that backed free bus travel",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Student senate votes for a free bus pass",
+    "url": "https://example.com/sample/student-senate-votes-for-a-free-bus-pass",
+    "published_date": "2026-12-31"
+   }
+  },
+  {
+   "id": "7A",
+   "direction": "across",
+   "row": 9,
+   "col": 4,
+   "answer": "SEQUEL",
+   "clue": "Second film in a rainy-season comedy story",
+   "topic": "entertainment",
+   "source": {
+    "title": "Sequel to monsoon comedy begins filming",
+    "url": "https://example.com/sample/sequel-to-monsoon-comedy-begins-filming",
+    "published_date": "2026-12-31"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "4A",
+     "guess": "CABINET"
+    },
+    {
+     "word": "2D",
+     "guess": "OFFICE"
+    },
+    {
+     "word": "6A",
+     "guess": ""
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    },
+    {
+     "word": "5D",
+     "guess": "SERVE"
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 2
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "4A",
+     "guess": "CABINET"
+    },
+    {
+     "word": "3A",
+     "guess": "ALBUM"
+    },
+    {
+     "word": "2D",
+     "guess": "PORTAL"
+    },
+    {
+     "word": "6A",
+     "guess": "SENATE"
+    },
+    {
+     "word": "1A",
+     "guess": "EXPORT"
+    },
+    {
+     "word": "3D",
+     "guess": "ANIME"
+    },
+    {
+     "word": "7A",
+     "guess": "SEQUEL"
+    },
+    {
+     "word": "5D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "4A",
+     "guess": ""
+    },
+    {
+     "word": "2D",
+     "guess": "OFFICE"
+    },
+    {
+     "word": "6A",
+     "guess": "SENATE"
+    },
+    {
+     "word": "1A",
+     "guess": "PORTAL"
+    },
+    {
+     "word": "3A",
+     "guess": "ALBUM"
+    },
+    {
+     "word": "3D",
+     "guess": "MEDAL"
+    },
+    {
+     "word": "5D",
+     "guess": "RALLY"
+    },
+    {
+     "word": "7A",
+     "guess": "TICKET"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 4
+  }
+ ]
+}

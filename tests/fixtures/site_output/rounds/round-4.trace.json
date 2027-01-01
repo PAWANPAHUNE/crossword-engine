@@ -1,0 +1,363 @@
+{
+ "id": "round-4",
+ "news_date": "2026-12-24",
+ "creator_version": 3,
+ "candidates_considered": 41,
+ "rejected": [
+  {
+   "answer": "PATENT",
+   "reason": "answer is not in the evidence"
+  },
+  {
+   "answer": "TICKET",
+   "reason": "answer is not in the evidence"
+  },
+  {
+   "answer": "ENGINE",
+   "reason": "answer is not in the evidence"
+  },
+  {
+   "answer": "COACH",
+   "reason": "the clue contains the answer"
+  },
+  {
+   "answer": "LITHIUM",
+   "reason": "no usable clue"
+  },
+  {
+   "answer": "MEDAL",
+   "reason": "the clue contains the answer"
+  },
+  {
+   "answer": "NET",
+   "reason": "no usable clue"
+  },
+  {
+   "answer": "OVERS",
+   "reason": "clue check: needs the article to make sense"
+  },
+  {
+   "answer": "BRIDGE",
+   "reason": "clue check: asks for a person, the answer is a place"
+  },
+  {
+   "answer": "ENGINE",
+   "reason": "clue check: also fits another common word"
+  },
+  {
+   "answer": "TREATY",
+   "reason": "clue check: two readings are possible"
+  },
+  {
+   "answer": "SOLAR",
+   "reason": "clue check: also fits another common word"
+  },
+  {
+   "answer": "EXPORT",
+   "reason": "clue check: two readings are possible"
+  },
+  {
+   "answer": "WICKET",
+   "reason": "clue check: also fits another common word"
+  },
+  {
+   "answer": "POSTER",
+   "reason": "clue check: asks for a person, the answer is a place"
+  },
+  {
+   "answer": "SQUAD",
+   "reason": "clue check: needs the article to make sense"
+  },
+  {
+   "answer": "STUMPS",
+   "reason": "clue check: also fits another common word"
+  }
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "STUMPS",
+   "clue": "Three sticks, or the end of a day's play",
+   "style": "headline",
+   "in_headline": true,
+   "topic": "sports",
+   "predicted": {
+    "sports_fan": 0.742,
+    "entertainment_fan": 0.616,
+    "current_affairs_fan": 0.673
+   }
+  },
+  {
+   "id": "2A",
+   "answer": "ARENA",
+   "clue": "Indoor games will move into this new hall",
+   "style": "direct",
+   "in_headline": true,
+   "topic": "sports",
+   "predicted": {
+    "sports_fan": 0.843,
+    "entertainment_fan": 0.75,
+    "current_affairs_fan": 0.794
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "NURSES",
+   "clue": "Hospital staff with a new place to live",
+   "style": "headline",
+   "in_headline": true,
+   "topic": "current_affairs",
+   "predicted": {
+    "sports_fan": 0.655,
+    "entertainment_fan": 0.709,
+    "current_affairs_fan": 0.878
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "SINGER",
+   "clue": "Vocalist back after six quiet years",
+   "style": "direct",
+   "in_headline": true,
+   "topic": "entertainment",
+   "predicted": {
+    "sports_fan": 0.691,
+    "entertainment_fan": 0.869,
+    "current_affairs_fan": 0.787
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "SCREEN",
+   "clue": "Big white rectangle that filled a beach with viewers",
+   "style": "headline",
+   "in_headline": true,
+   "topic": "entertainment",
+   "predicted": {
+    "sports_fan": 0.606,
+    "entertainment_fan": 0.82,
+    "current_affairs_fan": 0.717
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "TRAIN",
+   "clue": "It now carries a coach full of books",
+   "style": "headline",
+   "in_headline": true,
+   "topic": "current_affairs",
+   "predicted": {
+    "sports_fan": 0.616,
+    "entertainment_fan": 0.673,
+    "current_affairs_fan": 0.859
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "STRIKE",
+   "clue": "Overnight talks got dock staff back to work",
+   "style": "body",
+   "in_headline": true,
+   "topic": "current_affairs",
+   "predicted": {
+    "sports_fan": 0.391,
+    "entertainment_fan": 0.452,
+    "current_affairs_fan": 0.709
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "TUNNEL",
+   "clue": "Route through a hill, finished a year early",
+   "style": "headline",
+   "in_headline": true,
+   "topic": "current_affairs",
+   "predicted": {
+    "sports_fan": 0.556,
+    "entertainment_fan": 0.616,
+    "current_affairs_fan": 0.826
+   }
+  }
+ ],
+ "predicted_solves": {
+  "sports_fan": 5.1,
+  "entertainment_fan": 5.5,
+  "current_affairs_fan": 6.24
+ },
+ "turns": {
+  "sports_fan": [
+   {
+    "word": "2A",
+    "pattern_before": "_ _ _ _ _",
+    "guess": "ARENA",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "1D",
+    "pattern_before": "_ _ _ _ _ _",
+    "guess": "STUMPS",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "4D",
+    "pattern_before": "_ _ _ _ _ _",
+    "guess": "SINGER",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "3D",
+    "pattern_before": "N _ _ _ _ _",
+    "guess": "NURSES",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "6A",
+    "pattern_before": "_ R _ I _",
+    "guess": "TRAIN",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "5D",
+    "pattern_before": "_ _ _ _ _ _",
+    "guess": "SCREEN",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "8A",
+    "pattern_before": "_ _ N _ _ _",
+    "guess": "TUNNEL",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "7A",
+    "pattern_before": "S _ R _ _ E",
+    "guess": "RUNNER",
+    "correct": false,
+    "miss_streak": 1
+   }
+  ],
+  "entertainment_fan": [
+   {
+    "word": "4D",
+    "pattern_before": "_ _ _ _ _ _",
+    "guess": "SINGER",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "5D",
+    "pattern_before": "_ _ _ _ _ _",
+    "guess": "SCREEN",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "2A",
+    "pattern_before": "_ _ _ _ _",
+    "guess": "ARENA",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "3D",
+    "pattern_before": "N _ _ _ _ _",
+    "guess": "NURSES",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "6A",
+    "pattern_before": "_ R _ I _",
+    "guess": "RELAY",
+    "correct": false,
+    "miss_streak": 1
+   },
+   {
+    "word": "1D",
+    "pattern_before": "_ _ _ _ _ _",
+    "guess": "VOTERS",
+    "correct": false,
+    "miss_streak": 2
+   },
+   {
+    "word": "8A",
+    "pattern_before": "_ _ N _ _ _",
+    "guess": "STRIKE",
+    "correct": false,
+    "miss_streak": 3
+   },
+   {
+    "word": "7A",
+    "pattern_before": "_ _ R _ _ E",
+    "guess": "STRIKE",
+    "correct": true,
+    "miss_streak": 0
+   }
+  ],
+  "current_affairs_fan": [
+   {
+    "word": "3D",
+    "pattern_before": "_ _ _ _ _ _",
+    "guess": "NURSES",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "6A",
+    "pattern_before": "_ R _ _ _",
+    "guess": "TRAIN",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "8A",
+    "pattern_before": "_ _ _ _ _ _",
+    "guess": "TUNNEL",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "2A",
+    "pattern_before": "_ _ _ N _",
+    "guess": "ARENA",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "4D",
+    "pattern_before": "_ I _ _ _ _",
+    "guess": "SINGER",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "5D",
+    "pattern_before": "_ _ _ _ _ N",
+    "guess": "SCREEN",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "7A",
+    "pattern_before": "_ _ R _ _ E",
+    "guess": "STRIKE",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "1D",
+    "pattern_before": "_ _ _ _ _ S",
+    "guess": "STUMPS",
+    "correct": true,
+    "miss_streak": 0
+   }
+  ]
+ }
+}

@@ -1,0 +1,346 @@
+{
+ "days": [
+  "2026-12-26",
+  "2026-12-27",
+  "2026-12-28"
+ ],
+ "replicates": 3,
+ "versions": {
+  "v0": {
+   "in_band_share": 0.148,
+   "mean_distance": 1.37,
+   "plays": [
+    {
+     "day": "2026-12-26",
+     "persona": "sports_fan",
+     "replicate": 0,
+     "solved": 6
+    },
+    {
+     "day": "2026-12-26",
+     "persona": "sports_fan",
+     "replicate": 1,
+     "solved": 6
+    },
+    {
+     "day": "2026-12-26",
+     "persona": "sports_fan",
+     "replicate": 2,
+     "solved": 4
+    },
+    {
+     "day": "2026-12-26",
+     "persona": "entertainment_fan",
+     "replicate": 0,
+     "solved": 3
+    },
+    {
+     "day": "2026-12-26",
+     "persona": "entertainment_fan",
+     "replicate": 1,
+     "solved": 2
+    },
+    {
+     "day": "2026-12-26",
+     "persona": "entertainment_fan",
+     "replicate": 2,
+     "solved": 3
+    },
+    {
+     "day": "2026-12-26",
+     "persona": "current_affairs_fan",
+     "replicate": 0,
+     "solved": 6
+    },
+    {
+     "day": "2026-12-26",
+     "persona": "current_affairs_fan",
+     "replicate": 1,
+     "solved": 4
+    },
+    {
+     "day": "2026-12-26",
+     "persona": "current_affairs_fan",
+     "replicate": 2,
+     "solved": 3
+    },
+    {
+     "day": "2026-12-27",
+     "persona": "sports_fan",
+     "replicate": 0,
+     "solved": 4
+    },
+    {
+     "day": "2026-12-27",
+     "persona": "sports_fan",
+     "replicate": 1,
+     "solved": 7
+    },
+    {
+     "day": "2026-12-27",
+     "persona": "sports_fan",
+     "replicate": 2,
+     "solved": 4
+    },
+    {
+     "day": "2026-12-27",
+     "persona": "entertainment_fan",
+     "replicate": 0,
+     "solved": 8
+    },
+    {
+     "day": "2026-12-27",
+     "persona": "entertainment_fan",
+     "replicate": 1,
+     "solved": 6
+    },
+    {
+     "day": "2026-12-27",
+     "persona": "entertainment_fan",
+     "replicate": 2,
+     "solved": 3
+    },
+    {
+     "day": "2026-12-27",
+     "persona": "current_affairs_fan",
+     "replicate": 0,
+     "solved": 2
+    },
+    {
+     "day": "2026-12-27",
+     "persona": "current_affairs_fan",
+     "replicate": 1,
+     "solved": 7
+    },
+    {
+     "day": "2026-12-27",
+     "persona": "current_affairs_fan",
+     "replicate": 2,
+     "solved": 3
+    },
+    {
+     "day": "2026-12-28",
+     "persona": "sports_fan",
+     "replicate": 0,
+     "solved": 4
+    },
+    {
+     "day": "2026-12-28",
+     "persona": "sports_fan",
+     "replicate": 1,
+     "solved": 4
+    },
+    {
+     "day": "2026-12-28",
+     "persona": "sports_fan",
+     "replicate": 2,
+     "solved": 7
+    },
+    {
+     "day": "2026-12-28",
+     "persona": "entertainment_fan",
+     "replicate": 0,
+     "solved": 8
+    },
+    {
+     "day": "2026-12-28",
+     "persona": "entertainment_fan",
+     "replicate": 1,
+     "solved": 8
+    },
+    {
+     "day": "2026-12-28",
+     "persona": "entertainment_fan",
+     "replicate": 2,
+     "solved": 3
+    },
+    {
+     "day": "2026-12-28",
+     "persona": "current_affairs_fan",
+     "replicate": 0,
+     "solved": 7
+    },
+    {
+     "day": "2026-12-28",
+     "persona": "current_affairs_fan",
+     "replicate": 1,
+     "solved": 4
+    },
+    {
+     "day": "2026-12-28",
+     "persona": "current_affairs_fan",
+     "replicate": 2,
+     "solved": 8
+    }
+   ]
+  },
+  "v5": {
+   "in_band_share": 0.63,
+   "mean_distance": 0.519,
+   "plays": [
+    {
+     "day": "2026-12-26",
+     "persona": "sports_fan",
+     "replicate": 0,
+     "solved": 6
+    },
+    {
+     "day": "2026-12-26",
+     "persona": "sports_fan",
+     "replicate": 1,
+     "solved": 3
+    },
+    {
+     "day": "2026-12-26",
+     "persona": "sports_fan",
+     "replicate": 2,
+     "solved": 7
+    },
+    {
+     "day": "2026-12-26",
+     "persona": "entertainment_fan",
+     "replicate": 0,
+     "solved": 7
+    },
+    {
+     "day": "2026-12-26",
+     "persona": "entertainment_fan",
+     "replicate": 1,
+     "solved": 6
+    },
+    {
+     "day": "2026-12-26",
+     "persona": "entertainment_fan",
+     "replicate": 2,
+     "solved": 7
+    },
+    {
+     "day": "2026-12-26",
+     "persona": "current_affairs_fan",
+     "replicate": 0,
+     "solved": 5
+    },
+    {
+     "day": "2026-12-26",
+     "persona": "current_affairs_fan",
+     "replicate": 1,
+     "solved": 7
+    },
+    {
+     "day": "2026-12-26",
+     "persona": "current_affairs_fan",
+     "replicate": 2,
+     "solved": 3
+    },
+    {
+     "day": "2026-12-27",
+     "persona": "sports_fan",
+     "replicate": 0,
+     "solved": 6
+    },
+    {
+     "day": "2026-12-27",
+     "persona": "sports_fan",
+     "replicate": 1,
+     "solved": 6
+    },
+    {
+     "day": "2026-12-27",
+     "persona": "sports_fan",
+     "replicate": 2,
+     "solved": 6
+    },
+    {
+     "day": "2026-12-27",
+     "persona": "entertainment_fan",
+     "replicate": 0,
+     "solved": 7
+    },
+    {
+     "day": "2026-12-27",
+     "persona": "entertainment_fan",
+     "replicate": 1,
+     "solved": 6
+    },
+    {
+     "day": "2026-12-27",
+     "persona": "entertainment_fan",
+     "replicate": 2,
+     "solved": 6
+    },
+    {
+     "day": "2026-12-27",
+     "persona": "current_affairs_fan",
+     "replicate": 0,
+     "solved": 5
+    },
+    {
+     "day": "2026-12-27",
+     "persona": "current_affairs_fan",
+     "replicate": 1,
+     "solved": 3
+    },
+    {
+     "day": "2026-12-27",
+     "persona": "current_affairs_fan",
+     "replicate": 2,
+     "solved": 5
+    },
+    {
+     "day": "2026-12-28",
+     "persona": "sports_fan",
+     "replicate": 0,
+     "solved": 6
+    },
+    {
+     "day": "2026-12-28",
+     "persona": "sports_fan",
+     "replicate": 1,
+     "solved": 6
+    },
+    {
+     "day": "2026-12-28",
+     "persona": "sports_fan",
+     "replicate": 2,
+     "solved": 5
+    },
+    {
+     "day": "2026-12-28",
+     "persona": "entertainment_fan",
+     "replicate": 0,
+     "solved": 7
+    },
+    {
+     "day": "2026-12-28",
+     "persona": "entertainment_fan",
+     "replicate": 1,
+     "solved": 5
+    },
+    {
+     "day": "2026-12-28",
+     "persona": "entertainment_fan",
+     "replicate": 2,
+     "solved": 5
+    },
+    {
+     "day": "2026-12-28",
+     "persona": "current_affairs_fan",
+     "replicate": 0,
+     "solved": 5
+    },
+    {
+     "day": "2026-12-28",
+     "persona": "current_affairs_fan",
+     "replicate": 1,
+     "solved": 3
+    },
+    {
+     "day": "2026-12-28",
+     "persona": "current_affairs_fan",
+     "replicate": 2,
+     "solved": 5
+    }
+   ]
+  }
+ }
+}

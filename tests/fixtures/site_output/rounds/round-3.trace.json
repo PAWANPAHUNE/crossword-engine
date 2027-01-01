@@ -1,0 +1,363 @@
+{
+ "id": "round-3",
+ "news_date": "2026-12-23",
+ "creator_version": 2,
+ "candidates_considered": 41,
+ "rejected": [
+  {
+   "answer": "TICKET",
+   "reason": "evidence is not in the article"
+  },
+  {
+   "answer": "TRAILER",
+   "reason": "the clue contains the answer"
+  },
+  {
+   "answer": "TRAIN",
+   "reason": "no usable clue"
+  },
+  {
+   "answer": "TITLE",
+   "reason": "no usable clue"
+  },
+  {
+   "answer": "NURSES",
+   "reason": "the clue contains the answer"
+  },
+  {
+   "answer": "SENSOR",
+   "reason": "answer is not in the evidence"
+  },
+  {
+   "answer": "ACTOR",
+   "reason": "evidence is not in the article"
+  },
+  {
+   "answer": "SOLAR",
+   "reason": "clue check: also fits another common word"
+  },
+  {
+   "answer": "LITHIUM",
+   "reason": "clue check: needs the article to make sense"
+  },
+  {
+   "answer": "GOAL",
+   "reason": "clue check: also fits another common word"
+  },
+  {
+   "answer": "CHORUS",
+   "reason": "clue check: also fits another common word"
+  },
+  {
+   "answer": "STREAM",
+   "reason": "clue check: also fits another common word"
+  },
+  {
+   "answer": "TREATY",
+   "reason": "clue check: also fits another common word"
+  },
+  {
+   "answer": "STRIKE",
+   "reason": "clue check: asks for a person, the answer is a place"
+  },
+  {
+   "answer": "WICKET",
+   "reason": "clue check: also fits another common word"
+  },
+  {
+   "answer": "TRAIN",
+   "reason": "clue check: also fits another common word"
+  },
+  {
+   "answer": "RELAY",
+   "reason": "clue check: two readings are possible"
+  }
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "RELAY",
+   "clue": "Race where a dropped baton ended four runners' hopes",
+   "style": "body",
+   "in_headline": true,
+   "topic": "sports",
+   "predicted": {
+    "sports_fan": 0.538,
+    "entertainment_fan": 0.417,
+    "current_affairs_fan": 0.468
+   }
+  },
+  {
+   "id": "2A",
+   "answer": "DERBY",
+   "clue": "Match between neighbours that finished all square",
+   "style": "body",
+   "in_headline": true,
+   "topic": "sports",
+   "predicted": {
+    "sports_fan": 0.581,
+    "entertainment_fan": 0.46,
+    "current_affairs_fan": 0.512
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "BUDGET",
+   "clue": "Annual spending plan that gave schools more",
+   "style": "direct",
+   "in_headline": true,
+   "topic": "current_affairs",
+   "predicted": {
+    "sports_fan": 0.762,
+    "entertainment_fan": 0.798,
+    "current_affairs_fan": 0.907
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "INNINGS",
+   "clue": "A batter's long stay that rescued a draw",
+   "style": "direct",
+   "in_headline": true,
+   "topic": "sports",
+   "predicted": {
+    "sports_fan": 0.861,
+    "entertainment_fan": 0.792,
+    "current_affairs_fan": 0.824
+   }
+  },
+  {
+   "id": "5A",
+   "answer": "DANCE",
+   "clue": "Hill-country steps that the internet copied",
+   "style": "body",
+   "in_headline": true,
+   "topic": "entertainment",
+   "predicted": {
+    "sports_fan": 0.408,
+    "entertainment_fan": 0.631,
+    "current_affairs_fan": 0.512
+   }
+  },
+  {
+   "id": "6D",
+   "answer": "DRAMA",
+   "clue": "Its screenplay, set before a judge, won a prize",
+   "style": "headline",
+   "in_headline": true,
+   "topic": "entertainment",
+   "predicted": {
+    "sports_fan": 0.589,
+    "entertainment_fan": 0.78,
+    "current_affairs_fan": 0.685
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "PATENT",
+   "clue": "Legal right granted for a battery made of paper",
+   "style": "body",
+   "in_headline": true,
+   "topic": "current_affairs",
+   "predicted": {
+    "sports_fan": 0.4,
+    "entertainment_fan": 0.451,
+    "current_affairs_fan": 0.67
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "ORCHESTRA",
+   "clue": "Large group that performed on a moving train",
+   "style": "body",
+   "in_headline": true,
+   "topic": "entertainment",
+   "predicted": {
+    "sports_fan": 0.375,
+    "entertainment_fan": 0.597,
+    "current_affairs_fan": 0.477
+   }
+  }
+ ],
+ "predicted_solves": {
+  "sports_fan": 4.51,
+  "entertainment_fan": 4.93,
+  "current_affairs_fan": 5.05
+ },
+ "turns": {
+  "sports_fan": [
+   {
+    "word": "4D",
+    "pattern_before": "_ _ _ _ _ _ _",
+    "guess": "INNINGS",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "3D",
+    "pattern_before": "_ _ _ _ _ _",
+    "guess": "BUDGET",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "6D",
+    "pattern_before": "_ _ _ _ _",
+    "guess": "RELAY",
+    "correct": false,
+    "miss_streak": 1
+   },
+   {
+    "word": "2A",
+    "pattern_before": "_ _ _ B _",
+    "guess": "DERBY",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "1D",
+    "pattern_before": "_ E _ _ _",
+    "guess": "COACH",
+    "correct": false,
+    "miss_streak": 1
+   },
+   {
+    "word": "5A",
+    "pattern_before": "D _ N _ _",
+    "guess": "DANCE",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "7A",
+    "pattern_before": "_ _ T _ N _",
+    "guess": "OFFICE",
+    "correct": false,
+    "miss_streak": 1
+   },
+   {
+    "word": "8A",
+    "pattern_before": "_ _ _ _ _ S _ _ _",
+    "guess": "",
+    "correct": false,
+    "miss_streak": 2
+   }
+  ],
+  "entertainment_fan": [
+   {
+    "word": "3D",
+    "pattern_before": "_ _ _ _ _ _",
+    "guess": "BUDGET",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "4D",
+    "pattern_before": "_ _ _ _ _ _ _",
+    "guess": "INNINGS",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "6D",
+    "pattern_before": "_ _ _ _ _",
+    "guess": "DRAMA",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "5A",
+    "pattern_before": "D _ N _ _",
+    "guess": "DANCE",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "8A",
+    "pattern_before": "_ _ _ _ _ S _ _ A",
+    "guess": "ORCHESTRA",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "2A",
+    "pattern_before": "_ _ _ B _",
+    "guess": "METRO",
+    "correct": false,
+    "miss_streak": 1
+   },
+   {
+    "word": "7A",
+    "pattern_before": "_ _ T _ N _",
+    "guess": "PATENT",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "1D",
+    "pattern_before": "_ _ _ _ _",
+    "guess": "ROBOT",
+    "correct": false,
+    "miss_streak": 1
+   }
+  ],
+  "current_affairs_fan": [
+   {
+    "word": "3D",
+    "pattern_before": "_ _ _ _ _ _",
+    "guess": "BUDGET",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "4D",
+    "pattern_before": "_ _ _ _ _ _ _",
+    "guess": "INNINGS",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "6D",
+    "pattern_before": "_ _ _ _ _",
+    "guess": "DRAMA",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "7A",
+    "pattern_before": "_ _ T _ N _",
+    "guess": "PATENT",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "2A",
+    "pattern_before": "_ _ _ B _",
+    "guess": "DRAMA",
+    "correct": false,
+    "miss_streak": 1
+   },
+   {
+    "word": "5A",
+    "pattern_before": "D _ N _ _",
+    "guess": "DANCE",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "8A",
+    "pattern_before": "_ _ _ _ _ S _ _ A",
+    "guess": "",
+    "correct": false,
+    "miss_streak": 1
+   },
+   {
+    "word": "1D",
+    "pattern_before": "_ _ _ _ _",
+    "guess": "RELAY",
+    "correct": true,
+    "miss_streak": 0
+   }
+  ]
+ }
+}

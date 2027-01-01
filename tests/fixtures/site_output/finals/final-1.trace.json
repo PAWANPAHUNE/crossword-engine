@@ -1,0 +1,335 @@
+{
+ "id": "final-1",
+ "news_date": "2026-12-29",
+ "creator_version": 5,
+ "candidates_considered": 41,
+ "rejected": [
+  {
+   "answer": "STREAM",
+   "reason": "the clue contains the answer"
+  },
+  {
+   "answer": "RELAY",
+   "reason": "the clue contains the answer"
+  },
+  {
+   "answer": "VOTERS",
+   "reason": "the clue contains the answer"
+  },
+  {
+   "answer": "TITLE",
+   "reason": "answer is not in the evidence"
+  },
+  {
+   "answer": "DRAMA",
+   "reason": "answer is not in the evidence"
+  },
+  {
+   "answer": "TRAIN",
+   "reason": "the clue contains the answer"
+  },
+  {
+   "answer": "ROBOT",
+   "reason": "answer is not in the evidence"
+  },
+  {
+   "answer": "NET",
+   "reason": "clue check: also fits another common word"
+  },
+  {
+   "answer": "EXPORT",
+   "reason": "clue check: needs the article to make sense"
+  },
+  {
+   "answer": "WICKET",
+   "reason": "clue check: two readings are possible"
+  },
+  {
+   "answer": "MEDAL",
+   "reason": "clue check: asks for a person, the answer is a place"
+  },
+  {
+   "answer": "STREAM",
+   "reason": "clue check: asks for a person, the answer is a place"
+  },
+  {
+   "answer": "ORCHESTRA",
+   "reason": "clue check: needs the article to make sense"
+  },
+  {
+   "answer": "DRAMA",
+   "reason": "clue check: two readings are possible"
+  },
+  {
+   "answer": "CINEMA",
+   "reason": "clue check: the article says this happened last year"
+  },
+  {
+   "answer": "CAMEO",
+   "reason": "clue check: also fits another common word"
+  },
+  {
+   "answer": "HOCKEY",
+   "reason": "clue check: the article says this happened last year"
+  }
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "answer": "HOCKEY",
+   "clue": "Eight cities signed up for this stick-and-ball league",
+   "style": "headline",
+   "in_headline": true,
+   "topic": "sports",
+   "predicted": {
+    "sports_fan": 0.748,
+    "entertainment_fan": 0.604,
+    "current_affairs_fan": 0.67
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "ENCORE",
+   "clue": "Shout for more; one crowd got three",
+   "style": "direct",
+   "in_headline": true,
+   "topic": "entertainment",
+   "predicted": {
+    "sports_fan": 0.782,
+    "entertainment_fan": 0.925,
+    "current_affairs_fan": 0.864
+   }
+  },
+  {
+   "id": "3A",
+   "answer": "DAM",
+   "clue": "Rain forced this river wall to open its gates",
+   "style": "direct",
+   "in_headline": true,
+   "topic": "current_affairs",
+   "predicted": {
+    "sports_fan": 0.72,
+    "entertainment_fan": 0.774,
+    "current_affairs_fan": 0.922
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "MERGER",
+   "clue": "Deal to turn two small airlines into one",
+   "style": "body",
+   "in_headline": true,
+   "topic": "current_affairs",
+   "predicted": {
+    "sports_fan": 0.298,
+    "entertainment_fan": 0.36,
+    "current_affairs_fan": 0.66
+   }
+  },
+  {
+   "id": "5A",
+   "answer": "COACH",
+   "clue": "Nine seasons on, this team boss walked away",
+   "style": "headline",
+   "in_headline": true,
+   "topic": "sports",
+   "predicted": {
+    "sports_fan": 0.757,
+    "entertainment_fan": 0.616,
+    "current_affairs_fan": 0.68
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "GUITAR",
+   "clue": "Six strings reunited with their owner ten years on",
+   "style": "direct",
+   "in_headline": true,
+   "topic": "entertainment",
+   "predicted": {
+    "sports_fan": 0.782,
+    "entertainment_fan": 0.925,
+    "current_affairs_fan": 0.864
+   }
+  },
+  {
+   "id": "7D",
+   "answer": "TUNES",
+   "clue": "Film melodies with birds hidden inside",
+   "style": "headline",
+   "in_headline": true,
+   "topic": "entertainment",
+   "predicted": {
+    "sports_fan": 0.604,
+    "entertainment_fan": 0.84,
+    "current_affairs_fan": 0.73
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "TREATY",
+   "clue": "Agreement between neighbours over a shared river",
+   "style": "headline",
+   "in_headline": true,
+   "topic": "current_affairs",
+   "predicted": {
+    "sports_fan": 0.535,
+    "entertainment_fan": 0.604,
+    "current_affairs_fan": 0.84
+   }
+  }
+ ],
+ "predicted_solves": {
+  "sports_fan": 5.23,
+  "entertainment_fan": 5.65,
+  "current_affairs_fan": 6.23
+ },
+ "turns": {
+  "sports_fan": [
+   {
+    "word": "2D",
+    "pattern_before": "_ _ _ _ _ _",
+    "guess": "ENCORE",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "6A",
+    "pattern_before": "_ _ _ _ _ R",
+    "guess": "GUITAR",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "5A",
+    "pattern_before": "_ _ _ C _",
+    "guess": "COACH",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "1A",
+    "pattern_before": "_ _ _ _ E _",
+    "guess": "ENGINE",
+    "correct": false,
+    "miss_streak": 1
+   },
+   {
+    "word": "3A",
+    "pattern_before": "_ _ _",
+    "guess": "TEA",
+    "correct": false,
+    "miss_streak": 2
+   },
+   {
+    "word": "7D",
+    "pattern_before": "T _ _ _ _",
+    "guess": "RUPEE",
+    "correct": false,
+    "miss_streak": 3
+   }
+  ],
+  "entertainment_fan": [
+   {
+    "word": "2D",
+    "pattern_before": "_ _ _ _ _ _",
+    "guess": "ENCORE",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "6A",
+    "pattern_before": "_ _ _ _ _ R",
+    "guess": "GUITAR",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "7D",
+    "pattern_before": "T _ _ _ _",
+    "guess": "SITAR",
+    "correct": false,
+    "miss_streak": 1
+   },
+   {
+    "word": "3A",
+    "pattern_before": "_ _ _",
+    "guess": "",
+    "correct": false,
+    "miss_streak": 2
+   },
+   {
+    "word": "5A",
+    "pattern_before": "_ _ _ C _",
+    "guess": "",
+    "correct": false,
+    "miss_streak": 3
+   },
+   {
+    "word": "1A",
+    "pattern_before": "_ _ _ _ E _",
+    "guess": "RUNNER",
+    "correct": false,
+    "miss_streak": 4
+   }
+  ],
+  "current_affairs_fan": [
+   {
+    "word": "3A",
+    "pattern_before": "_ _ _",
+    "guess": "DAM",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "2D",
+    "pattern_before": "_ _ _ _ _ _",
+    "guess": "ENCORE",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "6A",
+    "pattern_before": "_ _ _ _ _ R",
+    "guess": "GUITAR",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "8A",
+    "pattern_before": "_ _ _ _ _ _",
+    "guess": "TREATY",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "7D",
+    "pattern_before": "T _ _ E _",
+    "guess": "TUNES",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "5A",
+    "pattern_before": "_ _ _ C _",
+    "guess": "COACH",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "1A",
+    "pattern_before": "_ _ _ _ E _",
+    "guess": "CHORUS",
+    "correct": false,
+    "miss_streak": 1
+   },
+   {
+    "word": "4D",
+    "pattern_before": "M _ _ G _ _",
+    "guess": "MERGER",
+    "correct": true,
+    "miss_streak": 0
+   }
+  ]
+ }
+}

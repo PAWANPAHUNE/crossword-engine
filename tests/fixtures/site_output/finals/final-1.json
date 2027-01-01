@@ -1,0 +1,232 @@
+{
+ "puzzle_id": "final-1",
+ "news_date": "2026-12-29",
+ "grid": [
+  "###HOCKEY",
+  "DAM####N#",
+  "##E#COACH",
+  "##R####O#",
+  "##GUITAR#",
+  "##E##U#E#",
+  "##R##N###",
+  "###TREATY",
+  "#####S###"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "direction": "across",
+   "row": 1,
+   "col": 4,
+   "answer": "HOCKEY",
+   "clue": "Eight cities signed up for this stick-and-ball league",
+   "topic": "sports",
+   "source": {
+    "title": "Hockey league returns with eight city teams",
+    "url": "https://example.com/sample/hockey-league-returns-with-eight-city-teams",
+    "published_date": "2026-12-29"
+   }
+  },
+  {
+   "id": "2D",
+   "direction": "down",
+   "row": 1,
+   "col": 8,
+   "answer": "ENCORE",
+   "clue": "Shout for more; one crowd got three",
+   "topic": "entertainment",
+   "source": {
+    "title": "Third encore keeps crowd past midnight",
+    "url": "https://example.com/sample/third-encore-keeps-crowd-past-midnight",
+    "published_date": "2026-12-29"
+   }
+  },
+  {
+   "id": "3A",
+   "direction": "across",
+   "row": 2,
+   "col": 1,
+   "answer": "DAM",
+   "clue": "Rain forced this river wall to open its gates",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Dam gates opened after heavy rain",
+    "url": "https://example.com/sample/dam-gates-opened-after-heavy-rain",
+    "published_date": "2026-12-29"
+   }
+  },
+  {
+   "id": "4D",
+   "direction": "down",
+   "row": 2,
+   "col": 3,
+   "answer": "MERGER",
+   "clue": "Deal to turn two small airlines into one",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Two regional airlines agree a merger",
+    "url": "https://example.com/sample/two-regional-airlines-agree-a-merger",
+    "published_date": "2026-12-29"
+   }
+  },
+  {
+   "id": "5A",
+   "direction": "across",
+   "row": 3,
+   "col": 5,
+   "answer": "COACH",
+   "clue": "Nine seasons on, this team boss walked away",
+   "topic": "sports",
+   "source": {
+    "title": "Coach steps down after nine seasons",
+    "url": "https://example.com/sample/coach-steps-down-after-nine-seasons",
+    "published_date": "2026-12-29"
+   }
+  },
+  {
+   "id": "6A",
+   "direction": "across",
+   "row": 5,
+   "col": 3,
+   "answer": "GUITAR",
+   "clue": "Six strings reunited with their owner ten years on",
+   "topic": "entertainment",
+   "source": {
+    "title": "Lost guitar returned to folk star after decade",
+    "url": "https://example.com/sample/lost-guitar-returned-to-folk-star-after-decade",
+    "published_date": "2026-12-29"
+   }
+  },
+  {
+   "id": "7D",
+   "direction": "down",
+   "row": 5,
+   "col": 6,
+   "answer": "TUNES",
+   "clue": "Film melodies with birds hidden inside",
+   "topic": "entertainment",
+   "source": {
+    "title": "Composer hides bird calls in film tunes",
+    "url": "https://example.com/sample/composer-hides-bird-calls-in-film-tunes",
+    "published_date": "2026-12-29"
+   }
+  },
+  {
+   "id": "8A",
+   "direction": "across",
+   "row": 8,
+   "col": 4,
+   "answer": "TREATY",
+   "clue": "Agreement between neighbours over a shared river",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Neighbours sign river-sharing treaty",
+    "url": "https://example.com/sample/neighbours-sign-river-sharing-treaty",
+    "published_date": "2026-12-29"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "2D",
+     "guess": "ENCORE"
+    },
+    {
+     "word": "6A",
+     "guess": "GUITAR"
+    },
+    {
+     "word": "5A",
+     "guess": "COACH"
+    },
+    {
+     "word": "1A",
+     "guess": "ENGINE"
+    },
+    {
+     "word": "3A",
+     "guess": "TEA"
+    },
+    {
+     "word": "7D",
+     "guess": "RUPEE"
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 3
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "2D",
+     "guess": "ENCORE"
+    },
+    {
+     "word": "6A",
+     "guess": "GUITAR"
+    },
+    {
+     "word": "7D",
+     "guess": "SITAR"
+    },
+    {
+     "word": "3A",
+     "guess": ""
+    },
+    {
+     "word": "5A",
+     "guess": ""
+    },
+    {
+     "word": "1A",
+     "guess": "RUNNER"
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 2
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "3A",
+     "guess": "DAM"
+    },
+    {
+     "word": "2D",
+     "guess": "ENCORE"
+    },
+    {
+     "word": "6A",
+     "guess": "GUITAR"
+    },
+    {
+     "word": "8A",
+     "guess": "TREATY"
+    },
+    {
+     "word": "7D",
+     "guess": "TUNES"
+    },
+    {
+     "word": "5A",
+     "guess": "COACH"
+    },
+    {
+     "word": "1A",
+     "guess": "CHORUS"
+    },
+    {
+     "word": "4D",
+     "guess": "MERGER"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  }
+ ]
+}
