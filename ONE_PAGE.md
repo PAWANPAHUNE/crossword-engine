@@ -15,6 +15,8 @@
 - Rewriting the prompt alone: I could not show *why* anything changed.
 - Fine-tuning: far too little data.
 
+**A limit:** a "direct" clue may use general knowledge, so only its answer comes from that day's article (2 of the 24 final clues).
+
 ## What the creator learned
 - Clues needing a detail from the article are the hardest kind; dictionary-style clues, own-topic words and answers visible in a headline are easy.
 - So: ask for a story detail and add only one broad hint; avoid an answer's signature fact; do not clue a widely reported old event; do not echo the headline.
@@ -38,7 +40,7 @@ The 3 final puzzles agree roughly: 4 of 9 plays in range. **How far to trust it:
 **Why the entertainment fan stays too strong:** entertainment words are what keep the others down (they solve about half), and that fan solves 97% of them, plus 88% of everything else.
 
 ## Where the player is unlike a real person
-- It reads every headline and its whole beat the same morning and forgets nothing: it solved 95 of 96 own-topic words.
+- It reads every headline, and the first 600 words of each article on its own topic, the same morning and forgets nothing: in v5's puzzles and the finals it solved 95 of 96 own-topic words.
 - It has a model's general knowledge, is told at once whether a word is right, and gives up on an exact count of misses, never from boredom.
 - It cannot say whether a puzzle was fun. The checks allow repeats across days (VISA and DHAKA appear in two final puzzles), and some clues turn on very small details.
 
