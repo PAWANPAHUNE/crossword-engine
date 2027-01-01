@@ -1,0 +1,91 @@
+import unittest
+
+from engine import checks
+
+ARTICLE = {
+    "id": "sports-1", "title": "Harbour Town’s late wicket stuns New Delhi", "url": "https://example.com/1",
+    "published_date": "2026-01-05", "topic": "sports",
+    "body": "Ira Moss took the final wicket in New Delhi. Moss, Gill and coach Zoë Brandt cheered the "
+            "team’s by-pass plan – a “quiet” win for the T20 side. The box office sold out.",
+}
+
+
+def candidate(answer="WICKET", evidence="Ira Moss took the final wicket in New Delhi.", clues=None, **extra):
+    clues = clues or [{"style": "direct", "text": "Three stumps and two bails"}]
+    return {"answer": answer, "article_id": "sports-1", "evidence": evidence, "clues": clues} | extra
+
+
+class AnswerInText(unittest.TestCase):
+    def test_whole_words_only(self):
+        yes = [("MOSS", "Ira Moss won"), ("INDIA", "India’s win"), ("NEWDELHI", "in New Delhi."), ("BRANDT", "(Brandt)"),
+               ("ZOE", "coach Zoë"), ("BYPASS", "the by-pass plan"), ("OBRIEN", "Pat O'Brien")]
+        no = [("WICKET", "two wickets"), ("INDIAS", "India’s win"), ("BOXOFFICE", "the box office"),
+              ("MOSSGILL", "Moss, Gill"), ("TSIDE", "T20 side"), ("ART", "a party")]
+        for answer, text in yes:
+            self.assertTrue(checks.answer_in_text(answer, text), (answer, text))
+        for answer, text in no:
+            self.assertFalse(checks.answer_in_text(answer, text), (answer, text))
+
+
+class ClueProblem(unittest.TestCase):
+    def test_bad_clues(self):
+        for answer, clue in [("WICKET", "It is a wic-ket"), ("WINNER", "One who wins"), ("ELECTION", "They elected him"),
+                             ("NEWDELHI", "Delhi, but recent"), ("CRICKETER", "Plays cricket"), ("VOTING", "To vote"),
+                             ("MINISTER", "Head of a ministry"), ("PARTY", "Two parties met"), ("ALBUM", "  "),
+                             ("ALBUM", None)]:
+            self.assertIsNotNone(checks.clue_problem(answer, clue), (answer, clue))
+
+    def test_fair_clues(self):
+        for answer, clue in [("WICKET", "Three stumps and two bails"), ("CONTRACT", "It gives control of a deal"),
+                             ("ALBUM", "Eleven new songs"), ("TREATY", "A pact that two nations sign")]:
+            self.assertIsNone(checks.clue_problem(answer, clue), (answer, clue))
+
+
+class UsableCandidates(unittest.TestCase):
+    def one(self, **changes):
+        return checks.usable_candidates([candidate(**changes)], [ARTICLE])
+
+    def test_good_candidate_gets_computed_features(self):
+        kept, dropped = self.one(topic="entertainment", length=99, answer_in_headline=False)
+        self.assertEqual(dropped, [])
+        self.assertEqual((kept[0]["topic"], kept[0]["length"], kept[0]["answer_in_headline"]), ("sports", 6, True))
+        kept, _ = self.one(answer="MOSS")
+        self.assertFalse(kept[0]["answer_in_headline"])
+
+    def test_evidence_may_differ_only_in_quotes_dashes_and_spaces(self):
+        quote = 'cheered  the team\'s by-pass plan - a "quiet" win'
+        self.assertEqual(len(self.one(answer="QUIET", evidence=quote)[0]), 1)
+
+    def test_evidence_may_repair_a_missing_space_between_paragraphs(self):
+        article = ARTICLE | {"body": 'It was "fine," he added."When Moss bowled, all was well.'}
+        good = candidate(answer="MOSS", evidence='he added. "When Moss bowled')
+        self.assertEqual(len(checks.usable_candidates([good], [article])[0]), 1)
+
+    def test_bad_candidates_are_dropped_with_a_reason(self):
+        for changes, reason in [
+            ({"answer": "Wicket"}, "A-Z"), ({"answer": "AB"}, "3 to 9"), ({"answer": "ABCDEFGHIJ"}, "3 to 9"),
+            ({"answer": None}, "A-Z"), ({"article_id": "sports-9"}, "unknown article"), ({"article_id": []}, "unknown article"),
+            ({"evidence": "Moss took a wicket in Delhi"}, "evidence is not in"), ({"evidence": ""}, "evidence is not in"),
+            ({"evidence": "The box office sold out."}, "answer is not in"),
+            ({"clues": [{"style": "direct", "text": "A wicket"}]}, "no usable clue"), ({"clues": "x"}, "no usable clue"),
+            ({"clues": [{"style": "riddle", "text": "Three stumps"}]}, "no usable clue"),
+        ]:
+            with self.subTest(changes=changes):
+                item = candidate() | changes
+                kept, dropped = checks.usable_candidates([item], [ARTICLE])
+                self.assertEqual(kept, [])
+                self.assertIn(reason, dropped[-1])
+
+    def test_only_the_bad_clue_is_dropped(self):
+        clues = [{"style": "direct", "text": "Two wickets make a pitch"}, {"style": "body", "text": "Moss took the last one"}]
+        kept, dropped = self.one(clues=clues)
+        self.assertEqual(kept[0]["clues"], clues[1:])
+        self.assertEqual(len(dropped), 1)
+
+    def test_repeated_answer_and_non_dict_are_dropped(self):
+        kept, dropped = checks.usable_candidates([candidate(), candidate(), "junk"], [ARTICLE])
+        self.assertEqual((len(kept), len(dropped)), (1, 2))
+
+
+if __name__ == "__main__":
+    unittest.main()

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<url><loc><![CDATA[ https://www.newindianexpress.com/sport/cricket/2026/Jan/05/harbour-town-win ]]></loc>
+<image:image><image:loc>https://images.example.com/a.jpg</image:loc></image:image></url>
+<url><loc>https://www.newindianexpress.com/states/kerala/2026/Jan/05/skipped-section</loc></url>
+<url><loc>https://www.newindianexpress.com/business/press-releases/2026/Jan/05/skipped-advert</loc></url>
+<url><loc>https://elsewhere.example.com/sport/2026/Jan/05/other-site</loc></url>
+<url><loc>https://www.newindianexpress.com/business/2026/Jan/05/ferry-a-and-b?x=1&amp;y=2</loc></url>
+</urlset>
