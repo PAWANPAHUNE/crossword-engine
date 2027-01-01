@@ -35,14 +35,14 @@ Too easy, then too hard (six article-detail clues), then hints that gave too muc
 | v0 | 0 of 9 | 0 of 9 | 0 of 9 |
 | v5 | 8 of 9 | 1 of 9 | 5 of 9 |
 
-The 3 final puzzles agree roughly: 4 of 9 plays in range. **How far to trust it:** only 3 puzzles per creator, so an indication, not proof. I cannot tell whether the numbers or the lessons did the work, and the regression's own predictions missed by 1 to 2.4 words a round.
+The 3 final puzzles agree roughly: 5 of 9 plays in range (4 of 9 before I swapped 29 December for 1 January, to match the sending date). **How far to trust it:** only 3 puzzles per creator, so an indication, not proof. I cannot tell whether the numbers or the lessons did the work, and the regression's own predictions missed by 1 to 2.4 words a round.
 
 **Why the entertainment fan stays too strong:** entertainment words are what keep the others down (they solve about half), and that fan solves 97% of them, plus 88% of everything else.
 
 ## Where the player is unlike a real person
 - It reads every headline, and the first 600 words of each article on its own topic, the same morning and forgets nothing: in v5's puzzles and the finals it solved 95 of 96 own-topic words.
 - It has a model's general knowledge, is told at once whether a word is right, and gives up on an exact count of misses, never from boredom.
-- It cannot say whether a puzzle was fun. The checks allow repeats across days (VISA and DHAKA appear in two final puzzles), and some clues turn on very small details.
+- It cannot say whether a puzzle was fun. The checks allow repeats across days (VISA and DHAKA came up on both 29 and 31 December), and some clues turn on very small details.
 
 **Next:** test numbers and lessons separately, stop repeats across days, and have real people solve a week of puzzles.
 

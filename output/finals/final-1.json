@@ -1,128 +1,128 @@
 {
  "puzzle_id": "final-1",
- "news_date": "2026-12-29",
+ "news_date": "2027-01-01",
  "grid": [
-  "###HEAT#D",
-  "######R#R",
-  "##B##VISA",
-  "##U###U#F",
-  "##F#D#M#T",
-  "##F#HOPE#",
-  "##A#A#H##",
-  "##L#K####",
-  "POOJA####"
+  "####C####",
+  "###TEHRAN",
+  "##N#A####",
+  "##AHSOKA#",
+  "G#R#E####",
+  "O#A#FIBRE",
+  "LUNGI####",
+  "F#G#RAPID",
+  "####E####"
  ],
  "words": [
   {
-   "id": "1A",
-   "direction": "across",
+   "id": "1D",
+   "direction": "down",
    "row": 1,
-   "col": 4,
-   "answer": "HEAT",
-   "clue": "Weather trouble for Australia's bowlers on day three against New Zealand in Melbourne",
-   "topic": "sports",
+   "col": 5,
+   "answer": "CEASEFIRE",
+   "clue": "Gadi Eisenkot's government says it will cooperate with a 20-point plan for this",
+   "topic": "current_affairs",
    "source": {
-    "title": "Australia 157-3, lead by 11, in battle to save New Zealand series",
-    "url": "https://www.newindianexpress.com/sport/cricket/2026/Dec/29/australia-157-3-lead-by-11-in-battle-to-save-new-zealand-series",
-    "published_date": "2026-12-29"
+    "title": "A stark beginning for Palestinians in Gaza as Israeli strikes kill at least 14",
+    "url": "https://www.newindianexpress.com/world/2027/Jan/01/a-stark-beginning-for-palestinians-in-gaza-as-israeli-strikes-kill-at-least-14",
+    "published_date": "2027-01-01"
    }
   },
   {
-   "id": "2D",
-   "direction": "down",
-   "row": 1,
-   "col": 7,
-   "answer": "TRIUMPH",
-   "clue": "British motorcycle brand that also rolls out of Bajaj's factory in Chakan",
-   "topic": "sports",
+   "id": "2A",
+   "direction": "across",
+   "row": 2,
+   "col": 4,
+   "answer": "TEHRAN",
+   "clue": "City expecting guests from Pakistan, Egypt and Qatar for Sunday's talks",
+   "topic": "current_affairs",
    "source": {
-    "title": "Intense prep, teamwork and collective effort behind Tamil Nadu women basket ball triumph",
-    "url": "https://www.newindianexpress.com/sport/2026/Dec/28/intense-prep-teamwork-and-collective-effort-behind-tamil-nadu-women-basket-ball-triumph",
-    "published_date": "2026-12-29"
+    "title": "Iran will meet with regional foreign ministers as tensions rise",
+    "url": "https://www.newindianexpress.com/world/2027/Jan/01/iran-will-meet-with-regional-foreign-ministers-as-tensions-rise",
+    "published_date": "2027-01-01"
    }
   },
   {
    "id": "3D",
    "direction": "down",
-   "row": 1,
-   "col": 9,
-   "answer": "DRAFT",
-   "clue": "Process by which Pranav Prince and Siya Deodhar will get their 3x3 team-mates",
-   "topic": "sports",
-   "source": {
-    "title": "India Basketball League announces captains to lead 3x3 teams",
-    "url": "https://www.newindianexpress.com/sport/sports-news/2026/Dec/29/india-basketball-league-announces-captains-to-lead-3x3-teams",
-    "published_date": "2026-12-29"
-   }
-  },
-  {
-   "id": "4D",
-   "direction": "down",
    "row": 3,
    "col": 3,
-   "answer": "BUFFALO",
-   "clue": "Animal carrying Joemon Jyothir on a fantasy comedy's poster",
+   "answer": "NARANG",
+   "clue": "Surname of the Olympic association chief who joined Mandaviya's virtual meeting",
+   "topic": "sports",
+   "source": {
+    "title": "Sports minister and Meghalaya CM review preparation for National Games",
+    "url": "https://www.newindianexpress.com/sport/sports-news/2027/Jan/01/sports-minister-and-meghalaya-cm-review-preparation-for-national-games",
+    "published_date": "2027-01-01"
+   }
+  },
+  {
+   "id": "4A",
+   "direction": "across",
+   "row": 4,
+   "col": 3,
+   "answer": "AHSOKA",
+   "clue": "Series returning on January 20, with travels across a perilous world called Peridea",
    "topic": "entertainment",
    "source": {
-    "title": "First look of Indrajith Sukumaran’s Kaalante Thankakkudam unveiled",
-    "url": "https://www.newindianexpress.com/entertainment/2026/Dec/29/malayalamnews2026dec27first-look-of-indrajith-sukumarans-kaalante-thankakkudam-unveiled",
-    "published_date": "2026-12-29"
+    "title": "Ahsoka season two trailer unveiled",
+    "url": "https://www.cinemaexpress.com/ott/news/2027/Jan/01/ahsoka-season-two-trailer-unveiled",
+    "published_date": "2027-01-01"
    }
   },
   {
-   "id": "5A",
-   "direction": "across",
-   "row": 3,
-   "col": 6,
-   "answer": "VISA",
-   "clue": "Document that an Indian source thinks Mohamed Latheef got wrong",
-   "topic": "current_affairs",
-   "source": {
-    "title": "Maldivian presidential aide denied entry to India, held at Chennai airport for six hours: Report",
-    "url": "https://www.newindianexpress.com/india/2026/Dec/29/maldivian-presidential-aide-denied-entry-to-india-report-2",
-    "published_date": "2026-12-29"
-   }
-  },
-  {
-   "id": "6D",
+   "id": "5D",
    "direction": "down",
    "row": 5,
+   "col": 1,
+   "answer": "GOLF",
+   "clue": "Sport whose national body's September rulebook fell short of the new law",
+   "topic": "sports",
+   "source": {
+    "title": "Sports Ministry suspends BFI, IGU over governance failures, infighting and non-compliance with sports law",
+    "url": "https://www.newindianexpress.com/sport/sports-news/2027/Jan/01/sports-ministry-suspends-bfi-igu-over-governance-failures-infighting-and-non-compliance-with-sports-law",
+    "published_date": "2027-01-01"
+   }
+  },
+  {
+   "id": "6A",
+   "direction": "across",
+   "row": 6,
    "col": 5,
-   "answer": "DHAKA",
-   "clue": "Envoy Dinesh Trivedi was called in to hear a protest in this city",
+   "answer": "FIBRE",
+   "clue": "Part of the diet ICMR's study calls protective, along with calcium and dairy",
    "topic": "current_affairs",
    "source": {
-    "title": "Dhaka traps itself in extradition game",
-    "url": "https://www.newindianexpress.com/india/2026/Dec/29/dhaka-traps-itself-in-extradition-game-2",
-    "published_date": "2026-12-29"
+    "title": "Six cities report highest colorectal cancer: ICMR",
+    "url": "https://www.newindianexpress.com/india/2027/Jan/01/six-cities-report-highest-colorectal-cancer-icmr",
+    "published_date": "2027-01-01"
    }
   },
   {
    "id": "7A",
    "direction": "across",
-   "row": 6,
-   "col": 5,
-   "answer": "HOPE",
-   "clue": "Trump says America's disunity gives Tehran a certificate of this",
-   "topic": "current_affairs",
+   "row": 7,
+   "col": 1,
+   "answer": "LUNGI",
+   "clue": "Garment worn with a shirt by a film hero perched on a jeep's bonnet",
+   "topic": "entertainment",
    "source": {
-    "title": "'On one yard line with Iran': Trump blames Democrats for Iran not making peace deal",
-    "url": "https://www.newindianexpress.com/world/2026/Dec/29/on-one-yard-line-with-iran-trump-blames-democrats-for-iran-not-making-peace-deal",
-    "published_date": "2026-12-29"
+    "title": "Shane Nigam to headline Roopakoottil Light & Sounds, first look out",
+    "url": "https://www.cinemaexpress.com/malayalam/news/2027/Jan/01/shane-nigam-to-headline-roopakoottil-light-sounds-first-look-out",
+    "published_date": "2027-01-01"
    }
   },
   {
    "id": "8A",
    "direction": "across",
-   "row": 9,
-   "col": 1,
-   "answer": "POOJA",
-   "clue": "It came before the first shot of a youthful comedy in Venjaramoodu",
-   "topic": "entertainment",
+   "row": 8,
+   "col": 5,
+   "answer": "RAPID",
+   "clue": "Chess speed that sits between a long think and a mad scramble",
+   "topic": "sports",
    "source": {
-    "title": "Vaazha 2-fame Devaraj T R to headline S Vipin's next after Vyasanasametham Bandhumithradhikal",
-    "url": "https://www.newindianexpress.com/entertainment/2026/Dec/29/malayalamnews2026dec27vaazha-2-fame-devaraj-t-r-to-headline-s-vipins-next-after-vyasanasametham-bandhumithradhikal",
-    "published_date": "2026-12-29"
+    "title": "World rapid champ Pranav on self-learning, playing against top players and more",
+    "url": "https://www.newindianexpress.com/sport/sports-news/2027/Jan/01/world-rapid-champ-pranav-on-self-learning-playing-against-top-players-and-more",
+    "published_date": "2027-01-01"
    }
   }
  ],
@@ -131,83 +131,79 @@
    "persona": "sports_fan",
    "attempts": [
     {
-     "word": "2D",
-     "guess": "TRIUMPH"
-    },
-    {
-     "word": "1A",
-     "guess": "HEAT"
-    },
-    {
      "word": "3D",
-     "guess": "DRAFT"
+     "guess": "NARANG"
     },
     {
-     "word": "5A",
-     "guess": "VISA"
-    },
-    {
-     "word": "6D",
-     "guess": "DHAKA"
-    },
-    {
-     "word": "7A",
-     "guess": "HOPE"
-    },
-    {
-     "word": "4D",
-     "guess": ""
+     "word": "5D",
+     "guess": "GOLF"
     },
     {
      "word": "8A",
-     "guess": "POOJA"
+     "guess": "RAPID"
     },
     {
-     "word": "4D",
+     "word": "7A",
+     "guess": "LUNGI"
+    },
+    {
+     "word": "6A",
+     "guess": "FIBRE"
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    },
+    {
+     "word": "4A",
+     "guess": "AHSOKA"
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    },
+    {
+     "word": "2A",
      "guess": ""
     }
    ],
    "gave_up": false,
-   "words_solved": 7
+   "words_solved": 6
   },
   {
    "persona": "entertainment_fan",
    "attempts": [
     {
-     "word": "4D",
-     "guess": "BUFFALO"
+     "word": "4A",
+     "guess": "AHSOKA"
     },
     {
-     "word": "1A",
-     "guess": "RAIN"
-    },
-    {
-     "word": "2D",
-     "guess": "TRIUMPH"
-    },
-    {
-     "word": "3D",
-     "guess": "DRAFT"
+     "word": "1D",
+     "guess": "CEASEFIRE"
     },
     {
      "word": "8A",
-     "guess": "POOJA"
-    },
-    {
-     "word": "5A",
-     "guess": "VISA"
-    },
-    {
-     "word": "6D",
-     "guess": "DHAKA"
-    },
-    {
-     "word": "1A",
-     "guess": ""
+     "guess": "RAPID"
     },
     {
      "word": "7A",
-     "guess": "HOPE"
+     "guess": "LUNGI"
+    },
+    {
+     "word": "6A",
+     "guess": "FIBRE"
+    },
+    {
+     "word": "2A",
+     "guess": "TEHRAN"
+    },
+    {
+     "word": "5D",
+     "guess": "GOLF"
+    },
+    {
+     "word": "3D",
+     "guess": ""
     }
    ],
    "gave_up": false,
@@ -217,40 +213,40 @@
    "persona": "current_affairs_fan",
    "attempts": [
     {
-     "word": "6D",
-     "guess": "DHAKA"
+     "word": "1D",
+     "guess": "CEASEFIRE"
     },
     {
-     "word": "7A",
-     "guess": "HOPE"
-    },
-    {
-     "word": "5A",
-     "guess": "VISA"
-    },
-    {
-     "word": "2D",
-     "guess": "TRIUMPH"
-    },
-    {
-     "word": "3D",
-     "guess": "DRAFT"
-    },
-    {
-     "word": "1A",
-     "guess": "GUST"
-    },
-    {
-     "word": "4D",
-     "guess": ""
+     "word": "2A",
+     "guess": "TEHRAN"
     },
     {
      "word": "8A",
+     "guess": "RAPID"
+    },
+    {
+     "word": "6A",
+     "guess": "FIBRE"
+    },
+    {
+     "word": "5D",
+     "guess": "GOLF"
+    },
+    {
+     "word": "7A",
+     "guess": "LUNGI"
+    },
+    {
+     "word": "4A",
+     "guess": ""
+    },
+    {
+     "word": "3D",
      "guess": ""
     }
    ],
    "gave_up": false,
-   "words_solved": 5
+   "words_solved": 6
   }
  ]
 }

@@ -17,7 +17,7 @@ from engine.site import WEB, SiteError, build_site
 ROOT = Path(__file__).parent.parent
 COMMANDS = {
     "rounds": ("learn: 5 rounds, each on another day's news", [f"2026-12-{d}" for d in (21, 22, 23, 24, 25)]),
-    "finals": ("the trained creator makes the 3 puzzles to send", [f"2026-12-{d}" for d in (29, 30, 31)]),
+    "finals": ("the trained creator makes the 3 puzzles to send", ["2027-01-01", "2026-12-30", "2026-12-31"]),
     "compare": ("the first creator against the last, on days neither has seen", [f"2026-12-{d}" for d in (26, 27, 28)]),
 }
 

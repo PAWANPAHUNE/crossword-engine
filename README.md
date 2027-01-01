@@ -16,7 +16,7 @@ The mean distance from the goal fell from 1.78 words to 0.70. Each made 3 puzzle
 | --- | --- | --- | --- | --- |
 | v0, unseen days | 0 of 9 | 0 of 9 | 0 of 9 | 0 of 27 |
 | v5, unseen days | 8 of 9 | 5 of 9 | 1 of 9 | 14 of 27 |
-| v5, the three finals | 2 of 3 | 2 of 3 | 0 of 3 | 4 of 9 |
+| v5, the three finals | 3 of 3 | 2 of 3 | 0 of 3 | 5 of 9 |
 
 - **The five learning rounds alone do not show improvement:** 0, 0, 1, 0 and 0 of 3 personas hit the goal. Every round
   has different news, so the comparison, where v0 and v5 work from the same days, is the evidence.
@@ -25,12 +25,16 @@ The mean distance from the goal fell from 1.78 words to 0.70. Each made 3 puzzle
   8. After both it wrote stricter lessons. Round 5 was still made by v4; v5 was first tested in the comparison and the
   finals ([improvement log](output/improvement_log.md)).
 - **The finals** ([1](output/finals/final-1.json), [2](output/finals/final-2.json), [3](output/finals/final-3.json)) were
-  0.67 words from the goal on average.
+  0.56 words from the goal on average. They use the news of 1 January, 30 December and 31 December.
+- **One final was replaced.** The task asks for the day before sending, and sending moved from 1 to 2 January, so final 1
+  is now the 1 January puzzle. It is the only puzzle the trained creator made from that day, in live mode, played once.
+  The [29 December puzzle](output/finals-earlier/2026-12-29.json) it replaces scored 7, 7 and 5; with it, the finals
+  were 4 of 9 on target.
 
 Weak spots:
 
 - The entertainment fan is never really challenged: 7 or 8 words solved in every final.
-- VISA and DHAKA each appear in both final 1 and final 3. Nothing stops an answer from coming back on another day.
+- VISA and DHAKA were answers on both 29 and 31 December. Nothing stops an answer from coming back on another day.
 - 3 puzzles per creator is a small sample: an indication, not a proof.
 
 ## For the reviewer: three things to try first
@@ -73,7 +77,7 @@ Run everything from this folder.
 ```
 python3 -m engine rounds       # learn: 5 rounds on 21-25 Dec 2026
 python3 -m engine compare      # first creator against the last, on 26-28 Dec, which neither has seen
-python3 -m engine finals       # the 3 puzzles of the trained creator, 29-31 Dec
+python3 -m engine finals       # the 3 puzzles of the trained creator, 30 Dec to 1 Jan
 python3 check_puzzle.py output/finals/final-?.json
 
 python3 -m engine serve        # open the website here, with live mode
@@ -165,7 +169,7 @@ It took 2 hours 9 minutes.
 | --- | --- | --- | --- | --- |
 | `rounds` (5 puzzles) | 25 calls | 415k / 137k | 119 calls | 1.38M / 79k |
 | `compare` (6 puzzles, each played 3 times) | 24 calls | 478k / 169k | 439 calls | 4.81M / 281k |
-| `finals` (3 puzzles) | 12 calls | 267k / 106k | 75 calls | 918k / 52k |
+| `finals` (30 and 31 Dec, and the replaced 29 Dec) | 12 calls | 267k / 106k | 75 calls | 918k / 52k |
 
 A puzzle takes 4 Opus calls (three to propose, one to check), and a round one more for the lessons. If the first answers give
 no valid grid, that puzzle takes 4 more. The player makes one call per turn, about 12,000 tokens each, nearly all of it the

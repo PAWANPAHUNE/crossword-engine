@@ -15,7 +15,7 @@ from engine.checks import clue_problem
 from engine.fake import BANK, fake_day
 from engine.llm import ClaudeCLI, FakeModel, ModelError
 
-FINALS = ["2026-12-29", "2026-12-30", "2026-12-31"]
+FINALS = ["2027-01-01", "2026-12-30", "2026-12-31"]
 
 
 def command(*args):
@@ -188,8 +188,8 @@ class WholeRun(unittest.TestCase):
 
     def test_final_of_another_day_is_never_overwritten(self):
         before = files(self.out)
-        code, text = command("finals", "--fake", "--out", str(self.out), "--days", "2026-12-30", "2026-12-31", "2027-01-01")
-        self.assertRegex(text, "final-1.*2026-12-29")
+        code, text = command("finals", "--fake", "--out", str(self.out), "--days", "2026-12-29", "2026-12-30", "2026-12-31")
+        self.assertRegex(text, "final-1.*2027-01-01")
         self.assertNotEqual(code, 0)
         self.assertEqual(files(self.out), before)
 
@@ -291,7 +291,7 @@ class Resuming(Temporary):
         with mock.patch.dict("os.environ", COLUMNS="400"), contextlib.redirect_stdout(text), self.assertRaises(SystemExit):
             cli.parse(["finals", "--help"])
         text = " ".join(text.getvalue().split())
-        self.assertIn("default: 2026-12-29 2026-12-30 2026-12-31", text)
+        self.assertIn("default: 2027-01-01 2026-12-30 2026-12-31", text)
         self.assertRegex(text, r"other days: --days \d{4}-\d\d-\d\d \d{4}-\d\d-\d\d.*over in India")
 
     def test_fake_run_without_a_folder_stays_out_of_the_official_output(self):
