@@ -1,5 +1,9 @@
+import importlib.util
 import json
+import tempfile
 import unittest
+from pathlib import Path
+from unittest import mock
 
 from check_puzzle import LIMIT, check
 from engine import player
@@ -159,6 +163,25 @@ class Sealed(unittest.TestCase):
         self.addCleanup(setattr, player, "TURN", old)
         player.TURN = old + " "
         self.assertNotEqual(player.fingerprint(), before)
+
+    def test_fingerprint_changes_with_the_code_the_model_and_the_miss_limits(self):
+        def copy_with(old, new):
+            source = Path(player.__file__).read_text(encoding="utf-8")
+            self.assertIn(old, source)
+            with tempfile.TemporaryDirectory() as folder:
+                path = Path(folder) / "player_copy.py"
+                path.write_text(source.replace(old, new), encoding="utf-8")
+                spec = importlib.util.spec_from_file_location("player_copy", path)
+                module = importlib.util.module_from_spec(spec)
+                spec.loader.exec_module(module)
+                return module.fingerprint()
+
+        self.assertEqual(copy_with("streak + 1", "streak + 1"), player.fingerprint())  # the folder does not count
+        self.assertNotEqual(copy_with("streak + 1", "streak + 2"), player.fingerprint())
+        for name, value in (("PLAYER_MODEL", "another"), ("LIMIT", player.LIMIT | {"sports_fan": 9})):
+            before = player.fingerprint()
+            with mock.patch.object(player, name, value):
+                self.assertNotEqual(player.fingerprint(), before, name)
 
 
 if __name__ == "__main__":

@@ -114,14 +114,11 @@ def _shown(articles: Iterable[Article]) -> str:
     return "\n".join(f'<article id="{a["id"]}">\nHEADLINE: {a["title"]}\nTEXT: {a["body"]}\n</article>' for a in articles)
 
 
-def _propose(day: str, articles: list[Article], lessons: list[dict], llm: Model, more: str = "") -> dict[str, list]:
-    found = {}
+def _questions(day: str, articles: list[Article], lessons: list[dict], more: str = "") -> dict[str, str]:
+    """The prompt that asks for answers and clues, for each topic."""
     rules = LESSONS.format(lessons="\n".join(f"- {x['text']}" for x in lessons)) if lessons else ""
-    for topic in TOPICS:
-        prompt = PROPOSE.format(topic=topic, day=day, articles=_shown(a for a in articles if a["topic"] == topic),
-                                count=PER_TOPIC, inside=IN_HEADLINE, lessons=rules, more=more)
-        found[topic] = ask_list(llm, CREATOR_MODEL, SETTER, prompt, "candidates")
-    return found
+    return {topic: PROPOSE.format(topic=topic, day=day, articles=_shown(a for a in articles if a["topic"] == topic),
+                                  count=PER_TOPIC, inside=IN_HEADLINE, lessons=rules, more=more) for topic in TOPICS}
 
 
 def judge(candidates: list[dict], articles: list[Article], llm: Model) -> tuple[list[dict], list[dict[str, str]]]:
@@ -179,9 +176,12 @@ def create(day: str, articles: list[Article], state: dict, llm: Model, puzzle_id
     pool: list[dict] = []
     rejected: list[dict[str, str]] = []
     asked, dropped = Counter(), Counter()  # totals over both tries
+    prompts: list[str] = []
     chosen, more = None, ""
     for _ in range(2):  # the second time only when the first answers give no valid grid
-        proposed = _propose(day, articles, state["lessons"], llm, more)
+        questions = _questions(day, articles, state["lessons"], more)
+        prompts += questions.values()
+        proposed = {topic: ask_list(llm, CREATOR_MODEL, SETTER, prompt, "candidates") for topic, prompt in questions.items()}
         asked.update({t: len(items) for t, items in proposed.items()})
         on_event({"type": "candidates", "proposed": dict(asked)})
         fresh, by_code = usable_candidates((i for items in proposed.values() for i in items), articles)
@@ -195,6 +195,8 @@ def create(day: str, articles: list[Article], state: dict, llm: Model, puzzle_id
             break
         more = MORE.format(have=_have(pool), count=PER_TOPIC, used=", ".join(c["answer"] for c in pool) or "none")
     if not chosen:
+        for prompt in prompts:  # or every later run would get the same answers, and fail in the same way
+            llm.forget(CREATOR_MODEL, SETTER, prompt)
         raise CreateError(f"{day}: no valid puzzle after asking twice. There were {_have(pool)}. A puzzle needs {WORDS} words "
                           f"that cross, one per article, every topic, at least {LEAST_IN} answers in their headline and "
                           f"{LEAST_OUT} not, and {LEAST_STYLES} clue styles.")

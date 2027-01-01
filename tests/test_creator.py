@@ -1,6 +1,8 @@
 import json
 import re
+import tempfile
 import unittest
+from pathlib import Path
 from unittest import mock
 
 from check_puzzle import LIMIT, check
@@ -150,6 +152,20 @@ class Steps(unittest.TestCase):
         with self.assertRaisesRegex(creator.CreateError, "2026-01-05.*0 usable"):
             creator.create(DAY, ARTICLES, learner.new_state([DAY]), llm, "round-1")
         self.assertEqual(len(llm.asked), 6)
+
+    def test_answers_that_gave_no_puzzle_are_not_used_again_by_a_later_run(self):
+        with tempfile.TemporaryDirectory() as folder:
+            def run(answer):
+                llm = Script(answer)
+                llm.cache = Path(folder)
+                return creator.create(DAY, ARTICLES, learner.new_state([DAY]), llm, "round-1")[0], llm
+
+            with self.assertRaises(creator.CreateError):  # readable, but too few words for a grid
+                run(lambda p: good_answer(p) if "<candidates>" in p else json.dumps({"candidates": json.loads(good_answer(p))["candidates"][:1]}))
+            puzzle, llm = run(good_answer)
+            self.assertEqual(check(puzzle), [])
+            again, llm = run(good_answer)
+            self.assertEqual((again, llm.asked), (puzzle, []))  # answers that did give a puzzle are kept
 
 
 if __name__ == "__main__":

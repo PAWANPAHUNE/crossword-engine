@@ -28,7 +28,8 @@ def parse(argv: list[str] | None) -> argparse.Namespace:
     for name, (what, days) in COMMANDS.items():
         one = commands.add_parser(name, help=what, description=what)
         one.add_argument("--fake", action="store_true", help="made-up news and a stand-in model: offline and free")
-        one.add_argument("--days", nargs="+", default=days, metavar="YYYY-MM-DD", help=f"default: {' '.join(days)}")
+        one.add_argument("--days", nargs="+", default=days, metavar="YYYY-MM-DD", help=f"default: {' '.join(days)}; for other days: "
+                         "--days 2026-12-16 2026-12-17; take days that are over in India, or their news is incomplete")
         one.add_argument("--out", type=Path, help="folder for the results; default: output, or output-fake with --fake")
     for name, what in (("site", "copy the results into web/data, for publishing"),
                        ("serve", "open the website on this computer, with live mode")):

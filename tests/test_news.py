@@ -2,8 +2,10 @@ import io
 import json
 import tempfile
 import unittest
+from datetime import datetime
 from http.client import IncompleteRead
 from pathlib import Path
+from unittest import mock
 from urllib.error import HTTPError, URLError
 
 from engine import news
@@ -126,6 +128,19 @@ class LoadDay(unittest.TestCase):
             self.fail(f"fetched {url}")
 
         self.assertEqual(self.load(no_network), first)
+
+    def test_day_that_is_not_over_in_india_is_fetched_every_time_and_never_kept(self):
+        class Evening(datetime):
+            @classmethod
+            def now(cls, tz=None):
+                return cls(2026, 1, 5, 23, 59, tzinfo=news.IST).astimezone(tz)
+
+        with mock.patch.object(news, "datetime", Evening):
+            self.assertEqual(len(self.load(site(full_day(4)))), 20)
+            self.assertTrue([line for line in self.log if "not over in India" in line])
+            self.assertEqual(list(self.dir.iterdir()), [])
+            (self.dir / f"{DAY}.json").write_text(json.dumps({"version": news.VERSION, "articles": []}))
+            self.assertEqual(len(self.load(site(full_day(4)))), 20)
 
     def test_cinema_express_fills_entertainment_up_to_the_cap_after_the_first_source(self):
         cinema = {f"/{s}/news/2026/Jan/05/{s}-{i}": page(f"{s} film {i}") for s in ("tamil", "english") for i in range(9)}

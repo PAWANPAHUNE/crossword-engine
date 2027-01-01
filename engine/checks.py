@@ -70,6 +70,10 @@ def _problem(item: dict, articles: dict[str, Article]) -> str | None:
         return "evidence is not in the article"
     if not answer_in_text(answer, evidence):
         return "answer is not in the evidence as whole words"
+    # The evidence may stop inside a word of the article (Sun|rise). A capital in mid-word is a seam between paragraphs.
+    texts = [_plain(article[part]) for part in ("title", "body")]
+    if not any(answer_in_text(answer, t) for text in texts for t in (text, re.sub(r"(?<=[a-z0-9])(?=[A-Z])", " ", text))):
+        return "answer is not in the article as whole words"
     return None
 
 

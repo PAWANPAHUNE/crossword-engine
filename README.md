@@ -40,7 +40,7 @@ Each command takes `--out FOLDER` and `--fake`; the first three also take `--day
 
 - `--fake` uses made-up news and a stand-in model. It is offline, free and quick, and writes to `output-fake/` unless you
   name a folder. It shows that the loop works, not how good the creator is; the reports say so at the top.
-- **Stopped?** Give the same command again. Finished puzzles are never made or played again, and every model answer is
+- **Stopped?** Give the same command again. Finished puzzles are never made or played again, and every usable model answer is
   kept in `data/cache/`. At a usage limit the run waits and tries again every 10 minutes.
 - A folder holds one run. Other days, another kind of model or a changed player are refused instead of mixed in.
 

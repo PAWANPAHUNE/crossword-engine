@@ -9,10 +9,12 @@ import json
 import re
 import unicodedata
 from collections.abc import Callable, Iterable
+from pathlib import Path
 
 from check_puzzle import LIMIT
 from engine.llm import PLAYER_MODEL, Model, find_object
 
+SOURCE = Path(__file__).read_text(encoding="utf-8")  # read once, so that it is the code that runs
 BODY_WORDS = 600  # of each article in the own topic
 READS = {"sports_fan": "sports: cricket, football and every other game",
          "entertainment_fan": "films, music and celebrities",
@@ -40,8 +42,8 @@ That last reply could not be used. Reply with only the JSON, and choose a word f
 
 
 def fingerprint() -> str:
-    """Stays the same as long as the model, the prompts and the rules of play do."""
-    fixed = [PLAYER_MODEL, SYSTEM, TURN, AGAIN, BODY_WORDS, LIMIT]
+    """Stays the same as long as the model, the miss limits and everything in this file do, even a comment."""
+    fixed = [SOURCE, PLAYER_MODEL, SYSTEM, TURN, AGAIN, BODY_WORDS, LIMIT]
     return hashlib.sha256(json.dumps(fixed, sort_keys=True).encode()).hexdigest()[:12]
 
 

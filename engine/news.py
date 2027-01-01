@@ -177,21 +177,24 @@ def _collect(day: str, get: Callable[[str], str], log: Callable[[str], None]) ->
 
 def load_day(day: str, cache: Path = CACHE, get: Callable[[str], str] | None = None,
              log: Callable[[str], None] = print) -> list[Article]:
-    """The day's articles, up to 12 per topic. Read from the cache when it is there, otherwise fetched once."""
+    """The day's articles, up to 12 per topic. Fetched once and then read from the cache, but only when the day is over."""
     day = date.fromisoformat(day).isoformat()
     path = cache / f"{day}.json"
-    if path.exists():
+    over = day < datetime.now(IST).date().isoformat()  # asked before fetching, which can go on past midnight
+    if not over:
+        log(f"warning: {day} is not over in India; its news is incomplete, so it is not kept")
+    elif path.exists():
         cached = json.loads(path.read_text(encoding="utf-8"))
         if isinstance(cached, dict) and cached.get("version") == VERSION:
             return cached["articles"]
         log(f"{day} was cached in an older way; fetching it again")
-    if day >= datetime.now(IST).date().isoformat():
-        log(f"warning: {day} is not over in India; its cached news will be incomplete")
     articles = _collect(day, get or Fetcher().get, log)
     counts = count_topics(articles)
     if min(counts.values()) < LEAST:
         raise NewsError(f"{day} has too little news: " + ", ".join(f"{t} {n}" for t, n in counts.items())
                         + f"; each topic needs at least {LEAST}")
+    if not over:
+        return articles
     cache.mkdir(parents=True, exist_ok=True)
     part = path.with_suffix(".part")
     part.write_text(json.dumps({"version": VERSION, "articles": articles}, ensure_ascii=False, indent=1),
