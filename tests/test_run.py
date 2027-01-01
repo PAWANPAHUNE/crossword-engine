@@ -10,7 +10,7 @@ from unittest import mock
 
 from check_puzzle import LIMIT, check
 from engine import __main__ as cli
-from engine import creator, learner, news, player, run
+from engine import creator, learner, news, player, report, run
 from engine.checks import clue_problem
 from engine.fake import BANK, fake_day
 from engine.llm import FakeModel, ModelError
@@ -126,6 +126,7 @@ class WholeRun(unittest.TestCase):
         for needed in ("fake model", "Round 5", "expected", "first 600 words", player.fingerprint(), log[0]["lessons_added"][0]["text"],
                        log[0]["weight_changes"][0]["label"]):
             self.assertIn(needed, text)
+        self.assertIn("weights overlap: one easy or hard puzzle moves several of them at once, so read them together", text)
         for k in range(1, 6):  # what the creator did with what it knew: the clue styles it chose
             words = load(self.out / f"rounds/round-{k}.trace.json")["words"]
             mix = ", ".join(f"{sum(w['style'] == s for w in words)} {s}" for s in ("direct", "headline", "body"))
@@ -193,6 +194,36 @@ class WholeRun(unittest.TestCase):
         self.assertEqual(files(self.out), before)
 
 
+class Verdict(unittest.TestCase):
+    """What the comparison claims. Each list has the words solved per persona, on one day, played once."""
+
+    def text(self, before, after):
+        def version(solved):
+            away = [max(5 - s, s - 6, 0) for s in solved]
+            return {"in_band_share": round(away.count(0) / len(away), 4), "mean_distance": round(sum(away) / len(away), 4),
+                    "plays": [{"day": "2026-12-26", "persona": who, "replicate": 0, "solved": s} for who, s in zip(LIMIT, solved)]}
+
+        return report.comparison({"days": ["2026-12-26"], "replicates": 1,
+                                  "versions": {"v0": version(before), "v5": version(after)}}, False)
+
+    def test_closer_needs_all_three_signs(self):
+        self.assertIn("v5 was closer to the goal than v0", self.text([1, 2, 5], [3, 5, 5]))
+        self.assertIn("v5 was closer to the goal than v0", self.text([1, 1, 5], [3, 3, 5]))  # the share stayed the same
+
+    def test_mixed_when_the_signs_disagree(self):
+        for before, after in [([0, 5, 2], [3, 4, 3]),  # closer on average and in more plays, but fewer in the goal
+                              ([0, 4, 4], [4, 3, 3]),  # closer on average, farther in more
+                              ([0, 2, 5], [3, 1, 5]),  # closer on average, as many closer as farther
+                              ([4, 4, 5], [5, 5, 0])]:  # farther on average, closer in more plays
+            text = self.text(before, after)
+            self.assertIn("The result is mixed", text, (before, after))
+            self.assertNotIn("v5 was closer to the goal than", text)
+
+    def test_worse_and_equal_are_said_plainly(self):
+        self.assertIn("v5 did worse than v0", self.text([5, 5, 5], [5, 5, 1]))
+        self.assertIn("v5 was no closer to the goal than v0", self.text([5, 4, 2], [5, 4, 2]))
+
+
 class Resuming(Temporary):
     DAYS = ("--days", "2026-12-21", "2026-12-22", "2026-12-23")
 
@@ -254,6 +285,14 @@ class Resuming(Temporary):
         for days in (["2026-13-01"], ["2026-12-21", "2026-12-21"]):
             code, _ = command("rounds", "--fake", "--out", str(self.folder()), "--days", *days)
             self.assertNotEqual(code, 0, days)
+
+    def test_help_says_how_to_take_other_days(self):
+        text = io.StringIO()
+        with mock.patch.dict("os.environ", COLUMNS="400"), contextlib.redirect_stdout(text), self.assertRaises(SystemExit):
+            cli.parse(["finals", "--help"])
+        text = " ".join(text.getvalue().split())
+        self.assertIn("default: 2026-12-29 2026-12-30 2026-12-31", text)
+        self.assertRegex(text, r"other days: --days \d{4}-\d\d-\d\d \d{4}-\d\d-\d\d.*over in India")
 
     def test_fake_run_without_a_folder_stays_out_of_the_official_output(self):
         args = cli.parse(["rounds", "--fake"])

@@ -10,7 +10,7 @@ import subprocess
 import tempfile
 import time
 from collections import Counter
-from collections.abc import Callable
+from collections.abc import Callable, Iterable
 from pathlib import Path
 
 from engine.fake import BANK
@@ -37,19 +37,33 @@ class Model:
         self.tokens_in: Counter[str] = Counter()
         self.tokens_out: Counter[str] = Counter()
 
-    def complete(self, model: str, system: str, prompt: str, replicate: int = 0) -> str:
+    def _path(self, model: str, system: str, prompt: str, replicate: int = 0) -> Path | None:
         key = hashlib.sha256(json.dumps([model, system, prompt, replicate]).encode()).hexdigest()
-        path = self.cache / f"{key}.json" if self.cache else None
+        return self.cache / f"{key}.json" if self.cache else None
+
+    def complete(self, model: str, system: str, prompt: str, replicate: int = 0,
+                 usable: Callable[[str], bool] = lambda answer: True, again: Iterable[str] = ()) -> str:
+        """While the answer is not usable, the questions in `again` are asked. A usable answer is kept under `prompt`,
+        whichever question it came from; an unusable one is never kept, so a later run asks again."""
+        path = self._path(model, system, prompt, replicate)
         if path and path.exists():
             self.reused[model] += 1
             return json.loads(path.read_text(encoding="utf-8"))["answer"]
-        answer, tokens_in, tokens_out = self._ask(model, system, prompt, replicate)
-        self.calls[model] += 1
-        self.tokens_in[model] += tokens_in
-        self.tokens_out[model] += tokens_out
-        if path:
-            save_json(path, {"model": model, "replicate": replicate, "answer": answer})
+        for question in (prompt, *again):
+            answer, tokens_in, tokens_out = self._ask(model, system, question, replicate)
+            self.calls[model] += 1
+            self.tokens_in[model] += tokens_in
+            self.tokens_out[model] += tokens_out
+            if usable(answer):
+                if path:
+                    save_json(path, {"model": model, "replicate": replicate, "answer": answer})
+                break
         return answer
+
+    def forget(self, model: str, system: str, prompt: str) -> None:
+        """Drop a kept answer that was readable but led nowhere, so that a later run asks again."""
+        if path := self._path(model, system, prompt):
+            path.unlink(missing_ok=True)
 
     def _ask(self, model: str, system: str, prompt: str, replicate: int) -> tuple[str, int, int]:
         """The answer, tokens in and tokens out."""
@@ -207,11 +221,14 @@ def find_object(text: str, *keys: str) -> dict | None:
 
 
 def ask_list(llm: Model, model: str, system: str, prompt: str, key: str) -> list:
-    """The list under `key` in the JSON answer. Asks up to 3 times; each try is a new question, so none comes from the cache."""
-    for attempt in range(3):
-        again = (f'\n\nTry {attempt + 1}: the last answer could not be read. Reply with only the JSON object, '
-                 f'with the list "{key}".') if attempt else ""
-        found = find_object(llm.complete(model, system, prompt + again), key)
-        if found and isinstance(found[key], list):
-            return found[key]
-    raise ModelError(f'{model} gave no readable list "{key}" in 3 tries')
+    """The list under `key` in the JSON answer. Asks up to 3 times; only a readable answer is kept in the cache."""
+    def read(text: str) -> list | None:
+        found = find_object(text, key)
+        return found[key] if found and isinstance(found[key], list) else None
+
+    again = [f'{prompt}\n\nTry {attempt}: the last answer could not be read. Reply with only the JSON object, '
+             f'with the list "{key}".' for attempt in (2, 3)]
+    found = read(llm.complete(model, system, prompt, usable=lambda text: read(text) is not None, again=again))
+    if found is None:
+        raise ModelError(f'{model} gave no readable list "{key}" in 3 tries')
+    return found

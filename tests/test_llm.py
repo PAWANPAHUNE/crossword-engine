@@ -130,6 +130,23 @@ class Json(unittest.TestCase):
         with self.assertRaisesRegex(llm.ModelError, "items"):
             llm.ask_list(model, "m", "s", "give items", "items")
 
+    def test_only_a_readable_list_is_kept_so_a_later_run_can_do_better(self):
+        answers = ["no", "no", "no", "no", '{"items": [1]}']
+
+        class Model(llm.Model):
+            def _ask(self, model, system, prompt, replicate):
+                return answers.pop(0), 0, 0
+
+        with tempfile.TemporaryDirectory() as folder:
+            def run():
+                return llm.ask_list(Model(Path(folder)), "m", "s", "give items", "items")
+
+            with self.assertRaises(llm.ModelError):
+                run()
+            self.assertEqual(run(), [1])
+            self.assertEqual(run(), [1])  # the good answer came on the second try, and is still asked for only once
+        self.assertEqual(answers, [])
+
 
 if __name__ == "__main__":
     unittest.main()

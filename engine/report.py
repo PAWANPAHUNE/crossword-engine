@@ -25,7 +25,7 @@ def improvement_log(entries: list[dict], traces: list[dict], fake: bool) -> str:
     text = (f"# Improvement log\n\n{FAKE if fake else ''}Written by the code after every round. The goal is that each persona solves "
             f"{BAND[0]} or {BAND[1]} of the 8 words. \"Expected\" is what the creator predicted before anybody played.\n\n"
             f"The player is {models}. It reads every headline, and the first {BODY_WORDS} words of each article in its own "
-            "topic. Its fingerprint (a hash of its model, prompts and rules) was "
+            "topic. Its fingerprint (a hash of its code with the prompts, its model and its miss limits) was "
             f"{', '.join(f'`{f}`' for f in dict.fromkeys(e['player_fingerprint'] for e in entries))} in every round.\n\n## All rounds\n\n")
     text += _table(["Round", "News of", "Creator", *(f"{n}: solved (expected)" for n in NAMES.values()), "In 5-6", "Mean miss of the prediction"],
                    [[e["round"], e["news_date"], f"v{e['creator_version']}",
@@ -33,7 +33,8 @@ def improvement_log(entries: list[dict], traces: list[dict], fake: bool) -> str:
                      f"{sum(p['in_band'] for p in e['personas'].values())} of {len(LIMIT)}",
                      f"{mean(abs(p['solved'] - p['predicted']) for p in e['personas'].values()):.1f} words"] for e in entries])
     text += ("Weights are on the log-odds scale: 0 means no effect, and +1 lifts a 50% chance of solving a word to 73%. "
-             "\"Easier\" and \"harder\" compare the new estimate with the one before.\n\n")
+             "\"Easier\" and \"harder\" compare the new estimate with the one before. "
+             "The weights overlap: one easy or hard puzzle moves several of them at once, so read them together.\n\n")
     for e, trace in zip(entries, traces, strict=True):
         words = trace["words"]
         text += f"## Round {e['round']}: news of {e['news_date']}, puzzle by creator v{e['creator_version']}\n\n"
@@ -65,8 +66,16 @@ def comparison(data: dict, fake: bool) -> str:
     pairs = [(day, who, distance(before, day, who), distance(after, day, who)) for day in days for who in LIMIT]
     closer, farther = sum(b < a for *_, a, b in pairs), sum(b > a for *_, a, b in pairs)
     gain = before["mean_distance"] - after["mean_distance"]
-    verdict = (f"{new} was closer to the goal than {old} on these days." if gain > 0 else
-               f"{new} was no closer to the goal than {old} on these days: this does not show an improvement.")
+    signs = (gain, after["in_band_share"] - before["in_band_share"], closer - farther)  # above 0: better
+    if signs[0] > 0 and signs[1] >= 0 and signs[2] > 0:
+        verdict = f"{new} was closer to the goal than {old} on these days."
+    elif max(signs) > 0:
+        verdict = (f"The result is mixed: {new} did better than {old} on these days by some of these measures, but not by all. "
+                   "This does not show an improvement.")
+    elif min(signs) < 0:
+        verdict = f"{new} did worse than {old} on these days."
+    else:
+        verdict = f"{new} was no closer to the goal than {old} on these days: this does not show an improvement."
     text = (f"# Creator {old} against {new}\n\n{FAKE if fake else ''}Both made one puzzle from the news of each of {', '.join(days)}, days that "
             f"neither had seen. Each puzzle was played {repeats} times by each persona. Nothing here was used for learning.\n\n")
     text += _table(["Creator", f"Plays with {BAND[0]} or {BAND[1]} solved", "Mean distance from the goal, in words"],

@@ -61,6 +61,20 @@ class UsableCandidates(unittest.TestCase):
         good = candidate(answer="MOSS", evidence='he added. "When Moss bowled')
         self.assertEqual(len(checks.usable_candidates([good], [article])[0]), 1)
 
+    def test_evidence_cut_inside_a_word_does_not_make_an_answer(self):
+        article = ARTICLE | {"body": "Shares of Sunrise rose on Monday."}
+        kept, dropped = checks.usable_candidates([candidate(answer="SUN", evidence="Shares of Sun")], [article])
+        self.assertEqual(kept, [])
+        self.assertIn("not in the article as whole words", dropped[0]["reason"])
+
+    def test_answer_at_a_seam_between_glued_paragraphs_is_kept(self):
+        for body, answer, evidence in [("A big night in SpainMadrid needed a goal.", "MADRID", "Madrid needed a goal"),
+                                       ("A big night in SpainMadrid needed a goal.", "SPAIN", "A big night in Spain"),
+                                       ("The film is Lantern 2Moss plays the lead.", "MOSS", "Moss plays the lead"),
+                                       ("The coach is Zo\u00ebBrandt is her captain.", "BRANDT", "Brandt is her captain")]:
+            kept, dropped = checks.usable_candidates([candidate(answer=answer, evidence=evidence)], [ARTICLE | {"body": body}])
+            self.assertEqual([c["answer"] for c in kept], [answer], dropped)
+
     def test_bad_candidates_are_dropped_with_a_reason(self):
         for changes, reason in [
             ({"answer": "Wicket"}, "A-Z"), ({"answer": "AB"}, "3 to 9"), ({"answer": "ABCDEFGHIJ"}, "3 to 9"),
