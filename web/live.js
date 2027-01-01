@@ -42,10 +42,10 @@ export default async function live({ onleave }) {
 
   async function go(e) {
     e.preventDefault();
-    let grid = null, notes = {}, reached = -1, ended = false;
+    let grid = null, notes = {}, step = 0, ended = false;
     const letters = new Map(), solved = Object.fromEntries(IDS.map(p => [p, []])), gaveUp = {}, began = Date.now();
     const draw = (motion = false) => {
-      stages.replaceChildren(...STAGES.map(([type, name], i) => h("li", { class: ended || i < reached ? "past" : i === reached ? "now" : null, "aria-current": i === reached && !ended ? "step" : null }, h("b", {}, name), notes[type] && h("span", {}, notes[type]))));
+      stages.replaceChildren(...STAGES.map(([type, name], i) => h("li", { class: ended || i < step ? "past" : i === step ? "now" : null, "aria-current": i === step && !ended ? "step" : null }, h("b", {}, name), notes[type] && h("span", {}, notes[type]))));
       sheet.replaceChildren(grid ? plate(grid, { motion, letters, title: "The grid, filling as the readers solve words", layers: IDS.map(p => ({ ink: READERS[p].ink, words: solved[p], off: ended ? distance(solved[p].length) : 0 })) })
         : h("p", { class: "waiting" }, "The grid appears here once the maker has chosen it."));
       scores.replaceChildren(...IDS.map(p => strip(READERS[p].ink, solved[p].length, { name: READERS[p].name, note: gaveUp[p] && "gave up" })));
@@ -70,14 +70,17 @@ export default async function live({ onleave }) {
           continue;
         }
         const i = STAGES.findIndex(([type]) => type === e.type);
-        if (i > reached) reached = i;
+        if (i >= 0 && i < 4) step = i + 1; // the engine reports a step when it is finished; a second request for words goes back
         if (detail(e)) notes[e.type] = detail(e);
-        if (e.type === "layout" && (e.words || e.slots)?.every(w => w.row && w.col && (w.answer || w.length))) grid = squares({ words: e.words || e.slots });
+        if (e.type === "layout") grid = squares(e);
         if (e.type === "turn" && READERS[e.persona]) {
           if (e.correct) { solved[e.persona].push(e.word); fill(e.word)?.(e.guess); }
           feed.prepend(h("li", {}, h("i", { class: `dot ${READERS[e.persona].ink}` }), h("span", { class: "sr" }, READERS[e.persona].name), h("b", {}, e.word), h("span", {}, e.guess || "no idea"), icon(e.correct ? "yes" : "no"), h("span", { class: "sr" }, e.correct ? "right" : "miss")));
         }
-        if (e.type === "result" && e.persona) gaveUp[e.persona] = e.gave_up;
+        if (e.type === "result") {
+          gaveUp[e.persona] = e.gave_up;
+          if (Object.keys(gaveUp).length === IDS.length) step = 5;
+        }
         draw();
       }
       if (!ended) throw new Error("The run stopped before it finished. Look at the terminal for the reason.");

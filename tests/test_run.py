@@ -13,7 +13,7 @@ from engine import __main__ as cli
 from engine import creator, learner, news, player, run
 from engine.checks import clue_problem
 from engine.fake import BANK, fake_day
-from engine.llm import FakeModel, ModelError
+from engine.llm import ClaudeCLI, FakeModel, ModelError
 
 FINALS = ["2026-12-29", "2026-12-30", "2026-12-31"]
 
@@ -258,6 +258,76 @@ class Resuming(Temporary):
     def test_fake_run_without_a_folder_stays_out_of_the_official_output(self):
         args = cli.parse(["rounds", "--fake"])
         self.assertEqual((args.out.name, cli.parse(["rounds"]).out.name), ("output-fake", "output"))
+
+
+class Website(Temporary):
+    """`site` and `serve`, without opening a port: what they hand to the page and what they leave alone."""
+
+    def setUp(self):
+        self.out = self.folder()
+        command("rounds", "--fake", "--out", str(self.out), "--days", "2026-12-21", "2026-12-22")
+        self.web = self.folder()
+        self.web.mkdir()
+        (self.web / "index.html").write_text("the page")
+        self.addCleanup(mock.patch.stopall)
+        mock.patch.object(cli, "WEB", self.web).start()
+
+    def serve(self, *args, during=lambda *a: None):
+        with mock.patch.object(cli, "serve", side_effect=during) as served:
+            code, text = command("serve", "--out", str(self.out), *args)
+        return code, text, served
+
+    def test_site_copies_the_results_into_the_website(self):
+        code, text = command("site", "--fake", "--out", str(self.out))
+        self.assertEqual(code, 0, text)
+        self.assertEqual(load(self.web / "data" / "index.json")["rounds"], ["round-1", "round-2"])
+
+    def test_site_with_nothing_to_show_says_so(self):
+        code, text = command("site", "--out", str(self.folder()))
+        self.assertEqual(code, 1)
+        self.assertIn("run the rounds and finals first", text)
+
+    def test_practice_run_uses_the_last_creator_and_leaves_results_and_website_alone(self):
+        before = files(self.out), files(self.web)
+
+        def practice(run_puzzle, state, llm, web):
+            self.assertTrue(llm.fake)
+            self.assertEqual(state["version"], 2)
+            self.assertEqual((web / "index.html").read_text(), "the page")
+            self.assertEqual(load(web / "data" / "index.json")["rounds"], ["round-1", "round-2"])
+            puzzle, _ = run_puzzle("2026-12-30", state, llm, "practice-2026-12-30")
+            self.assertEqual(check(puzzle), [])
+
+        code, text, served = self.serve("--fake", during=practice)
+        self.assertEqual(code, 0, text)
+        served.assert_called_once()
+        self.assertEqual((files(self.out), files(self.web)), before)
+
+    def test_serve_takes_creator_10_after_9(self):
+        last = load(self.out / "state" / "creator_v2.json")
+        for version in (9, 10):
+            (self.out / "state" / f"creator_v{version}.json").write_text(json.dumps(last | {"version": version}))
+        self.assertEqual(self.serve("--fake")[2].call_args.args[1]["version"], 10)
+
+    def test_serve_uses_the_real_model_and_keeps_its_answers_apart_from_the_official_ones(self):
+        start = self.out / "state" / "creator_v0.json"
+        start.write_text(json.dumps(load(start) | {"fake": False}))
+        code, text, served = self.serve()
+        self.assertEqual(code, 0, text)
+        llm = served.call_args.args[2]
+        self.assertIsInstance(llm, ClaudeCLI)
+        self.assertNotEqual(llm.cache, ClaudeCLI().cache)
+
+    def test_serve_refuses_a_creator_of_another_model_or_none(self):
+        code, text, served = self.serve()
+        self.assertEqual(code, 1)
+        self.assertIn("fake model", text)
+        served.assert_not_called()
+        self.out = self.folder()
+        code, text, served = self.serve("--fake")
+        self.assertEqual(code, 1)
+        self.assertIn("run `rounds` first", text)
+        served.assert_not_called()
 
 
 class RunPuzzle(unittest.TestCase):

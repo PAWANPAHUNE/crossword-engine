@@ -5,14 +5,17 @@ import sys
 import tempfile
 import threading
 from functools import partial
-from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
+from http.server import SimpleHTTPRequestHandler
 from pathlib import Path
 
 from playwright.sync_api import sync_playwright
 
 ROOT = Path(__file__).parent.parent
 sys.path.insert(0, str(ROOT))
-from engine.serve import make_server  # noqa: E402
+from engine import run  # noqa: E402
+from engine.learner import new_state  # noqa: E402
+from engine.llm import FakeModel  # noqa: E402
+from engine.serve import Server, make_server  # noqa: E402
 from engine.site import build_site  # noqa: E402
 
 SAMPLE = ROOT / "tests" / "fixtures" / "site_output"
@@ -39,20 +42,24 @@ class Quiet(SimpleHTTPRequestHandler):
 
 def static(web: Path) -> str:
     """Like GitHub Pages: files only, no live mode."""
-    server = ThreadingHTTPServer(("127.0.0.1", 0), partial(Quiet, directory=str(web)))
+    server = Server(("127.0.0.1", 0), partial(Quiet, directory=str(web)))
     return start(server)
 
 
+HOLD = {kind: threading.Event() for kind in ("news", "layout")}  # a live run waits after these, so that the page can be looked at
+
+
 def run_puzzle(day, state, llm, puzzle_id, on_event=None):
+    """The real engine with the stand-in model, so this also checks that the page understands the engine's events."""
     if day == "2026-12-01":
         raise RuntimeError(f"Only 2 sports articles {EVIL}")
-    puzzle = json.loads((SAMPLE / "finals" / "final-2.json").read_text())
-    trace = json.loads((SAMPLE / "finals" / "final-2.trace.json").read_text())
-    on_event({"type": "layout", "words": [{**{k: w[k] for k in ("id", "direction", "row", "col")}, "length": len(w["answer"])} for w in puzzle["words"]]})
-    for persona, turns in trace["turns"].items():
-        for turn in turns:
-            on_event({"type": "turn", "persona": persona, **turn})
-    return puzzle, trace
+
+    def tell(event):
+        on_event(event)
+        if event["type"] in HOLD:
+            assert HOLD[event["type"]].wait(20)
+
+    return run.run_puzzle(day, state, llm, puzzle_id, tell)
 
 
 def play(page, url):
@@ -110,7 +117,17 @@ def live(page, url):
     page.wait_for_selector(".error:has-text('Only 2 sports articles')")
     page.fill("#day", "2026-12-30")
     page.click("text=Make a puzzle")
+    # An event tells that its step is finished, so the page has to show the next one as going on.
+    page.wait_for_selector(".stages .now:has-text('Suggesting words')")
+    assert "8 sports, 8 entertainment, 8 current affairs" in page.inner_text(".stages .past")
+    HOLD["news"].set()
+    page.wait_for_selector(".stages .now:has-text('Three readers play')")
+    notes = page.locator(".stages .past").all_inner_texts()
+    assert len(notes) == 4 and "usable" in notes[2] and "dropped" in notes[2], notes
+    assert page.locator(".sheet .blank rect").count() > 20 and not page.locator(".sheet .let").count(), "an empty grid before play"
+    HOLD["layout"].set()
     page.wait_for_selector(".answers li")
+    assert page.locator(".stages .past").count() == 6 and page.locator(".feed li").count() >= 8
     assert page.inner_text(".error") == "" and page.locator(".answers li").count() == 8
 
 
@@ -144,7 +161,7 @@ def main():
         page.set_default_timeout(5000)
         problems = []
         page.on("pageerror", lambda e: problems.append(str(e)))
-        served = start(make_server(run_puzzle, {}, "stand-in", web=copy_site(folder, "full"), port=0))
+        served = start(make_server(run_puzzle, new_state([]), FakeModel(), web=copy_site(folder, "full"), port=0))
         for check in (play, watch, live):
             check(page, served)
             print("ok", check.__name__)

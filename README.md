@@ -4,6 +4,16 @@ Two agents. The **creator** turns one day's news into a 9x9 crossword of 8 conne
 three personas who read different parts of the news. After every puzzle the creator looks at how they did and changes
 itself, so that each of them solves 5 or 6 of the 8 words. Nobody steps in between rounds.
 
+## For the reviewer: three things to try first
+
+1. **Play a puzzle, then see how the three readers did.** `python3 -m engine serve`, open the address it prints, and stay on
+   *Play*. After the last word your result is printed over theirs. This needs no sign-in and makes no model call.
+2. **See what it learned.** *Learning* shows the five rounds, what the creator changed after each, and the first creator
+   against the trained one on unseen days. *Watch* replays any game guess by guess.
+3. **Watch a new puzzle being made.** *Live*: pick a day. It uses your Claude sign-in (4 Opus calls and about 25 Haiku calls) and
+   changes nothing in the results. To see it free and offline, with made-up news and a stand-in model:
+   `python3 -m engine rounds --fake`, then `python3 -m engine serve --fake`.
+
 ## Set up
 
 - Python 3.12. No packages to install.
@@ -20,10 +30,13 @@ python3 -m engine compare      # first creator against the last, on 26-28 Dec, w
 python3 -m engine finals       # the 3 puzzles of the trained creator, 29-31 Dec
 python3 check_puzzle.py output/finals/final-?.json
 
+python3 -m engine serve        # open the website here, with live mode
+python3 -m engine site         # copy the results into web/data, for publishing
+
 python3 -m unittest discover -s tests        # no network, no model
 ```
 
-Each command takes `--days 2026-12-21 2026-12-22 ...`, `--out FOLDER` and `--fake`.
+Each command takes `--out FOLDER` and `--fake`; the first three also take `--days 2026-12-21 2026-12-22 ...`.
 
 - `--fake` uses made-up news and a stand-in model. It is offline, free and quick, and writes to `output-fake/` unless you
   name a folder. It shows that the loop works, not how good the creator is; the reports say so at the top.
@@ -37,6 +50,21 @@ Each command takes `--days 2026-12-21 2026-12-22 ...`, `--out FOLDER` and `--fak
 | `rounds/`, `finals/` | the puzzles with all three plays, and beside each a `.trace.json` with every step |
 | `compare/comparison.md`, `.json` | the first creator (v0) against the last (v5) |
 | `state/creator_v0.json` to `creator_v5.json` | everything the creator knows after each round |
+
+## The website
+
+`web/` is plain HTML, CSS and JavaScript with no build step.
+
+- **`serve`** shows the results on this computer only, at port 8000 or any free one. A live run starts from the newest
+  creator, teaches it nothing, and saves its puzzle in a temporary folder whose name is printed. Its model answers are kept
+  in `data/practice/`, apart from the official ones. One run at a time. Closing the page stops a run at its next step.
+- **`site`** copies the results into `web/data/`. Each puzzle has to pass `check_puzzle.py` first. Do not publish after
+  `site --fake`: the page then says on every screen that its data is made up. Run `site` again to replace it.
+- **GitHub Pages:** run `site`, commit `web/data/` and push. In the repository's *Settings > Pages* choose *Deploy from a
+  branch*, `main` and `/ (root)`. The address ends in `/web/`. The published page has no live mode; it says how to start it.
+
+`python3 tests/browser_check.py` tries the website in a real browser. It needs Playwright
+(`pip install playwright`, `playwright install chromium`); nothing else here does.
 
 ## How a puzzle is made
 
@@ -115,7 +143,7 @@ an answer:
 | --- | --- |
 | `news` | `news_date`, `articles` {topic: number} |
 | `candidates` | `proposed` {topic: number} |
-| `checks` | `usable`, `rejected_by_code`, `rejected_by_model` (`candidates` and `checks` come again after a second request) |
+| `checks` | `usable`, `rejected_by_code`, `rejected_by_model` (`candidates` and `checks` come again after a second request, with the totals so far) |
 | `layout` | `grid` (9 strings, `.` for a letter, `#` for empty), `words` [{id, direction, row, col, length, clue}] |
 | `turn` | `persona`, `word`, `pattern_before`, `guess`, `correct`, `miss_streak` |
 | `result` | `persona`, `words_solved`, `gave_up` |

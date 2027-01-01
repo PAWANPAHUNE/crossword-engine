@@ -178,17 +178,19 @@ def create(day: str, articles: list[Article], state: dict, llm: Model, puzzle_id
     by_id = {a["id"]: a for a in articles}
     pool: list[dict] = []
     rejected: list[dict[str, str]] = []
-    considered, chosen, more = 0, None, ""
+    asked, dropped = Counter(), Counter()  # totals over both tries
+    chosen, more = None, ""
     for _ in range(2):  # the second time only when the first answers give no valid grid
         proposed = _propose(day, articles, state["lessons"], llm, more)
-        considered += sum(map(len, proposed.values()))
-        on_event({"type": "candidates", "proposed": {t: len(items) for t, items in proposed.items()}})
+        asked.update({t: len(items) for t, items in proposed.items()})
+        on_event({"type": "candidates", "proposed": dict(asked)})
         fresh, by_code = usable_candidates((i for items in proposed.values() for i in items), articles)
         fresh = [c for c in fresh if c["answer"] not in {p["answer"] for p in pool}]
         good, by_model = judge(fresh, articles, llm)
         pool += good
         rejected += by_code + by_model
-        on_event({"type": "checks", "usable": len(pool), "rejected_by_code": len(by_code), "rejected_by_model": len(by_model)})
+        dropped.update(rejected_by_code=len(by_code), rejected_by_model=len(by_model))
+        on_event({"type": "checks", "usable": len(pool), **dropped})
         if chosen := _select(pool, state["weights"]):
             break
         more = MORE.format(have=_have(pool), count=PER_TOPIC, used=", ".join(c["answer"] for c in pool) or "none")
@@ -209,5 +211,5 @@ def create(day: str, articles: list[Article], state: dict, llm: Model, puzzle_id
               "words": [{"id": s.id, "direction": s.direction, "row": s.row, "col": s.col, "length": len(s.answer),
                          "clue": clues[s.answer]["text"]} for s in layout.slots]})
     return puzzle, {"id": puzzle_id, "news_date": day, "creator_version": state["version"],
-                    "candidates_considered": considered, "rejected": rejected, "words": words,
+                    "candidates_considered": asked.total(), "rejected": rejected, "words": words,
                     "predicted_solves": {who: round(sum(chances[who].values()), 2) for who in LIMIT}, "turns": {}}

@@ -133,6 +133,15 @@ def _trained(out: Path, days: list[str], llm: Model) -> tuple[dict, dict]:
     return first, _load(_state_path(out, len(first["days"])))
 
 
+def newest_creator(out: Path, llm: Model) -> dict:
+    """What the creator has learned so far, for practice runs; the rounds need not be finished."""
+    states = sorted((out / "state").glob("creator_v*.json"), key=lambda path: int(path.stem.removeprefix("creator_v")))
+    if not states:
+        raise RunError(f"{out} has no creator yet; run `rounds` first")
+    _check_same_run(_load(_state_path(out, 0)), out, llm)
+    return _load(states[-1])
+
+
 def finals(days: list[str], out: Path, llm: Model, on_event: OnEvent = _silent) -> list[Path]:
     """One puzzle per unseen day by the last creator, played once. Learns nothing."""
     _, state = _trained(out, days, llm)

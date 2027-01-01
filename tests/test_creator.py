@@ -1,6 +1,7 @@
 import json
 import re
 import unittest
+from unittest import mock
 
 from check_puzzle import LIMIT, check
 from engine import creator, learner
@@ -130,6 +131,19 @@ class Steps(unittest.TestCase):
         self.assertIn("TRAILER", rounds[3].split("</articles>")[1])  # an answer it already has
         self.assertGreaterEqual(sum(w["in_headline"] for w in trace["words"]), 2)
         self.assertEqual(check(puzzle), [])
+
+    def test_events_of_a_second_request_hold_the_totals_so_far(self):
+        def with_a_false_quote(prompt):
+            if "<candidates>" in prompt:
+                return good_answer(prompt)
+            return json.dumps({"candidates": json.loads(good_answer(prompt))["candidates"] + [item(0, evidence="Never written.")]})
+
+        events = []
+        with mock.patch.object(creator, "_select", return_value=None), self.assertRaises(creator.CreateError):
+            creator.create(DAY, ARTICLES, learner.new_state([DAY]), Script(with_a_false_quote), "round-1", events.append)
+        proposed, checks, proposed_again, checks_again = events
+        self.assertEqual(proposed_again["proposed"], {t: 2 * n for t, n in proposed["proposed"].items()})
+        self.assertEqual((checks["rejected_by_code"], checks_again["rejected_by_code"]), (3, 6))
 
     def test_hopeless_news_fails_with_a_clear_message_after_one_more_try(self):
         llm = Script(lambda p: good_answer(p) if "<candidates>" in p else json.dumps({"candidates": []}))
