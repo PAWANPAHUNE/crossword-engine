@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "v5-2026-12-26",
+ "news_date": "2026-12-26",
+ "grid": [
+  "########T",
+  "#####P##E",
+  "##B#SANTA",
+  "K#O##N###",
+  "A#X##D###",
+  "R#EMPATHY",
+  "M#R##L#U#",
+  "ASSAM##G#",
+  "#########"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "direction": "down",
+   "row": 1,
+   "col": 9,
+   "answer": "TEA",
+   "clue": "Melbourne's wet weather brought this cricket break forward by half an hour",
+   "topic": "sports",
+   "source": {
+    "title": "Australia 81-3 at tea in rain-affected third New Zealand Test",
+    "url": "https://www.newindianexpress.com/sport/cricket/2026/Dec/26/australia-81-3-at-tea-in-rain-affected-third-new-zealand-test",
+    "published_date": "2026-12-26"
+   }
+  },
+  {
+   "id": "2D",
+   "direction": "down",
+   "row": 2,
+   "col": 6,
+   "answer": "PANDAL",
+   "clue": "The fight in 'King' first moved from here to a street dance stage",
+   "topic": "entertainment",
+   "source": {
+    "title": "'King' controversy: Durga Puja fight sequence removed from SRK's movie after massive backlash",
+    "url": "https://www.newindianexpress.com/entertainment/entertainment-news/2026/Dec/26/king-controversy-goddess-durga-scene-removed-from-shah-rukh-khans-movie-after-massive-backlash",
+    "published_date": "2026-12-26"
+   }
+  },
+  {
+   "id": "3D",
+   "direction": "down",
+   "row": 3,
+   "col": 3,
+   "answer": "BOXERS",
+   "clue": "These athletes' December Nationals in Patna were put off for want of funds",
+   "topic": "sports",
+   "source": {
+    "title": "In 2026 | Indian boxers deliver inside ring, while administrators stumble outside",
+    "url": "https://www.newindianexpress.com/sport/sports-news/2026/Dec/26/in-2026-indian-boxers-deliver-inside-ring-while-administrators-stumble-outside",
+    "published_date": "2026-12-26"
+   }
+  },
+  {
+   "id": "4A",
+   "direction": "across",
+   "row": 3,
+   "col": 5,
+   "answer": "SANTA",
+   "clue": "His name is on the market spell where small-caps averaged 4.3%",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Prospects of Nifty year-end rally look uncertain this time",
+    "url": "https://www.newindianexpress.com/business/2026/Dec/26/prospects-of-nifty-year-end-rally-look-uncertain-this-time",
+    "published_date": "2026-12-26"
+   }
+  },
+  {
+   "id": "5D",
+   "direction": "down",
+   "row": 4,
+   "col": 1,
+   "answer": "KARMA",
+   "clue": "The 'Irandu Vaanam' review begins by grumbling about this old idea",
+   "topic": "entertainment",
+   "source": {
+    "title": "Irandu Vaanam Movie Review: A gentle tale of defiant love",
+    "url": "https://www.newindianexpress.com/entertainment/review/2026/Dec/26/tamilreview2026dec25irandu-vaanam-movie-review-a-gentle-tale-of-defiant-love",
+    "published_date": "2026-12-26"
+   }
+  },
+  {
+   "id": "6A",
+   "direction": "across",
+   "row": 6,
+   "col": 3,
+   "answer": "EMPATHY",
+   "clue": "Soft skill a new Dhanlaxmi Bank boss could use, besides settling quarrels",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Dhanlaxmi Bank hunts for CEO with ‘resolution skills, emotional intelligence’",
+    "url": "https://www.newindianexpress.com/business/2026/Dec/26/dhanlaxmi-bank-hunts-for-ceo-with-resolution-skills-emotional-intelligence",
+    "published_date": "2026-12-26"
+   }
+  },
+  {
+   "id": "7D",
+   "direction": "down",
+   "row": 6,
+   "col": 8,
+   "answer": "HUG",
+   "clue": "Jiiva's 'Thagappan' keeps viewers waiting till the end for this",
+   "topic": "entertainment",
+   "source": {
+    "title": "Thagappan Movie Review: Jiiva shoulders an imperfect emotional drama that is all heart",
+    "url": "https://www.newindianexpress.com/entertainment/review/2026/Dec/26/tamilreview2026dec24thagappan-movie-review-jiiva-shoulders-an-imperfect-emotional-drama-that-is-all-heart",
+    "published_date": "2026-12-26"
+   }
+  },
+  {
+   "id": "8A",
+   "direction": "across",
+   "row": 8,
+   "col": 1,
+   "answer": "ASSAM",
+   "clue": "Indian badminton's third-term chief has a day job running this state",
+   "topic": "sports",
+   "source": {
+    "title": "Himanta Biswa Sarma BAI president as office bearers re-elected unanimously",
+    "url": "https://www.newindianexpress.com/sport/sports-news/2026/Dec/26/himanta-biswa-sarma-bai-president-as-office-bearers-re-elected-unanimously",
+    "published_date": "2026-12-26"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "1D",
+     "guess": "TEA"
+    },
+    {
+     "word": "8A",
+     "guess": "ASSAM"
+    },
+    {
+     "word": "3D",
+     "guess": "BOXERS"
+    },
+    {
+     "word": "6A",
+     "guess": "EMPATHY"
+    },
+    {
+     "word": "2D",
+     "guess": "PANDAL"
+    },
+    {
+     "word": "5D",
+     "guess": "DOGMA"
+    },
+    {
+     "word": "4A",
+     "guess": ""
+    },
+    {
+     "word": "7D",
+     "guess": ""
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 5
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "1D",
+     "guess": "TEA"
+    },
+    {
+     "word": "2D",
+     "guess": "PANDAL"
+    },
+    {
+     "word": "5D",
+     "guess": "KARMA"
+    },
+    {
+     "word": "8A",
+     "guess": "ASSAM"
+    },
+    {
+     "word": "6A",
+     "guess": "EMPATHY"
+    },
+    {
+     "word": "7D",
+     "guess": "HUG"
+    },
+    {
+     "word": "3D",
+     "guess": "BOXERS"
+    },
+    {
+     "word": "4A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "ASSAM"
+    },
+    {
+     "word": "1D",
+     "guess": "TEA"
+    },
+    {
+     "word": "6A",
+     "guess": "EMPATHY"
+    },
+    {
+     "word": "4A",
+     "guess": "SANTA"
+    },
+    {
+     "word": "2D",
+     "guess": "PANDAL"
+    },
+    {
+     "word": "3D",
+     "guess": "ROWERS"
+    },
+    {
+     "word": "5D",
+     "guess": "DRAMA"
+    },
+    {
+     "word": "7D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  }
+ ]
+}

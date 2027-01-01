@@ -1,0 +1,510 @@
+[
+ {
+  "round": 1,
+  "news_date": "2026-12-21",
+  "creator_version": 0,
+  "player_fingerprint": "b1efa8bd2477",
+  "personas": {
+   "sports_fan": {
+    "solved": 7,
+    "gave_up": false,
+    "in_band": false,
+    "predicted": 5.6
+   },
+   "entertainment_fan": {
+    "solved": 8,
+    "gave_up": false,
+    "in_band": false,
+    "predicted": 5.6
+   },
+   "current_affairs_fan": {
+    "solved": 7,
+    "gave_up": false,
+    "in_band": false,
+    "predicted": 5.6
+   }
+  },
+  "weight_changes": [
+   {
+    "feature": "crossings",
+    "label": "One more letter is shared with another word",
+    "old": 0.0,
+    "new": 0.9662
+   },
+   {
+    "feature": "bias",
+    "label": "Every word, whoever plays",
+    "old": 0.8472978603872037,
+    "new": 1.565
+   },
+   {
+    "feature": "is_entertainment_fan",
+    "label": "The entertainment fan plays",
+    "old": 0.0,
+    "new": 0.6315
+   },
+   {
+    "feature": "style_headline",
+    "label": "Headline clue: leans on what the headline says",
+    "old": 0.0,
+    "new": 0.4788
+   },
+   {
+    "feature": "own_topic_in_headline",
+    "label": "Own topic and in the headline, on top of both",
+    "old": 0.0,
+    "new": -0.4465
+   },
+   {
+    "feature": "in_headline",
+    "label": "The answer stands in its headline",
+    "old": 0.0,
+    "new": 0.3411
+   },
+   {
+    "feature": "style_body",
+    "label": "Body clue: needs a detail from the article text",
+    "old": 0.0,
+    "new": 0.1337
+   },
+   {
+    "feature": "style_direct",
+    "label": "Direct clue: a definition or a known fact",
+    "old": 0.0,
+    "new": 0.1051
+   },
+   {
+    "feature": "is_sports_fan",
+    "label": "The sports fan plays",
+    "old": 0.0,
+    "new": 0.0767
+   }
+  ],
+  "lessons_added": [
+   {
+    "text": "For a body clue, pick an answer that does not stand in its headline, and ask for a detail found only in the article text. Do not add hints that let someone who skipped the story work it out.",
+    "evidence": "MEXICO, a body clue whose answer was in the headline, was solved by all three, including the two who do not read entertainment in full; ARSENAL, a body clue whose answer was not in the headline, was missed by current_affairs_fan."
+   },
+   {
+    "text": "In a headline clue, let the headline do the work: do not add a general-knowledge definition that gives the answer away by itself. Keep the wording fair, so that someone who saw the headline can still get there.",
+    "evidence": "All three headline clues (CRICKET, SHAMI, EARTH) were solved by all three solvers, and CRICKET's clue opened with a broad definition, 'India's favourite sport'."
+   },
+   {
+    "text": "In a direct clue, avoid stock nicknames and lists of obvious effects that point straight to the answer. Use a fresher, less direct angle that is still accurate and fits only one answer.",
+    "evidence": "CAMELS ('Ships of the desert') and POWER ('the fan stops and the candles come out') were solved by all three, while PAN, with a more oblique clue, was missed by sports_fan only."
+   }
+  ],
+  "lessons_removed": []
+ },
+ {
+  "round": 2,
+  "news_date": "2026-12-22",
+  "creator_version": 1,
+  "player_fingerprint": "b1efa8bd2477",
+  "personas": {
+   "sports_fan": {
+    "solved": 7,
+    "gave_up": false,
+    "in_band": false,
+    "predicted": 6.16
+   },
+   "entertainment_fan": {
+    "solved": 8,
+    "gave_up": false,
+    "in_band": false,
+    "predicted": 6.86
+   },
+   "current_affairs_fan": {
+    "solved": 7,
+    "gave_up": false,
+    "in_band": false,
+    "predicted": 5.99
+   }
+  },
+  "weight_changes": [
+   {
+    "feature": "crossings",
+    "label": "One more letter is shared with another word",
+    "old": 0.9662,
+    "new": 0.0328
+   },
+   {
+    "feature": "style_body",
+    "label": "Body clue: needs a detail from the article text",
+    "old": 0.1337,
+    "new": -0.6116
+   },
+   {
+    "feature": "style_direct",
+    "label": "Direct clue: a definition or a known fact",
+    "old": 0.1051,
+    "new": 0.7325
+   },
+   {
+    "feature": "own_topic",
+    "label": "The word is from the persona's own topic",
+    "old": 0.0307,
+    "new": 0.3054
+   },
+   {
+    "feature": "is_entertainment_fan",
+    "label": "The entertainment fan plays",
+    "old": 0.6315,
+    "new": 0.8438
+   },
+   {
+    "feature": "style_headline",
+    "label": "Headline clue: leans on what the headline says",
+    "old": 0.4788,
+    "new": 0.6383
+   },
+   {
+    "feature": "length",
+    "label": "The answer is two letters longer",
+    "old": 0.0355,
+    "new": 0.1714
+   },
+   {
+    "feature": "is_sports_fan",
+    "label": "The sports fan plays",
+    "old": 0.0767,
+    "new": -0.0413
+   },
+   {
+    "feature": "in_headline",
+    "label": "The answer stands in its headline",
+    "old": 0.3411,
+    "new": 0.4361
+   },
+   {
+    "feature": "is_current_affairs_fan",
+    "label": "The current affairs fan plays",
+    "old": 0.0095,
+    "new": -0.0433
+   }
+  ],
+  "lessons_added": [
+   {
+    "text": "In a direct clue, a playful tone does not make it harder: leave out the extra fact, category or setting that settles the answer by itself. Give one accurate, less obvious angle that still fits only one answer.",
+    "evidence": "All six direct clues (DRAFT, SAILING, GOLD, THEATRE, TENNIS, SENSEX) were solved by all three solvers despite playful wording, and several carried strong pointers such as 'Olympic sport' with 'wind' for SAILING and 'Thirty big companies' with 'Mumbai number' for SENSEX."
+   },
+   {
+    "text": "For direct clues, do not propose only answers that every solver knows at once. Include some that are fair and familiar but come to mind less readily from a definition.",
+    "evidence": "The direct answers DRAFT, SAILING, GOLD, THEATRE, TENNIS and SENSEX were all widely known and none was missed by any solver, which alone gave each of them 6 of the 8 words."
+   }
+  ],
+  "lessons_removed": [
+   "In a direct clue, avoid stock nicknames and lists of obvious effects that point straight to the answer. Use a fresher, less direct angle that is still accurate and fits only one answer."
+  ]
+ },
+ {
+  "round": 3,
+  "news_date": "2026-12-23",
+  "creator_version": 2,
+  "player_fingerprint": "b1efa8bd2477",
+  "personas": {
+   "sports_fan": {
+    "solved": 4,
+    "gave_up": true,
+    "in_band": false,
+    "predicted": 6.26
+   },
+   "entertainment_fan": {
+    "solved": 6,
+    "gave_up": false,
+    "in_band": true,
+    "predicted": 7.14
+   },
+   "current_affairs_fan": {
+    "solved": 3,
+    "gave_up": false,
+    "in_band": false,
+    "predicted": 6.15
+   }
+  },
+  "weight_changes": [
+   {
+    "feature": "own_topic",
+    "label": "The word is from the persona's own topic",
+    "old": 0.3054,
+    "new": 1.0025
+   },
+   {
+    "feature": "style_body",
+    "label": "Body clue: needs a detail from the article text",
+    "old": -0.6116,
+    "new": -1.2965
+   },
+   {
+    "feature": "in_headline",
+    "label": "The answer stands in its headline",
+    "old": 0.4361,
+    "new": 0.9546
+   },
+   {
+    "feature": "crossings",
+    "label": "One more letter is shared with another word",
+    "old": 0.0328,
+    "new": 0.396
+   },
+   {
+    "feature": "bias",
+    "label": "Every word, whoever plays",
+    "old": 1.6065,
+    "new": 1.2434
+   },
+   {
+    "feature": "is_current_affairs_fan",
+    "label": "The current affairs fan plays",
+    "old": -0.0433,
+    "new": -0.3338
+   },
+   {
+    "feature": "style_direct",
+    "label": "Direct clue: a definition or a known fact",
+    "old": 0.7325,
+    "new": 0.9516
+   },
+   {
+    "feature": "style_headline",
+    "label": "Headline clue: leans on what the headline says",
+    "old": 0.6383,
+    "new": 0.741
+   },
+   {
+    "feature": "is_sports_fan",
+    "label": "The sports fan plays",
+    "old": -0.0413,
+    "new": -0.1085
+   },
+   {
+    "feature": "own_topic_in_headline",
+    "label": "Own topic and in the headline, on top of both",
+    "old": -0.4742,
+    "new": -0.5278
+   }
+  ],
+  "lessons_added": [
+   {
+    "text": "For a body clue, ask for a detail found only in the article text, but give solvers who skipped the story a fair foothold: pair the detail with one true general hint about the answer, such as what it is known for or where it lies. The hint should narrow the field without settling the answer by itself.",
+    "evidence": "DIU, KHAKI, WAYANAD and DAIRY gave little help beyond the story, and every solver who does not read that topic in full missed them, mostly with 'no idea', leaving sports_fan on 4 and current_affairs_fan on 3."
+   },
+   {
+    "text": "In a body clue, say exactly what kind of thing the answer is (a country, an airport, a colour, a district), not just 'here', 'what' or a loose category. Check that no other everyday word would fit the clue equally well.",
+    "evidence": "UKRAINE ('which country') and CHANGI ('this airport') were each solved by entertainment_fan from outside their full reading, while DIU and WAYANAD ('here') and KHAKI ('what do they wear') were solved by no such outsider, and DAIRY's 'this kind of product' drew the reasonable guess SHIRT from current_affairs_fan."
+   },
+   {
+    "text": "For body clues, look for answers that are central to the story and that a regular reader of that topic would remember, not a passing background detail.",
+    "evidence": "DAIRY, a detail about an athlete's third shop, was missed by all three solvers, including sports_fan, who reads sports stories in full; this is a single case."
+   }
+  ],
+  "lessons_removed": [
+   "For a body clue, pick an answer that does not stand in its headline, and ask for a detail found only in the article text. Do not add hints that let someone who skipped the story work it out.",
+   "For direct clues, do not propose only answers that every solver knows at once. Include some that are fair and familiar but come to mind less readily from a definition."
+  ]
+ },
+ {
+  "round": 4,
+  "news_date": "2026-12-24",
+  "creator_version": 3,
+  "player_fingerprint": "b1efa8bd2477",
+  "personas": {
+   "sports_fan": {
+    "solved": 8,
+    "gave_up": false,
+    "in_band": false,
+    "predicted": 5.49
+   },
+   "entertainment_fan": {
+    "solved": 8,
+    "gave_up": false,
+    "in_band": false,
+    "predicted": 6.09
+   },
+   "current_affairs_fan": {
+    "solved": 8,
+    "gave_up": false,
+    "in_band": false,
+    "predicted": 5.33
+   }
+  },
+  "weight_changes": [
+   {
+    "feature": "length",
+    "label": "The answer is two letters longer",
+    "old": 0.2121,
+    "new": -0.2796
+   },
+   {
+    "feature": "in_headline",
+    "label": "The answer stands in its headline",
+    "old": 0.9546,
+    "new": 0.6575
+   },
+   {
+    "feature": "style_body",
+    "label": "Body clue: needs a detail from the article text",
+    "old": -1.2965,
+    "new": -1.0081
+   },
+   {
+    "feature": "bias",
+    "label": "Every word, whoever plays",
+    "old": 1.2434,
+    "new": 1.441
+   },
+   {
+    "feature": "style_headline",
+    "label": "Headline clue: leans on what the headline says",
+    "old": 0.741,
+    "new": 0.6415
+   },
+   {
+    "feature": "is_current_affairs_fan",
+    "label": "The current affairs fan plays",
+    "old": -0.3338,
+    "new": -0.2507
+   },
+   {
+    "feature": "is_sports_fan",
+    "label": "The sports fan plays",
+    "old": -0.1085,
+    "new": -0.0302
+   },
+   {
+    "feature": "own_topic_in_headline",
+    "label": "Own topic and in the headline, on top of both",
+    "old": -0.5278,
+    "new": -0.5971
+   },
+   {
+    "feature": "crossings",
+    "label": "One more letter is shared with another word",
+    "old": 0.396,
+    "new": 0.339
+   }
+  ],
+  "lessons_added": [
+   {
+    "text": "For a body clue, build it around a detail found only in the article text, and give solvers who skipped the story just one broad, true hint that leaves several plausible answers open. Then cover the story detail and read what is left: if it works as a definition or points to one obvious answer, make the hint vaguer.",
+    "evidence": "DEW ('evening moisture'), BLITZ ('fastest format'), SOLAR ('power that rests at night') and OIL ('imported fuel, sold in barrels') were solved by all three solvers, including those who saw only the headlines of those topics, whereas in an earlier puzzle DIU, KHAKI, WAYANAD and DAIRY gave almost no hint and were missed by every solver who does not read that topic in full."
+   },
+   {
+    "text": "In a body clue, say what kind of thing the answer is (a country, an airport, a colour, a district), not just 'here', 'what' or a loose category, but do not add a well-known trait that picks it out from others of its kind. Check that no other everyday word would fit the whole clue equally well.",
+    "evidence": "In this puzzle BLITZ and SOLAR named the kind of thing and added a telling trait ('fastest', 'rests at night'), and all three solvers got them; earlier, the vague 'here' in DIU and WAYANAD left outsiders with nothing, and DAIRY's loose 'this kind of product' drew the reasonable guess SHIRT."
+   },
+   {
+    "text": "In a direct clue, do not use the answer's most famous fact or signature feature, and do not offer two separate routes to it; a playful tone does not make up for either. Give one accurate, less obvious angle that fits only one answer but takes some thought, even for someone who follows that topic.",
+    "evidence": "All four direct clues were solved by all three solvers: DELOREAN (gull-wing doors), ALTMAN (sacked and brought back within five days) and NORWAY (Peace Prize) used signature facts, and TARA gave two routes, though ALTMAN and TARA also stood in their headlines, which may have helped."
+   }
+  ],
+  "lessons_removed": [
+   "For a body clue, ask for a detail found only in the article text, but give solvers who skipped the story a fair foothold: pair the detail with one true general hint about the answer, such as what it is known for or where it lies. The hint should narrow the field without settling the answer by itself.",
+   "In a body clue, say exactly what kind of thing the answer is (a country, an airport, a colour, a district), not just 'here', 'what' or a loose category. Check that no other everyday word would fit the clue equally well.",
+   "In a direct clue, a playful tone does not make it harder: leave out the extra fact, category or setting that settles the answer by itself. Give one accurate, less obvious angle that still fits only one answer."
+  ]
+ },
+ {
+  "round": 5,
+  "news_date": "2026-12-25",
+  "creator_version": 4,
+  "player_fingerprint": "b1efa8bd2477",
+  "personas": {
+   "sports_fan": {
+    "solved": 8,
+    "gave_up": false,
+    "in_band": false,
+    "predicted": 5.49
+   },
+   "entertainment_fan": {
+    "solved": 8,
+    "gave_up": false,
+    "in_band": false,
+    "predicted": 6.6
+   },
+   "current_affairs_fan": {
+    "solved": 8,
+    "gave_up": false,
+    "in_band": false,
+    "predicted": 5.52
+   }
+  },
+  "weight_changes": [
+   {
+    "feature": "length",
+    "label": "The answer is two letters longer",
+    "old": -0.2796,
+    "new": 0.1808
+   },
+   {
+    "feature": "style_body",
+    "label": "Body clue: needs a detail from the article text",
+    "old": -1.0081,
+    "new": -0.6797
+   },
+   {
+    "feature": "in_headline",
+    "label": "The answer stands in its headline",
+    "old": 0.6575,
+    "new": 0.9188
+   },
+   {
+    "feature": "crossings",
+    "label": "One more letter is shared with another word",
+    "old": 0.339,
+    "new": 0.1285
+   },
+   {
+    "feature": "bias",
+    "label": "Every word, whoever plays",
+    "old": 1.441,
+    "new": 1.5978
+   },
+   {
+    "feature": "style_direct",
+    "label": "Direct clue: a definition or a known fact",
+    "old": 0.9603,
+    "new": 0.8123
+   },
+   {
+    "feature": "is_sports_fan",
+    "label": "The sports fan plays",
+    "old": -0.0302,
+    "new": 0.0852
+   },
+   {
+    "feature": "own_topic_in_headline",
+    "label": "Own topic and in the headline, on top of both",
+    "old": -0.5971,
+    "new": -0.5088
+   }
+  ],
+  "lessons_added": [
+   {
+    "text": "For a body clue, build it around a detail found only in the article text, and give solvers who skipped the story just one broad, true hint that leaves several plausible answers open. Then cover the names, dates and numbers from the story and read what is left: if it works as a definition, or a sensible first guess would be the answer, make the hint vaguer.",
+    "evidence": "All seven body clues were solved by all three solvers, including those who saw only the headlines of those topics; STREAK ('sequence ... kept alive') and ARREARS ('payments ... will not get') still read as near-definitions with the story detail covered."
+   },
+   {
+    "text": "In a body clue, say what kind of thing the answer is (a country, an airport, a colour, a district), but do not add a trait, setting or companion that cuts that kind down to a few well-known members. Check that no other everyday word would fit the whole clue equally well.",
+    "evidence": "IRELAND ('besides England, the country' in a cricket clue), MANALI ('hill town' at Christmas) and LADDU (food given with theertham) each named the kind and narrowed it, and all three solvers got them; earlier, the vague 'here' in DIU and WAYANAD left outsiders with nothing."
+   },
+   {
+    "text": "Do not rest a body clue on a past event that was widely reported in its own right, even if the article retells it. Use a detail that is new in this story, so that general knowledge alone does not give the answer.",
+    "evidence": "HELSINKI was clued by the well-known 2018 Trump-Putin episode and was solved by all three solvers, including sports_fan and entertainment_fan, who do not read that topic in full; this is a single case."
+   },
+   {
+    "text": "For body clues, look first for answers that do not stand in the headline. If the answer does stand there, do not repeat or paraphrase the headline's other words in the clue, because that lets headline-only readers match the two.",
+    "evidence": "STREAK and ODISHA were body clues whose answers stood in their headlines, and all three solvers got them; this may have helped, but the results do not prove it, since the five body answers not in headlines were also solved by all."
+   },
+   {
+    "text": "In a direct clue, do not use the answer's most famous fact, signature feature or standard definition, even reworded playfully, and do not offer two separate routes to it. Give one accurate, less obvious angle that fits only one answer but takes some thought, even for someone who follows that topic.",
+    "evidence": "EXTRA, the only direct clue, was a playful rewording of the standard cricket definition and was solved by all three solvers, as were all four direct clues in an earlier puzzle (DELOREAN, ALTMAN, NORWAY, TARA), though EXTRA also stood in its headline, which may have helped."
+   }
+  ],
+  "lessons_removed": [
+   "For a body clue, build it around a detail found only in the article text, and give solvers who skipped the story just one broad, true hint that leaves several plausible answers open. Then cover the story detail and read what is left: if it works as a definition or points to one obvious answer, make the hint vaguer.",
+   "In a body clue, say what kind of thing the answer is (a country, an airport, a colour, a district), not just 'here', 'what' or a loose category, but do not add a well-known trait that picks it out from others of its kind. Check that no other everyday word would fit the whole clue equally well.",
+   "In a direct clue, do not use the answer's most famous fact or signature feature, and do not offer two separate routes to it; a playful tone does not make up for either. Give one accurate, less obvious angle that fits only one answer but takes some thought, even for someone who follows that topic."
+  ]
+ }
+]

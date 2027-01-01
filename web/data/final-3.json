@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "final-3",
+ "news_date": "2026-12-31",
+ "grid": [
+  "HAVANA###",
+  "O########",
+  "U##D#V###",
+  "SPARRING#",
+  "E##E#S#H#",
+  "#DHAKA#O#",
+  "###M###S#",
+  "####BLITZ",
+  "#########"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "direction": "across",
+   "row": 1,
+   "col": 1,
+   "answer": "HAVANA",
+   "clue": "Capital ready to talk out its differences with Washington, said Bruno Rodriguez",
+   "topic": "current_affairs",
+   "source": {
+    "title": "'We do not surrender': Cuban President Díaz-Canel in New Year message after US airstrikes",
+    "url": "https://www.newindianexpress.com/world/2026/Dec/31/we-do-not-surrender-cuban-president-d%C3%ADaz-canel-in-new-year-message-after-us-airstrikes",
+    "published_date": "2026-12-31"
+   }
+  },
+  {
+   "id": "1D",
+   "direction": "down",
+   "row": 1,
+   "col": 1,
+   "answer": "HOUSE",
+   "clue": "Charan Boro promised Sumitra one, and the builders were due in January",
+   "topic": "sports",
+   "source": {
+    "title": "After assurance of help, Assam's Sumitra says she can pursue hockey",
+    "url": "https://www.newindianexpress.com/sport/sports-news/2026/Dec/31/after-assurance-of-help-assams-sumitra-says-she-can-pursue-hockey",
+    "published_date": "2026-12-31"
+   }
+  },
+  {
+   "id": "2D",
+   "direction": "down",
+   "row": 3,
+   "col": 4,
+   "answer": "DREAM",
+   "clue": "Show with no ticket, no script and only one viewer",
+   "topic": "entertainment",
+   "source": {
+    "title": "Faria Abdullah: My dream came true with this special song in Kaaka",
+    "url": "https://www.newindianexpress.com/entertainment/entertainment-news/2026/Dec/31/telugunews2026dec30faria-abdullah-my-dream-came-true-with-this-special-song-in-kaaka",
+    "published_date": "2026-12-31"
+   }
+  },
+  {
+   "id": "3D",
+   "direction": "down",
+   "row": 3,
+   "col": 6,
+   "answer": "VISA",
+   "clue": "Short name of the film that shows Sri Gouri Priya's comic side",
+   "topic": "entertainment",
+   "source": {
+    "title": "Sri Gouri Priya: I believe everything happens for a reason",
+    "url": "https://www.newindianexpress.com/entertainment/entertainment-news/2026/Dec/31/teluguinterviews2026dec29sri-gouri-priya-i-believe-everything-happens-for-a-reason",
+    "published_date": "2026-12-31"
+   }
+  },
+  {
+   "id": "4A",
+   "direction": "across",
+   "row": 4,
+   "col": 1,
+   "answer": "SPARRING",
+   "clue": "Form of practice Manisha sees in her Pro Wrestling League bouts",
+   "topic": "sports",
+   "source": {
+    "title": "Target 2028 Olympics with pure and clear intention: World champion Manisha",
+    "url": "https://www.newindianexpress.com/sport/sports-news/2026/Dec/31/target-2028-olympics-with-pure-and-clear-intention-world-champion-manisha",
+    "published_date": "2026-12-31"
+   }
+  },
+  {
+   "id": "5D",
+   "direction": "down",
+   "row": 4,
+   "col": 8,
+   "answer": "GHOST",
+   "clue": "Ramesh Aravind joked that this character he faced in London spoke English",
+   "topic": "entertainment",
+   "source": {
+    "title": "Ramesh Aravind decodes the elements behind Daiji",
+    "url": "https://www.newindianexpress.com/entertainment/2026/Dec/31/kannadanews2026dec30ramesh-aravind-decodes-the-elements-behind-daiji",
+    "published_date": "2026-12-31"
+   }
+  },
+  {
+   "id": "6A",
+   "direction": "across",
+   "row": 6,
+   "col": 2,
+   "answer": "DHAKA",
+   "clue": "Humayun Kobir says Washington finds this capital handling recent tensions 'very well'",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Bangladesh-India ties will not be shaped by any individual: Junior minister",
+    "url": "https://www.newindianexpress.com/world/2026/Dec/31/bangladesh-india-ties-will-not-be-shaped-by-any-individual-junior-minister",
+    "published_date": "2026-12-31"
+   }
+  },
+  {
+   "id": "7A",
+   "direction": "across",
+   "row": 8,
+   "col": 5,
+   "answer": "BLITZ",
+   "clue": "Humpy, Muzychuk and Assaubayeva all lost to one young Briton in this chess format",
+   "topic": "sports",
+   "source": {
+    "title": "2026 FIDE World Blitz Championships: Despite losing final against China's Jiner, 11-year-old Bodhana creates history",
+    "url": "https://www.newindianexpress.com/sport/sports-news/2026/Dec/30/2026-fide-world-blitz-championships-despite-losing-final-against-chinas-jiner-11-year-old-bodhana-creates-history",
+    "published_date": "2026-12-31"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "1A",
+     "guess": "HAVANA"
+    },
+    {
+     "word": "1D",
+     "guess": "HOUSE"
+    },
+    {
+     "word": "4A",
+     "guess": "SPARRING"
+    },
+    {
+     "word": "7A",
+     "guess": "BLITZ"
+    },
+    {
+     "word": "6A",
+     "guess": "DHAKA"
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "5D",
+     "guess": ""
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 5
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "1A",
+     "guess": "HAVANA"
+    },
+    {
+     "word": "3D",
+     "guess": "VISA"
+    },
+    {
+     "word": "7A",
+     "guess": "BLITZ"
+    },
+    {
+     "word": "1D",
+     "guess": "HOUSE"
+    },
+    {
+     "word": "5D",
+     "guess": "GHOST"
+    },
+    {
+     "word": "4A",
+     "guess": "SPARRING"
+    },
+    {
+     "word": "6A",
+     "guess": "DHAKA"
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "1A",
+     "guess": "HAVANA"
+    },
+    {
+     "word": "7A",
+     "guess": "BLITZ"
+    },
+    {
+     "word": "6A",
+     "guess": "DHAKA"
+    },
+    {
+     "word": "1D",
+     "guess": "HOUSE"
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    },
+    {
+     "word": "4A",
+     "guess": "STRIKING"
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "5D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 4
+  }
+ ]
+}

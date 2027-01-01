@@ -1,0 +1,319 @@
+{
+ "id": "round-1",
+ "news_date": "2026-12-21",
+ "creator_version": 0,
+ "candidates_considered": 42,
+ "rejected": [
+  {
+   "answer": "DUNE",
+   "reason": "answer is already used"
+  },
+  {
+   "answer": "DUCK",
+   "reason": "clue check: ZERO has four letters and fits just as well."
+  },
+  {
+   "answer": "PAN",
+   "reason": "clue check: No hint of the idiom; POT or CUP fit equally without the article."
+  },
+  {
+   "answer": "PUNCHES",
+   "reason": "clue check: The \"studies\" reply means nothing to someone without the article."
+  },
+  {
+   "answer": "FATHER",
+   "reason": "clue check: MOTHER is also a six-letter parent and fits the wording equally."
+  },
+  {
+   "answer": "CAMELS",
+   "reason": "clue check: The article says nothing about humps, and this is a body clue."
+  }
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "MEXICO",
+   "clue": "Phu Quoc island played this country for Shankar Guru's film crew",
+   "style": "body",
+   "in_headline": true,
+   "topic": "entertainment",
+   "predicted": {
+    "sports_fan": 0.7,
+    "entertainment_fan": 0.7,
+    "current_affairs_fan": 0.7
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "CRICKET",
+   "clue": "India's favourite sport, with a small role in Ajith Kumar's Dare Devil poster",
+   "style": "headline",
+   "in_headline": false,
+   "topic": "entertainment",
+   "predicted": {
+    "sports_fan": 0.7,
+    "entertainment_fan": 0.7,
+    "current_affairs_fan": 0.7
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "SHAMI",
+   "clue": "Fast bowler who may swap his run-up for an election run",
+   "style": "headline",
+   "in_headline": true,
+   "topic": "sports",
+   "predicted": {
+    "sports_fan": 0.7,
+    "entertainment_fan": 0.7,
+    "current_affairs_fan": 0.7
+   }
+  },
+  {
+   "id": "4A",
+   "answer": "EARTH",
+   "clue": "Farm drama Swarnamedini has gold and this in its Sanskrit name",
+   "style": "headline",
+   "in_headline": false,
+   "topic": "entertainment",
+   "predicted": {
+    "sports_fan": 0.7,
+    "entertainment_fan": 0.7,
+    "current_affairs_fan": 0.7
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "ARSENAL",
+   "clue": "Whose 3-2 win sent Manchester United to the foot of the table?",
+   "style": "body",
+   "in_headline": false,
+   "topic": "sports",
+   "predicted": {
+    "sports_fan": 0.7,
+    "entertainment_fan": 0.7,
+    "current_affairs_fan": 0.7
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "CAMELS",
+   "clue": "Ships of the desert that never need a harbour",
+   "style": "direct",
+   "in_headline": false,
+   "topic": "current_affairs",
+   "predicted": {
+    "sports_fan": 0.7,
+    "entertainment_fan": 0.7,
+    "current_affairs_fan": 0.7
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "POWER",
+   "clue": "When this goes, the fan stops and the candles come out",
+   "style": "direct",
+   "in_headline": false,
+   "topic": "current_affairs",
+   "predicted": {
+    "sports_fan": 0.7,
+    "entertainment_fan": 0.7,
+    "current_affairs_fan": 0.7
+   }
+  },
+  {
+   "id": "7D",
+   "answer": "PAN",
+   "clue": "Omelettes begin their short, hot lives in me",
+   "style": "direct",
+   "in_headline": true,
+   "topic": "sports",
+   "predicted": {
+    "sports_fan": 0.7,
+    "entertainment_fan": 0.7,
+    "current_affairs_fan": 0.7
+   }
+  }
+ ],
+ "predicted_solves": {
+  "sports_fan": 5.6,
+  "entertainment_fan": 5.6,
+  "current_affairs_fan": 5.6
+ },
+ "turns": {
+  "sports_fan": [
+   {
+    "word": "5D",
+    "pattern_before": "_ _ _ _ _ _ _",
+    "guess": "ARSENAL",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "3D",
+    "pattern_before": "_ _ _ _ _",
+    "guess": "SHAMI",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "6A",
+    "pattern_before": "_ _ M _ _ S",
+    "guess": "CAMELS",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "2D",
+    "pattern_before": "_ _ _ C _ _ _",
+    "guess": "CRICKET",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "1D",
+    "pattern_before": "_ _ _ _ _ _",
+    "guess": "MEXICO",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "4A",
+    "pattern_before": "E _ R _ H",
+    "guess": "EARTH",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "7A",
+    "pattern_before": "_ O _ E _",
+    "guess": "POWER",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "7D",
+    "pattern_before": "P _ _",
+    "guess": "",
+    "correct": false,
+    "miss_streak": 1
+   }
+  ],
+  "entertainment_fan": [
+   {
+    "word": "2D",
+    "pattern_before": "_ _ _ _ _ _ _",
+    "guess": "CRICKET",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "6A",
+    "pattern_before": "C _ _ _ _ _",
+    "guess": "CAMELS",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "7A",
+    "pattern_before": "_ _ _ E _",
+    "guess": "POWER",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "1D",
+    "pattern_before": "_ _ _ _ _ O",
+    "guess": "MEXICO",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "4A",
+    "pattern_before": "E _ R _ _",
+    "guess": "EARTH",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "3D",
+    "pattern_before": "_ H _ M _",
+    "guess": "SHAMI",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "7D",
+    "pattern_before": "P _ _",
+    "guess": "PAN",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "5D",
+    "pattern_before": "_ _ S _ _ _ _",
+    "guess": "ARSENAL",
+    "correct": true,
+    "miss_streak": 0
+   }
+  ],
+  "current_affairs_fan": [
+   {
+    "word": "6A",
+    "pattern_before": "_ _ _ _ _ _",
+    "guess": "CAMELS",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "2D",
+    "pattern_before": "_ _ _ C _ _ _",
+    "guess": "CRICKET",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "3D",
+    "pattern_before": "_ _ _ M _",
+    "guess": "SHAMI",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "7A",
+    "pattern_before": "_ _ _ E _",
+    "guess": "POWER",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "1D",
+    "pattern_before": "_ _ _ _ _ O",
+    "guess": "MEXICO",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "4A",
+    "pattern_before": "E _ R _ H",
+    "guess": "EARTH",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "7D",
+    "pattern_before": "P _ _",
+    "guess": "PAN",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "5D",
+    "pattern_before": "_ _ S _ _ _ _",
+    "guess": "",
+    "correct": false,
+    "miss_streak": 1
+   }
+  ]
+ }
+}

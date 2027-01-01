@@ -1,0 +1,353 @@
+{
+ "id": "final-1",
+ "news_date": "2026-12-29",
+ "creator_version": 5,
+ "candidates_considered": 42,
+ "rejected": [
+  {
+   "answer": "NEPAL",
+   "reason": "clue check: Wrongly suggests a visit to South Africa; that series is at home"
+  },
+  {
+   "answer": "KID",
+   "reason": "clue check: BOY has three letters and fits equally well"
+  },
+  {
+   "answer": "TRIUMPH",
+   "reason": "clue check: VICTORY and SUCCESS, also seven letters, fit equally well"
+  },
+  {
+   "answer": "TRIUMPH",
+   "reason": "clue check: VICTORY, also seven letters, fits equally well"
+  },
+  {
+   "answer": "SPECIAL",
+   "reason": "clue check: Names neither show nor streamer; many adjectives could describe a reunion"
+  },
+  {
+   "answer": "CULTURE",
+   "reason": "clue check: Never says kind of what, so the question is unclear"
+  },
+  {
+   "answer": "CULTURE",
+   "reason": "clue check: HISTORY, also seven letters, fits equally well"
+  },
+  {
+   "answer": "OOTY",
+   "reason": "clue check: Jayasree is unidentified; no film or actor is named"
+  },
+  {
+   "answer": "HAVANA",
+   "reason": "clue check: Gives no hint which country or which UN meeting is meant"
+  },
+  {
+   "answer": "REBOUND",
+   "reason": "clue check: RECOVER, also seven letters, fits equally well"
+  },
+  {
+   "answer": "REBOUND",
+   "reason": "clue check: Too vague; ADVANCE, also seven letters, fits equally well"
+  }
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "answer": "HEAT",
+   "clue": "Weather trouble for Australia's bowlers on day three against New Zealand in Melbourne",
+   "style": "body",
+   "in_headline": false,
+   "topic": "sports",
+   "predicted": {
+    "sports_fan": 0.842,
+    "entertainment_fan": 0.816,
+    "current_affairs_fan": 0.597
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "TRIUMPH",
+   "clue": "British motorcycle brand that also rolls out of Bajaj's factory in Chakan",
+   "style": "direct",
+   "in_headline": true,
+   "topic": "sports",
+   "predicted": {
+    "sports_fan": 0.984,
+    "entertainment_fan": 0.988,
+    "current_affairs_fan": 0.966
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "DRAFT",
+   "clue": "Process by which Pranav Prince and Siya Deodhar will get their 3x3 team-mates",
+   "style": "body",
+   "in_headline": false,
+   "topic": "sports",
+   "predicted": {
+    "sports_fan": 0.854,
+    "entertainment_fan": 0.829,
+    "current_affairs_fan": 0.619
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "BUFFALO",
+   "clue": "Animal carrying Joemon Jyothir on a fantasy comedy's poster",
+   "style": "body",
+   "in_headline": false,
+   "topic": "entertainment",
+   "predicted": {
+    "sports_fan": 0.724,
+    "entertainment_fan": 0.939,
+    "current_affairs_fan": 0.66
+   }
+  },
+  {
+   "id": "5A",
+   "answer": "VISA",
+   "clue": "Document that an Indian source thinks Mohamed Latheef got wrong",
+   "style": "body",
+   "in_headline": false,
+   "topic": "current_affairs",
+   "predicted": {
+    "sports_fan": 0.695,
+    "entertainment_fan": 0.835,
+    "current_affairs_fan": 0.818
+   }
+  },
+  {
+   "id": "6D",
+   "answer": "DHAKA",
+   "clue": "Envoy Dinesh Trivedi was called in to hear a protest in this city",
+   "style": "body",
+   "in_headline": true,
+   "topic": "current_affairs",
+   "predicted": {
+    "sports_fan": 0.862,
+    "entertainment_fan": 0.933,
+    "current_affairs_fan": 0.881
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "HOPE",
+   "clue": "Trump says America's disunity gives Tehran a certificate of this",
+   "style": "body",
+   "in_headline": false,
+   "topic": "current_affairs",
+   "predicted": {
+    "sports_fan": 0.695,
+    "entertainment_fan": 0.835,
+    "current_affairs_fan": 0.818
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "POOJA",
+   "clue": "It came before the first shot of a youthful comedy in Venjaramoodu",
+   "style": "body",
+   "in_headline": false,
+   "topic": "entertainment",
+   "predicted": {
+    "sports_fan": 0.714,
+    "entertainment_fan": 0.936,
+    "current_affairs_fan": 0.648
+   }
+  }
+ ],
+ "predicted_solves": {
+  "sports_fan": 6.37,
+  "entertainment_fan": 7.11,
+  "current_affairs_fan": 6.01
+ },
+ "turns": {
+  "sports_fan": [
+   {
+    "word": "2D",
+    "pattern_before": "_ _ _ _ _ _ _",
+    "guess": "TRIUMPH",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "1A",
+    "pattern_before": "_ _ _ T",
+    "guess": "HEAT",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "3D",
+    "pattern_before": "_ _ _ _ _",
+    "guess": "DRAFT",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "5A",
+    "pattern_before": "_ I _ A",
+    "guess": "VISA",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "6D",
+    "pattern_before": "_ _ _ _ _",
+    "guess": "DHAKA",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "7A",
+    "pattern_before": "H _ P _",
+    "guess": "HOPE",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "4D",
+    "pattern_before": "_ _ _ _ _ _ _",
+    "guess": "",
+    "correct": false,
+    "miss_streak": 1
+   },
+   {
+    "word": "8A",
+    "pattern_before": "_ _ _ _ A",
+    "guess": "POOJA",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "4D",
+    "pattern_before": "_ _ _ _ _ _ O",
+    "guess": "",
+    "correct": false,
+    "miss_streak": 1
+   }
+  ],
+  "entertainment_fan": [
+   {
+    "word": "4D",
+    "pattern_before": "_ _ _ _ _ _ _",
+    "guess": "BUFFALO",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "1A",
+    "pattern_before": "_ _ _ _",
+    "guess": "RAIN",
+    "correct": false,
+    "miss_streak": 1
+   },
+   {
+    "word": "2D",
+    "pattern_before": "_ _ _ _ _ _ _",
+    "guess": "TRIUMPH",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "3D",
+    "pattern_before": "_ _ _ _ _",
+    "guess": "DRAFT",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "8A",
+    "pattern_before": "_ _ O _ _",
+    "guess": "POOJA",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "5A",
+    "pattern_before": "_ I _ A",
+    "guess": "VISA",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "6D",
+    "pattern_before": "_ _ _ _ A",
+    "guess": "DHAKA",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "1A",
+    "pattern_before": "_ _ _ T",
+    "guess": "",
+    "correct": false,
+    "miss_streak": 1
+   },
+   {
+    "word": "7A",
+    "pattern_before": "H _ P _",
+    "guess": "HOPE",
+    "correct": true,
+    "miss_streak": 0
+   }
+  ],
+  "current_affairs_fan": [
+   {
+    "word": "6D",
+    "pattern_before": "_ _ _ _ _",
+    "guess": "DHAKA",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "7A",
+    "pattern_before": "H _ _ _",
+    "guess": "HOPE",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "5A",
+    "pattern_before": "_ _ _ _",
+    "guess": "VISA",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "2D",
+    "pattern_before": "_ _ I _ _ P _",
+    "guess": "TRIUMPH",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "3D",
+    "pattern_before": "_ _ A _ _",
+    "guess": "DRAFT",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "1A",
+    "pattern_before": "_ _ _ T",
+    "guess": "GUST",
+    "correct": false,
+    "miss_streak": 1
+   },
+   {
+    "word": "4D",
+    "pattern_before": "_ _ _ _ _ _ _",
+    "guess": "",
+    "correct": false,
+    "miss_streak": 2
+   },
+   {
+    "word": "8A",
+    "pattern_before": "_ _ _ _ A",
+    "guess": "",
+    "correct": false,
+    "miss_streak": 3
+   }
+  ]
+ }
+}

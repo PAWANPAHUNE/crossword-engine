@@ -1,0 +1,315 @@
+{
+ "id": "v0-2026-12-27",
+ "news_date": "2026-12-27",
+ "creator_version": 0,
+ "candidates_considered": 42,
+ "rejected": [
+  {
+   "answer": "TIGERS",
+   "reason": "answer is already used"
+  },
+  {
+   "answer": "SKIPPER",
+   "reason": "clue check: CAPTAIN, also seven letters, fits equally well."
+  },
+  {
+   "answer": "SKIPPER",
+   "reason": "clue check: CAPTAIN, also seven letters, fits equally well."
+  },
+  {
+   "answer": "SKIPPER",
+   "reason": "clue check: CAPTAIN, also seven letters, fits equally well."
+  },
+  {
+   "answer": "CUBA",
+   "reason": "clue check: Too vague: IRAN, also four letters, fits equally well."
+  }
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "BENGALURU",
+   "clue": "Which city heard Sitharaman give the Vajpayee Memorial Lecture?",
+   "style": "body",
+   "in_headline": false,
+   "topic": "current_affairs",
+   "predicted": {
+    "sports_fan": 0.7,
+    "entertainment_fan": 0.7,
+    "current_affairs_fan": 0.7
+   }
+  },
+  {
+   "id": "2A",
+   "answer": "REELS",
+   "clue": "Short Instagram videos that turn five minutes into an hour",
+   "style": "direct",
+   "in_headline": false,
+   "topic": "entertainment",
+   "predicted": {
+    "sports_fan": 0.7,
+    "entertainment_fan": 0.7,
+    "current_affairs_fan": 0.7
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "SPICEJET",
+   "clue": "Indian budget airline with a whiff of the masala box",
+   "style": "direct",
+   "in_headline": true,
+   "topic": "current_affairs",
+   "predicted": {
+    "sports_fan": 0.7,
+    "entertainment_fan": 0.7,
+    "current_affairs_fan": 0.7
+   }
+  },
+  {
+   "id": "4A",
+   "answer": "KING",
+   "clue": "I hide behind pawns, yet the whole chess game is about me",
+   "style": "direct",
+   "in_headline": true,
+   "topic": "entertainment",
+   "predicted": {
+    "sports_fan": 0.7,
+    "entertainment_fan": 0.7,
+    "current_affairs_fan": 0.7
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "KABINI",
+   "clue": "Where in Karnataka did Kohli's children see big cats in the wild?",
+   "style": "body",
+   "in_headline": true,
+   "topic": "sports",
+   "predicted": {
+    "sports_fan": 0.7,
+    "entertainment_fan": 0.7,
+    "current_affairs_fan": 0.7
+   }
+  },
+  {
+   "id": "5A",
+   "answer": "SEVA",
+   "clue": "Selfless service, like rolling rotis for a gurdwara's langar",
+   "style": "direct",
+   "in_headline": false,
+   "topic": "current_affairs",
+   "predicted": {
+    "sports_fan": 0.7,
+    "entertainment_fan": 0.7,
+    "current_affairs_fan": 0.7
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "BLUE",
+   "clue": "Shade worn by Sooryavanshi as he hammered Sri Lanka for 66",
+   "style": "body",
+   "in_headline": true,
+   "topic": "sports",
+   "predicted": {
+    "sports_fan": 0.7,
+    "entertainment_fan": 0.7,
+    "current_affairs_fan": 0.7
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "BISCUIT",
+   "clue": "Tea-time snack that explains why Kamal Haasan and Rajinikanth went separate ways",
+   "style": "headline",
+   "in_headline": false,
+   "topic": "entertainment",
+   "predicted": {
+    "sports_fan": 0.7,
+    "entertainment_fan": 0.7,
+    "current_affairs_fan": 0.7
+   }
+  }
+ ],
+ "predicted_solves": {
+  "sports_fan": 5.6,
+  "entertainment_fan": 5.6,
+  "current_affairs_fan": 5.6
+ },
+ "turns": {
+  "sports_fan": [
+   {
+    "word": "4D",
+    "pattern_before": "_ _ _ _ _ _",
+    "guess": "KABINI",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "3D",
+    "pattern_before": "_ _ _ _ _ _ _ _",
+    "guess": "SPICEJET",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "4A",
+    "pattern_before": "K _ _ _",
+    "guess": "KING",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "2A",
+    "pattern_before": "_ _ _ _ S",
+    "guess": "REELS",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "5A",
+    "pattern_before": "_ _ _ A",
+    "guess": "SEVA",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "6A",
+    "pattern_before": "_ _ _ E",
+    "guess": "BLUE",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "7A",
+    "pattern_before": "_ I _ _ _ _ T",
+    "guess": "BISCUIT",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "1D",
+    "pattern_before": "_ E _ G _ L _ _ U",
+    "guess": "",
+    "correct": false,
+    "miss_streak": 1
+   }
+  ],
+  "entertainment_fan": [
+   {
+    "word": "7A",
+    "pattern_before": "_ _ _ _ _ _ _",
+    "guess": "BISCUIT",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "4A",
+    "pattern_before": "_ _ _ _",
+    "guess": "KING",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "3D",
+    "pattern_before": "_ _ _ _ _ _ _ T",
+    "guess": "SPICEJET",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "4D",
+    "pattern_before": "K _ _ _ _ I",
+    "guess": "KABINI",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "5A",
+    "pattern_before": "_ _ _ A",
+    "guess": "SEVA",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "2A",
+    "pattern_before": "_ _ _ _ S",
+    "guess": "REELS",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "6A",
+    "pattern_before": "_ _ _ E",
+    "guess": "BLUE",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "1D",
+    "pattern_before": "_ E _ G _ L _ _ U",
+    "guess": "",
+    "correct": false,
+    "miss_streak": 1
+   }
+  ],
+  "current_affairs_fan": [
+   {
+    "word": "1D",
+    "pattern_before": "_ _ _ _ _ _ _ _ _",
+    "guess": "BENGALURU",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "4A",
+    "pattern_before": "_ _ _ G",
+    "guess": "KING",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "3D",
+    "pattern_before": "_ _ _ _ _ _ _ _",
+    "guess": "SPICEJET",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "2A",
+    "pattern_before": "_ _ E _ S",
+    "guess": "REELS",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "4D",
+    "pattern_before": "K _ _ _ _ _",
+    "guess": "KABINI",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "5A",
+    "pattern_before": "_ _ _ A",
+    "guess": "SEVA",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "6A",
+    "pattern_before": "_ L _ E",
+    "guess": "BLUE",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "7A",
+    "pattern_before": "_ I _ _ U _ T",
+    "guess": "BISCUIT",
+    "correct": true,
+    "miss_streak": 0
+   }
+  ]
+ }
+}

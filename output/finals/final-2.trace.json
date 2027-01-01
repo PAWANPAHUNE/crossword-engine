@@ -1,0 +1,334 @@
+{
+ "id": "final-2",
+ "news_date": "2026-12-30",
+ "creator_version": 5,
+ "candidates_considered": 42,
+ "rejected": [
+  {
+   "answer": "NEWS",
+   "reason": "clue check: Implies Smith is retiring; he dismissed that as speculation."
+  },
+  {
+   "answer": "NEWS",
+   "reason": "clue check: \"The Sydney talk\" is unexplained; retirement is never mentioned."
+  },
+  {
+   "answer": "TEA",
+   "reason": "clue check: Article's tea is a session break; the drink scene is invented."
+  },
+  {
+   "answer": "JEWELLERY",
+   "reason": "clue check: Too vague: no mention of gold, loans or pledging."
+  },
+  {
+   "answer": "OIL",
+   "reason": "clue check: Article says crude prices eased, so \"costlier barrels\" misleads."
+  },
+  {
+   "answer": "SWAP",
+   "reason": "clue check: Never says 350 of what, or which two sides."
+  },
+  {
+   "answer": "EGYPT",
+   "reason": "clue check: \"Such pact\" refers to nothing; judicial cooperation is not mentioned."
+  },
+  {
+   "answer": "PILLARS",
+   "reason": "clue check: BRIDGES fits equally well; the border is not mentioned."
+  }
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "RAEES",
+   "clue": "Rahul Dholakia quoted three favourite dialogues from this film on X",
+   "style": "body",
+   "in_headline": true,
+   "topic": "entertainment",
+   "predicted": {
+    "sports_fan": 0.846,
+    "entertainment_fan": 0.951,
+    "current_affairs_fan": 0.803
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "OOTY",
+   "clue": "Jayasree's new venture in Happiloop involves a medical facility in this town",
+   "style": "body",
+   "in_headline": false,
+   "topic": "entertainment",
+   "predicted": {
+    "sports_fan": 0.667,
+    "entertainment_fan": 0.922,
+    "current_affairs_fan": 0.597
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "CAPTAIN",
+   "clue": "Title carried by Smit Machchhar, whom the UAE has honoured",
+   "style": "body",
+   "in_headline": false,
+   "topic": "current_affairs",
+   "predicted": {
+    "sports_fan": 0.772,
+    "entertainment_fan": 0.883,
+    "current_affairs_fan": 0.87
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "OIL",
+   "clue": "Commodity whose softer price could not save the Sensex on Wednesday",
+   "style": "body",
+   "in_headline": false,
+   "topic": "current_affairs",
+   "predicted": {
+    "sports_fan": 0.646,
+    "entertainment_fan": 0.802,
+    "current_affairs_fan": 0.783
+   }
+  },
+  {
+   "id": "5A",
+   "answer": "TEA",
+   "clue": "Only two balls were bowled in Melbourne on Wednesday after this break",
+   "style": "body",
+   "in_headline": false,
+   "topic": "sports",
+   "predicted": {
+    "sports_fan": 0.847,
+    "entertainment_fan": 0.822,
+    "current_affairs_fan": 0.606
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "PILLARS",
+   "clue": "Upright markers you'd expect along the border India and Kathmandu are discussing",
+   "style": "headline",
+   "in_headline": false,
+   "topic": "current_affairs",
+   "predicted": {
+    "sports_fan": 0.934,
+    "entertainment_fan": 0.969,
+    "current_affairs_fan": 0.965
+   }
+  },
+  {
+   "id": "7D",
+   "answer": "ROBES",
+   "clue": "Garments Jacqueline West designed to give Timothée Chalamet's character a certain sadness",
+   "style": "body",
+   "in_headline": false,
+   "topic": "entertainment",
+   "predicted": {
+    "sports_fan": 0.714,
+    "entertainment_fan": 0.936,
+    "current_affairs_fan": 0.648
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "ANSWERS",
+   "clue": "After almost 20 years of playing, Nikin told himself he must have these",
+   "style": "body",
+   "in_headline": true,
+   "topic": "sports",
+   "predicted": {
+    "sports_fan": 0.923,
+    "entertainment_fan": 0.943,
+    "current_affairs_fan": 0.847
+   }
+  }
+ ],
+ "predicted_solves": {
+  "sports_fan": 6.35,
+  "entertainment_fan": 7.23,
+  "current_affairs_fan": 6.12
+ },
+ "turns": {
+  "sports_fan": [
+   {
+    "word": "8A",
+    "pattern_before": "_ _ _ _ _ _ _",
+    "guess": "ANSWERS",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "5A",
+    "pattern_before": "_ _ _",
+    "guess": "TEA",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "6A",
+    "pattern_before": "_ _ _ _ _ _ _",
+    "guess": "PILLARS",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "4D",
+    "pattern_before": "_ _ L",
+    "guess": "OIL",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "7D",
+    "pattern_before": "R _ _ _ S",
+    "guess": "ROBES",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "1D",
+    "pattern_before": "_ _ _ _ S",
+    "guess": "RAEES",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "2D",
+    "pattern_before": "_ _ T _",
+    "guess": "",
+    "correct": false,
+    "miss_streak": 1
+   },
+   {
+    "word": "3D",
+    "pattern_before": "_ A P _ _ _ N",
+    "guess": "",
+    "correct": false,
+    "miss_streak": 2
+   }
+  ],
+  "entertainment_fan": [
+   {
+    "word": "1D",
+    "pattern_before": "_ _ _ _ _",
+    "guess": "RAEES",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "2D",
+    "pattern_before": "_ _ _ _",
+    "guess": "OOTY",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "5A",
+    "pattern_before": "T _ _",
+    "guess": "TEA",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "7D",
+    "pattern_before": "_ _ _ _ _",
+    "guess": "ROBES",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "6A",
+    "pattern_before": "_ _ _ _ _ R S",
+    "guess": "PILLARS",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "4D",
+    "pattern_before": "_ _ L",
+    "guess": "OIL",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "3D",
+    "pattern_before": "_ A P _ _ _ _",
+    "guess": "CAPTAIN",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "8A",
+    "pattern_before": "_ N _ _ _ _ S",
+    "guess": "ANSWERS",
+    "correct": true,
+    "miss_streak": 0
+   }
+  ],
+  "current_affairs_fan": [
+   {
+    "word": "3D",
+    "pattern_before": "_ _ _ _ _ _ _",
+    "guess": "CAPTAIN",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "6A",
+    "pattern_before": "P _ _ _ _ _ _",
+    "guess": "PILLARS",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "1D",
+    "pattern_before": "_ _ _ _ S",
+    "guess": "RAEES",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "5A",
+    "pattern_before": "_ _ A",
+    "guess": "TEA",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "4D",
+    "pattern_before": "_ _ L",
+    "guess": "OIL",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "8A",
+    "pattern_before": "_ N _ _ _ _ _",
+    "guess": "INNINGS",
+    "correct": false,
+    "miss_streak": 1
+   },
+   {
+    "word": "2D",
+    "pattern_before": "_ _ T _",
+    "guess": "",
+    "correct": false,
+    "miss_streak": 2
+   },
+   {
+    "word": "7D",
+    "pattern_before": "R _ _ _ _",
+    "guess": "ROBES",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "8A",
+    "pattern_before": "_ N _ _ _ _ S",
+    "guess": "",
+    "correct": false,
+    "miss_streak": 1
+   }
+  ]
+ }
+}

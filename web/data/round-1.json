@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "round-1",
+ "news_date": "2026-12-21",
+ "grid": [
+  "#M#C#S###",
+  "#EARTH##A",
+  "#X#I#A##R",
+  "#I#CAMELS",
+  "#C#K#I##E",
+  "POWER###N",
+  "A##T####A",
+  "N#######L",
+  "#########"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "direction": "down",
+   "row": 1,
+   "col": 2,
+   "answer": "MEXICO",
+   "clue": "Phu Quoc island played this country for Shankar Guru's film crew",
+   "topic": "entertainment",
+   "source": {
+    "title": "Shankar Guru: We could not repeat Badava Rascal in Anna From Mexico",
+    "url": "https://www.newindianexpress.com/entertainment/2026/Dec/21/kannadainterviews2026dec21shankar-guru-we-could-not-repeat-badava-rascal-in-anna-from-mexico",
+    "published_date": "2026-12-21"
+   }
+  },
+  {
+   "id": "2D",
+   "direction": "down",
+   "row": 1,
+   "col": 4,
+   "answer": "CRICKET",
+   "clue": "India's favourite sport, with a small role in Ajith Kumar's Dare Devil poster",
+   "topic": "entertainment",
+   "source": {
+    "title": "Dare Devil, starring Ajith Kumar, gets release window",
+    "url": "https://www.newindianexpress.com/entertainment/2026/Dec/21/tamilnews2026dec20dare-devil-starring-ajith-kumar-gets-release-window",
+    "published_date": "2026-12-21"
+   }
+  },
+  {
+   "id": "3D",
+   "direction": "down",
+   "row": 1,
+   "col": 6,
+   "answer": "SHAMI",
+   "clue": "Fast bowler who may swap his run-up for an election run",
+   "topic": "sports",
+   "source": {
+    "title": "Mohammed Shami likely to join RLD, could contest 2027 UP Assembly polls: Reports",
+    "url": "https://www.newindianexpress.com/sport/2026/Dec/21/mohammed-shami-likely-to-join-rld-could-contest-2027-up-assembly-polls-reports",
+    "published_date": "2026-12-21"
+   }
+  },
+  {
+   "id": "4A",
+   "direction": "across",
+   "row": 2,
+   "col": 2,
+   "answer": "EARTH",
+   "clue": "Farm drama Swarnamedini has gold and this in its Sanskrit name",
+   "topic": "entertainment",
+   "source": {
+    "title": "Agricultural drama Swarnamedini locks New Year release",
+    "url": "https://www.cinemaexpress.com/kannada/news/2026/Dec/21/agricultural-drama-swarnamedini-locks-new-year-release",
+    "published_date": "2026-12-21"
+   }
+  },
+  {
+   "id": "5D",
+   "direction": "down",
+   "row": 2,
+   "col": 9,
+   "answer": "ARSENAL",
+   "clue": "Whose 3-2 win sent Manchester United to the foot of the table?",
+   "topic": "sports",
+   "source": {
+    "title": "Pochettino says Man United's Premier League position is a 'disaster'",
+    "url": "https://www.newindianexpress.com/sport/sports-news/2026/Dec/21/pochettino-says-man-uniteds-premier-league-position-is-a-disaster",
+    "published_date": "2026-12-21"
+   }
+  },
+  {
+   "id": "6A",
+   "direction": "across",
+   "row": 4,
+   "col": 4,
+   "answer": "CAMELS",
+   "clue": "Ships of the desert that never need a harbour",
+   "topic": "current_affairs",
+   "source": {
+    "title": "China reports first MERS cases since 2015, with 3 infections and one death; WHO begins probe",
+    "url": "https://www.newindianexpress.com/world/2026/Dec/21/china-reports-first-mers-cases-since-2015-with-3-infections-and-one-death-who-begins-probe",
+    "published_date": "2026-12-21"
+   }
+  },
+  {
+   "id": "7A",
+   "direction": "across",
+   "row": 6,
+   "col": 1,
+   "answer": "POWER",
+   "clue": "When this goes, the fan stops and the candles come out",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Why Succession Planning is key for Wealthy Families",
+    "url": "https://www.newindianexpress.com/business/2026/Dec/21/why-succession-planning-is-key-for-wealthy-families",
+    "published_date": "2026-12-21"
+   }
+  },
+  {
+   "id": "7D",
+   "direction": "down",
+   "row": 6,
+   "col": 1,
+   "answer": "PAN",
+   "clue": "Omelettes begin their short, hot lives in me",
+   "topic": "sports",
+   "source": {
+    "title": "Anvay not flash in a pan but here to stay: Coach Jeshwanth",
+    "url": "https://www.newindianexpress.com/sport/cricket/2026/Dec/21/anvay-not-flash-in-a-pan-but-here-to-stay-coach-jeshwanth",
+    "published_date": "2026-12-21"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "5D",
+     "guess": "ARSENAL"
+    },
+    {
+     "word": "3D",
+     "guess": "SHAMI"
+    },
+    {
+     "word": "6A",
+     "guess": "CAMELS"
+    },
+    {
+     "word": "2D",
+     "guess": "CRICKET"
+    },
+    {
+     "word": "1D",
+     "guess": "MEXICO"
+    },
+    {
+     "word": "4A",
+     "guess": "EARTH"
+    },
+    {
+     "word": "7A",
+     "guess": "POWER"
+    },
+    {
+     "word": "7D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "2D",
+     "guess": "CRICKET"
+    },
+    {
+     "word": "6A",
+     "guess": "CAMELS"
+    },
+    {
+     "word": "7A",
+     "guess": "POWER"
+    },
+    {
+     "word": "1D",
+     "guess": "MEXICO"
+    },
+    {
+     "word": "4A",
+     "guess": "EARTH"
+    },
+    {
+     "word": "3D",
+     "guess": "SHAMI"
+    },
+    {
+     "word": "7D",
+     "guess": "PAN"
+    },
+    {
+     "word": "5D",
+     "guess": "ARSENAL"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "6A",
+     "guess": "CAMELS"
+    },
+    {
+     "word": "2D",
+     "guess": "CRICKET"
+    },
+    {
+     "word": "3D",
+     "guess": "SHAMI"
+    },
+    {
+     "word": "7A",
+     "guess": "POWER"
+    },
+    {
+     "word": "1D",
+     "guess": "MEXICO"
+    },
+    {
+     "word": "4A",
+     "guess": "EARTH"
+    },
+    {
+     "word": "7D",
+     "guess": "PAN"
+    },
+    {
+     "word": "5D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  }
+ ]
+}

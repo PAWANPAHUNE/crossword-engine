@@ -1,0 +1,28 @@
+{
+ "version": 0,
+ "days": [
+  "2026-12-21",
+  "2026-12-22",
+  "2026-12-23",
+  "2026-12-24",
+  "2026-12-25"
+ ],
+ "fake": false,
+ "player_fingerprint": "b1efa8bd2477",
+ "weights": {
+  "bias": 0.8472978603872037,
+  "is_sports_fan": 0.0,
+  "is_entertainment_fan": 0.0,
+  "is_current_affairs_fan": 0.0,
+  "own_topic": 0.0,
+  "in_headline": 0.0,
+  "own_topic_in_headline": 0.0,
+  "style_direct": 0.0,
+  "style_headline": 0.0,
+  "style_body": 0.0,
+  "length": 0.0,
+  "crossings": 0.0
+ },
+ "lessons": [],
+ "observations": []
+}

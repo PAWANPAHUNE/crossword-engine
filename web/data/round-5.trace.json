@@ -1,0 +1,339 @@
+{
+ "id": "round-5",
+ "news_date": "2026-12-25",
+ "creator_version": 4,
+ "candidates_considered": 42,
+ "rejected": [
+  {
+   "answer": "LEAN",
+   "reason": "clue check: POOR fits just as well in four letters."
+  },
+  {
+   "answer": "IRELAND",
+   "reason": "clue check: Article cites poor start there, not players failing to click with him."
+  },
+  {
+   "answer": "SPIES",
+   "reason": "clue check: Never says Nadia and Mason are characters in Citadel."
+  },
+  {
+   "answer": "TOLLYWOOD",
+   "reason": "clue check: Unnamed composer; BOLLYWOOD and KOLLYWOOD fit equally well."
+  },
+  {
+   "answer": "SEOUL",
+   "reason": "clue check: KOREA also has five letters and answers the question equally well."
+  },
+  {
+   "answer": "SALUTE",
+   "reason": "clue check: His two-finger salute was a rude gesture, not a military-style one."
+  },
+  {
+   "answer": "BOOTH",
+   "reason": "clue check: Does not say three of what; new votes are never mentioned."
+  },
+  {
+   "answer": "BENGALURU",
+   "reason": "clue check: Article ranks HYDERABAD alongside it, also nine letters; GCC is unexplained."
+  },
+  {
+   "answer": "BENGALURU",
+   "reason": "clue check: Never says hubs of what; leans on the article; clumsy grammar."
+  },
+  {
+   "answer": "COPPER",
+   "reason": "clue check: COBALT and SILVER are also six-letter smartphone metals."
+  },
+  {
+   "answer": "EXTRA",
+   "reason": "clue check: Sitharaman said the demands are not additional spending; clue is also vague."
+  }
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "IRELAND",
+   "clue": "Besides England, the country where Iyer's captaincy got off to a shaky start",
+   "style": "body",
+   "in_headline": false,
+   "topic": "sports",
+   "predicted": {
+    "sports_fan": 0.832,
+    "entertainment_fan": 0.819,
+    "current_affairs_fan": 0.594
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "LADDU",
+   "clue": "Dhanush was given theertham and this food at the Ranganayaka Mandapam",
+   "style": "body",
+   "in_headline": false,
+   "topic": "entertainment",
+   "predicted": {
+    "sports_fan": 0.551,
+    "entertainment_fan": 0.891,
+    "current_affairs_fan": 0.496
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "ARREARS",
+   "clue": "Payments J&K's SPOs will not get for 2026, says the MHA order",
+   "style": "body",
+   "in_headline": false,
+   "topic": "current_affairs",
+   "predicted": {
+    "sports_fan": 0.481,
+    "entertainment_fan": 0.696,
+    "current_affairs_fan": 0.668
+   }
+  },
+  {
+   "id": "4A",
+   "answer": "STREAK",
+   "clue": "Sequence that Tamil Nadu kept alive with a 21-run win in the fifth round",
+   "style": "body",
+   "in_headline": true,
+   "topic": "sports",
+   "predicted": {
+    "sports_fan": 0.811,
+    "entertainment_fan": 0.877,
+    "current_affairs_fan": 0.698
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "MANALI",
+   "clue": "Hill town offering DJ music from 7 pm to 10 pm all Christmas week",
+   "style": "body",
+   "in_headline": false,
+   "topic": "current_affairs",
+   "predicted": {
+    "sports_fan": 0.599,
+    "entertainment_fan": 0.787,
+    "current_affairs_fan": 0.765
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "EXTRA",
+   "clue": "Run that the team enjoys but no batter can claim",
+   "style": "direct",
+   "in_headline": true,
+   "topic": "current_affairs",
+   "predicted": {
+    "sports_fan": 0.96,
+    "entertainment_fan": 0.983,
+    "current_affairs_fan": 0.966
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "ODISHA",
+   "clue": "State whose women needed a shoot-out to get past Maharashtra in Kolkata",
+   "style": "body",
+   "in_headline": true,
+   "topic": "sports",
+   "predicted": {
+    "sports_fan": 0.811,
+    "entertainment_fan": 0.877,
+    "current_affairs_fan": 0.698
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "HELSINKI",
+   "clue": "City where Trump sided with Putin over US spy agencies in 2018",
+   "style": "body",
+   "in_headline": false,
+   "topic": "current_affairs",
+   "predicted": {
+    "sports_fan": 0.446,
+    "entertainment_fan": 0.666,
+    "current_affairs_fan": 0.636
+   }
+  }
+ ],
+ "predicted_solves": {
+  "sports_fan": 5.49,
+  "entertainment_fan": 6.6,
+  "current_affairs_fan": 5.52
+ },
+ "turns": {
+  "sports_fan": [
+   {
+    "word": "7A",
+    "pattern_before": "_ _ _ _ _ _",
+    "guess": "ODISHA",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "8A",
+    "pattern_before": "_ _ _ _ _ _ _ _",
+    "guess": "HELSINKI",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "1D",
+    "pattern_before": "_ _ _ _ _ _ D",
+    "guess": "IRELAND",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "4A",
+    "pattern_before": "_ _ R _ _ _",
+    "guess": "STREAK",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "6A",
+    "pattern_before": "_ _ _ _ A",
+    "guess": "EXTRA",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "3D",
+    "pattern_before": "_ _ _ E _ _ _",
+    "guess": "ARREARS",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "2D",
+    "pattern_before": "_ A _ _ _",
+    "guess": "LADDU",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "5D",
+    "pattern_before": "_ _ _ A _ I",
+    "guess": "MANALI",
+    "correct": true,
+    "miss_streak": 0
+   }
+  ],
+  "entertainment_fan": [
+   {
+    "word": "2D",
+    "pattern_before": "_ _ _ _ _",
+    "guess": "LADDU",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "8A",
+    "pattern_before": "_ _ _ _ _ _ _ _",
+    "guess": "HELSINKI",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "5D",
+    "pattern_before": "_ _ _ _ _ I",
+    "guess": "MANALI",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "7A",
+    "pattern_before": "_ _ _ _ _ A",
+    "guess": "ODISHA",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "6A",
+    "pattern_before": "_ _ _ _ _",
+    "guess": "EXTRA",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "4A",
+    "pattern_before": "_ _ _ _ A _",
+    "guess": "STREAK",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "3D",
+    "pattern_before": "_ _ _ E _ _ _",
+    "guess": "ARREARS",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "1D",
+    "pattern_before": "_ R _ _ A _ D",
+    "guess": "IRELAND",
+    "correct": true,
+    "miss_streak": 0
+   }
+  ],
+  "current_affairs_fan": [
+   {
+    "word": "3D",
+    "pattern_before": "_ _ _ _ _ _ _",
+    "guess": "ARREARS",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "8A",
+    "pattern_before": "_ _ _ _ _ _ _ _",
+    "guess": "HELSINKI",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "6A",
+    "pattern_before": "E _ _ _ _",
+    "guess": "EXTRA",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "4A",
+    "pattern_before": "_ _ _ _ _ _",
+    "guess": "STREAK",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "5D",
+    "pattern_before": "_ _ _ _ _ I",
+    "guess": "MANALI",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "7A",
+    "pattern_before": "_ _ _ _ _ A",
+    "guess": "ODISHA",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "2D",
+    "pattern_before": "_ A _ _ _",
+    "guess": "LADDU",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "1D",
+    "pattern_before": "_ R _ _ A _ D",
+    "guess": "IRELAND",
+    "correct": true,
+    "miss_streak": 0
+   }
+  ]
+ }
+}

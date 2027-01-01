@@ -1,0 +1,304 @@
+{
+ "id": "round-3",
+ "news_date": "2026-12-23",
+ "creator_version": 2,
+ "candidates_considered": 42,
+ "rejected": [
+  {
+   "answer": "SULTANS",
+   "reason": "clue check: Never says what disparity; unclear without the article"
+  },
+  {
+   "answer": "PURSE",
+   "reason": "clue check: Gohar Shah and the context are unexplained; unclear without the article"
+  },
+  {
+   "answer": "RAPPER",
+   "reason": "clue check: SINGER, also six letters, fits \"musical trade\" equally well"
+  },
+  {
+   "answer": "JANUARY",
+   "reason": "clue check: Film premiered at Toronto 2025; January is only its streaming premiere"
+  }
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "answer": "DIU",
+   "clue": "Emraan Hashmi's horror-musical began filming here, with London next",
+   "style": "body",
+   "in_headline": false,
+   "topic": "entertainment",
+   "predicted": {
+    "sports_fan": 0.66,
+    "entertainment_fan": 0.865,
+    "current_affairs_fan": 0.66
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "UKRAINE",
+   "clue": "Which country sends the Pro Wrestling League its only overseas captain this season?",
+   "style": "body",
+   "in_headline": false,
+   "topic": "sports",
+   "predicted": {
+    "sports_fan": 0.799,
+    "entertainment_fan": 0.876,
+    "current_affairs_fan": 0.745
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "CHANGI",
+   "clue": "Scoot's Tiruchirappalli flight turned back to this airport in September",
+   "style": "body",
+   "in_headline": false,
+   "topic": "current_affairs",
+   "predicted": {
+    "sports_fan": 0.728,
+    "entertainment_fan": 0.867,
+    "current_affairs_fan": 0.784
+   }
+  },
+  {
+   "id": "4A",
+   "answer": "KHAKI",
+   "clue": "What do Taapsee and Sakshi both wear in Baawri's first motion poster?",
+   "style": "body",
+   "in_headline": false,
+   "topic": "entertainment",
+   "predicted": {
+    "sports_fan": 0.697,
+    "entertainment_fan": 0.883,
+    "current_affairs_fan": 0.697
+   }
+  },
+  {
+   "id": "5A",
+   "answer": "WAYANAD",
+   "clue": "Before her record spell, Sajana trained hard for a week with players from here",
+   "style": "body",
+   "in_headline": false,
+   "topic": "sports",
+   "predicted": {
+    "sports_fan": 0.793,
+    "entertainment_fan": 0.873,
+    "current_affairs_fan": 0.738
+   }
+  },
+  {
+   "id": "6D",
+   "answer": "DAIRY",
+   "clue": "Nitesh's third shop, bought after his Asian Games silver, sells this kind of product",
+   "style": "body",
+   "in_headline": false,
+   "topic": "sports",
+   "predicted": {
+    "sports_fan": 0.758,
+    "entertainment_fan": 0.848,
+    "current_affairs_fan": 0.697
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "OIL",
+   "clue": "Palms, olives and deserts can all be made to give it",
+   "style": "direct",
+   "in_headline": true,
+   "topic": "current_affairs",
+   "predicted": {
+    "sports_fan": 0.92,
+    "entertainment_fan": 0.965,
+    "current_affairs_fan": 0.907
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "IYER",
+   "clue": "I am India's captain for the Zimbabwe ODIs; what is my surname?",
+   "style": "headline",
+   "in_headline": true,
+   "topic": "sports",
+   "predicted": {
+    "sports_fan": 0.909,
+    "entertainment_fan": 0.966,
+    "current_affairs_fan": 0.922
+   }
+  }
+ ],
+ "predicted_solves": {
+  "sports_fan": 6.26,
+  "entertainment_fan": 7.14,
+  "current_affairs_fan": 6.15
+ },
+ "turns": {
+  "sports_fan": [
+   {
+    "word": "2D",
+    "pattern_before": "_ _ _ _ _ _ _",
+    "guess": "UKRAINE",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "5A",
+    "pattern_before": "_ A _ _ _ _ _",
+    "guess": "WAYANAD",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "8A",
+    "pattern_before": "_ _ E _",
+    "guess": "IYER",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "7A",
+    "pattern_before": "_ _ _",
+    "guess": "OIL",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "1A",
+    "pattern_before": "_ _ U",
+    "guess": "",
+    "correct": false,
+    "miss_streak": 1
+   },
+   {
+    "word": "4A",
+    "pattern_before": "_ _ _ _ _",
+    "guess": "",
+    "correct": false,
+    "miss_streak": 2
+   },
+   {
+    "word": "6D",
+    "pattern_before": "_ _ I _ _",
+    "guess": "",
+    "correct": false,
+    "miss_streak": 3
+   }
+  ],
+  "entertainment_fan": [
+   {
+    "word": "1A",
+    "pattern_before": "_ _ _",
+    "guess": "DIU",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "8A",
+    "pattern_before": "_ _ _ _",
+    "guess": "IYER",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "7A",
+    "pattern_before": "_ _ _",
+    "guess": "OIL",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "4A",
+    "pattern_before": "_ _ _ _ _",
+    "guess": "KHAKI",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "2D",
+    "pattern_before": "U _ _ _ _ _ E",
+    "guess": "UKRAINE",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "3D",
+    "pattern_before": "_ H _ _ _ I",
+    "guess": "CHANGI",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "5A",
+    "pattern_before": "_ A _ _ N _ _",
+    "guess": "",
+    "correct": false,
+    "miss_streak": 1
+   },
+   {
+    "word": "6D",
+    "pattern_before": "_ _ I _ _",
+    "guess": "",
+    "correct": false,
+    "miss_streak": 2
+   }
+  ],
+  "current_affairs_fan": [
+   {
+    "word": "8A",
+    "pattern_before": "_ _ _ _",
+    "guess": "IYER",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "3D",
+    "pattern_before": "_ _ _ _ _ _",
+    "guess": "CHANGI",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "7A",
+    "pattern_before": "_ I _",
+    "guess": "OIL",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "1A",
+    "pattern_before": "_ _ _",
+    "guess": "",
+    "correct": false,
+    "miss_streak": 1
+   },
+   {
+    "word": "2D",
+    "pattern_before": "_ _ _ _ _ _ E",
+    "guess": "",
+    "correct": false,
+    "miss_streak": 2
+   },
+   {
+    "word": "4A",
+    "pattern_before": "_ H _ _ _",
+    "guess": "",
+    "correct": false,
+    "miss_streak": 3
+   },
+   {
+    "word": "6D",
+    "pattern_before": "_ _ I _ _",
+    "guess": "SHIRT",
+    "correct": false,
+    "miss_streak": 4
+   },
+   {
+    "word": "5A",
+    "pattern_before": "_ _ _ _ N _ _",
+    "guess": "",
+    "correct": false,
+    "miss_streak": 5
+   }
+  ]
+ }
+}

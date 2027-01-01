@@ -1,0 +1,367 @@
+{
+ "id": "final-3",
+ "news_date": "2026-12-31",
+ "creator_version": 5,
+ "candidates_considered": 42,
+ "rejected": [
+  {
+   "answer": "SCAM",
+   "reason": "clue contains the answer"
+  },
+  {
+   "answer": "PIPERS",
+   "reason": "clue check: No sport named; APL reads like a league, not an owner."
+  },
+  {
+   "answer": "SCAM",
+   "reason": "clue check: HOAX has the same length and fits as well."
+  },
+  {
+   "answer": "ARSENAL",
+   "reason": "clue check: \"Whose\" calls for the possessive ARSENAL'S, not ARSENAL."
+  },
+  {
+   "answer": "BLITZ",
+   "reason": "clue check: CHESS has the same length and fits as well."
+  },
+  {
+   "answer": "WEDDING",
+   "reason": "clue check: COSTUME has the same length and fits as well."
+  },
+  {
+   "answer": "DREAM",
+   "reason": "clue check: Nothing tells the solver what kind of thing \"one\" is."
+  },
+  {
+   "answer": "LOANS",
+   "reason": "clue check: BILLS has the same length and also has due dates."
+  },
+  {
+   "answer": "LOANS",
+   "reason": "clue check: DEBTS has the same length and fits as well."
+  },
+  {
+   "answer": "VISA",
+   "reason": "clue check: LUCK has the same length and fits as well."
+  },
+  {
+   "answer": "VARANASI",
+   "reason": "clue check: \"This\" is never identified as a film, so the question is unclear."
+  },
+  {
+   "answer": "HYPE",
+   "reason": "clue check: Tangled syntax; \"its\" has no clear referent for the solver."
+  },
+  {
+   "answer": "GHOST",
+   "reason": "clue check: Misleading: the article's hidden elements are divine force and Agni."
+  },
+  {
+   "answer": "GOLD",
+   "reason": "clue check: Article does not say this; LAND fits as well."
+  },
+  {
+   "answer": "CHENNAI",
+   "reason": "clue check: Convoluted, and treats the unnamed neighbour's identity as settled fact."
+  },
+  {
+   "answer": "CONGRESS",
+   "reason": "clue check: Speculation: the article never links the Congress to reunification."
+  },
+  {
+   "answer": "RUPEE",
+   "reason": "clue check: Never hints that a currency is meant; unclear on its own."
+  },
+  {
+   "answer": "MICHIGAN",
+   "reason": "clue check: Omits cars; the threat was Chinese autos, not imports generally."
+  }
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "answer": "HAVANA",
+   "clue": "Capital ready to talk out its differences with Washington, said Bruno Rodriguez",
+   "style": "body",
+   "in_headline": false,
+   "topic": "current_affairs",
+   "predicted": {
+    "sports_fan": 0.706,
+    "entertainment_fan": 0.842,
+    "current_affairs_fan": 0.826
+   }
+  },
+  {
+   "id": "1D",
+   "answer": "HOUSE",
+   "clue": "Charan Boro promised Sumitra one, and the builders were due in January",
+   "style": "body",
+   "in_headline": false,
+   "topic": "sports",
+   "predicted": {
+    "sports_fan": 0.869,
+    "entertainment_fan": 0.847,
+    "current_affairs_fan": 0.648
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "DREAM",
+   "clue": "Show with no ticket, no script and only one viewer",
+   "style": "direct",
+   "in_headline": true,
+   "topic": "entertainment",
+   "predicted": {
+    "sports_fan": 0.965,
+    "entertainment_fan": 0.99,
+    "current_affairs_fan": 0.954
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "VISA",
+   "clue": "Short name of the film that shows Sri Gouri Priya's comic side",
+   "style": "body",
+   "in_headline": false,
+   "topic": "entertainment",
+   "predicted": {
+    "sports_fan": 0.695,
+    "entertainment_fan": 0.931,
+    "current_affairs_fan": 0.627
+   }
+  },
+  {
+   "id": "4A",
+   "answer": "SPARRING",
+   "clue": "Form of practice Manisha sees in her Pro Wrestling League bouts",
+   "style": "body",
+   "in_headline": false,
+   "topic": "sports",
+   "predicted": {
+    "sports_fan": 0.918,
+    "entertainment_fan": 0.904,
+    "current_affairs_fan": 0.758
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "GHOST",
+   "clue": "Ramesh Aravind joked that this character he faced in London spoke English",
+   "style": "body",
+   "in_headline": false,
+   "topic": "entertainment",
+   "predicted": {
+    "sports_fan": 0.714,
+    "entertainment_fan": 0.936,
+    "current_affairs_fan": 0.648
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "DHAKA",
+   "clue": "Humayun Kobir says Washington finds this capital handling recent tensions 'very well'",
+   "style": "body",
+   "in_headline": false,
+   "topic": "current_affairs",
+   "predicted": {
+    "sports_fan": 0.714,
+    "entertainment_fan": 0.847,
+    "current_affairs_fan": 0.831
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "BLITZ",
+   "clue": "Humpy, Muzychuk and Assaubayeva all lost to one young Briton in this chess format",
+   "style": "body",
+   "in_headline": true,
+   "topic": "sports",
+   "predicted": {
+    "sports_fan": 0.898,
+    "entertainment_fan": 0.924,
+    "current_affairs_fan": 0.803
+   }
+  }
+ ],
+ "predicted_solves": {
+  "sports_fan": 6.48,
+  "entertainment_fan": 7.22,
+  "current_affairs_fan": 6.09
+ },
+ "turns": {
+  "sports_fan": [
+   {
+    "word": "1A",
+    "pattern_before": "_ _ _ _ _ _",
+    "guess": "HAVANA",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "1D",
+    "pattern_before": "H _ _ _ _",
+    "guess": "HOUSE",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "4A",
+    "pattern_before": "S _ _ _ _ _ _ _",
+    "guess": "SPARRING",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "7A",
+    "pattern_before": "_ _ _ _ _",
+    "guess": "BLITZ",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "6A",
+    "pattern_before": "_ _ _ _ _",
+    "guess": "DHAKA",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "2D",
+    "pattern_before": "_ R _ A _",
+    "guess": "",
+    "correct": false,
+    "miss_streak": 1
+   },
+   {
+    "word": "3D",
+    "pattern_before": "_ I _ A",
+    "guess": "",
+    "correct": false,
+    "miss_streak": 2
+   },
+   {
+    "word": "5D",
+    "pattern_before": "G _ _ _ T",
+    "guess": "",
+    "correct": false,
+    "miss_streak": 3
+   }
+  ],
+  "entertainment_fan": [
+   {
+    "word": "1A",
+    "pattern_before": "_ _ _ _ _ _",
+    "guess": "HAVANA",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "3D",
+    "pattern_before": "_ _ _ _",
+    "guess": "VISA",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "7A",
+    "pattern_before": "_ _ _ _ _",
+    "guess": "BLITZ",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "1D",
+    "pattern_before": "H _ _ _ _",
+    "guess": "HOUSE",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "5D",
+    "pattern_before": "_ _ _ _ T",
+    "guess": "GHOST",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "4A",
+    "pattern_before": "S _ _ _ _ I _ G",
+    "guess": "SPARRING",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "6A",
+    "pattern_before": "_ _ _ _ A",
+    "guess": "DHAKA",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "2D",
+    "pattern_before": "_ R _ A _",
+    "guess": "",
+    "correct": false,
+    "miss_streak": 1
+   }
+  ],
+  "current_affairs_fan": [
+   {
+    "word": "1A",
+    "pattern_before": "_ _ _ _ _ _",
+    "guess": "HAVANA",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "7A",
+    "pattern_before": "_ _ _ _ _",
+    "guess": "BLITZ",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "6A",
+    "pattern_before": "_ _ _ _ _",
+    "guess": "DHAKA",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "1D",
+    "pattern_before": "H _ _ _ _",
+    "guess": "HOUSE",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "2D",
+    "pattern_before": "_ _ _ A _",
+    "guess": "",
+    "correct": false,
+    "miss_streak": 1
+   },
+   {
+    "word": "4A",
+    "pattern_before": "S _ _ _ _ _ _ _",
+    "guess": "STRIKING",
+    "correct": false,
+    "miss_streak": 2
+   },
+   {
+    "word": "3D",
+    "pattern_before": "_ _ _ A",
+    "guess": "",
+    "correct": false,
+    "miss_streak": 3
+   },
+   {
+    "word": "5D",
+    "pattern_before": "_ _ _ _ T",
+    "guess": "",
+    "correct": false,
+    "miss_streak": 4
+   }
+  ]
+ }
+}

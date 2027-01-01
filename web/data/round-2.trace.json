@@ -1,0 +1,323 @@
+{
+ "id": "round-2",
+ "news_date": "2026-12-22",
+ "creator_version": 1,
+ "candidates_considered": 42,
+ "rejected": [
+  {
+   "answer": "ANDES",
+   "reason": "clue uses a form of the answer: AND"
+  },
+  {
+   "answer": "KERALA",
+   "reason": "answer is already used"
+  },
+  {
+   "answer": "ASTRONAUT",
+   "reason": "clue check: Never says the title is a film; unclear without the article."
+  },
+  {
+   "answer": "AURA",
+   "reason": "clue check: 'The right one' is too vague; LOOK or FACE fit equally."
+  },
+  {
+   "answer": "NARRATION",
+   "reason": "clue check: Doesn't say who Vama is or what kind of thing is meant."
+  },
+  {
+   "answer": "VAMPIRE",
+   "reason": "clue check: MYSTERY fits equally well, and the film is not named."
+  },
+  {
+   "answer": "LIMELIGHT",
+   "reason": "clue check: SPOTLIGHT, also nine letters, fits 'hog this' equally well."
+  }
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "DRAFT",
+   "clue": "Version of a letter that still expects the red pen",
+   "style": "direct",
+   "in_headline": true,
+   "topic": "sports",
+   "predicted": {
+    "sports_fan": 0.666,
+    "entertainment_fan": 0.84,
+    "current_affairs_fan": 0.738
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "SAILING",
+   "clue": "Olympic sport where everyone waits politely for the wind",
+   "style": "direct",
+   "in_headline": false,
+   "topic": "sports",
+   "predicted": {
+    "sports_fan": 0.696,
+    "entertainment_fan": 0.795,
+    "current_affairs_fan": 0.675
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "GOLD",
+   "clue": "Olympic winners bite it, though their medals are mostly silver",
+   "style": "direct",
+   "in_headline": true,
+   "topic": "current_affairs",
+   "predicted": {
+    "sports_fan": 0.748,
+    "entertainment_fan": 0.838,
+    "current_affairs_fan": 0.646
+   }
+  },
+  {
+   "id": "4A",
+   "answer": "ASTRONAUT",
+   "clue": "What village girl Kalpana longs to be, with cab driver Krishna's support",
+   "style": "body",
+   "in_headline": false,
+   "topic": "entertainment",
+   "predicted": {
+    "sports_fan": 0.991,
+    "entertainment_fan": 0.995,
+    "current_affairs_fan": 0.991
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "THEATRE",
+   "clue": "Place where even a whisper must reach the back row",
+   "style": "direct",
+   "in_headline": false,
+   "topic": "entertainment",
+   "predicted": {
+    "sports_fan": 0.939,
+    "entertainment_fan": 0.965,
+    "current_affairs_fan": 0.935
+   }
+  },
+  {
+   "id": "6D",
+   "answer": "TENNIS",
+   "clue": "Love means nothing in this game, on grass or on a table",
+   "style": "direct",
+   "in_headline": false,
+   "topic": "current_affairs",
+   "predicted": {
+    "sports_fan": 0.686,
+    "entertainment_fan": 0.792,
+    "current_affairs_fan": 0.678
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "TOYS",
+   "clue": "Manoj Manchu's startup turned its own characters into these",
+   "style": "body",
+   "in_headline": false,
+   "topic": "entertainment",
+   "predicted": {
+    "sports_fan": 0.684,
+    "entertainment_fan": 0.796,
+    "current_affairs_fan": 0.67
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "SENSEX",
+   "clue": "Thirty big companies decide whether this Mumbai number smiles or sulks",
+   "style": "direct",
+   "in_headline": true,
+   "topic": "current_affairs",
+   "predicted": {
+    "sports_fan": 0.754,
+    "entertainment_fan": 0.842,
+    "current_affairs_fan": 0.654
+   }
+  }
+ ],
+ "predicted_solves": {
+  "sports_fan": 6.16,
+  "entertainment_fan": 6.86,
+  "current_affairs_fan": 5.99
+ },
+ "turns": {
+  "sports_fan": [
+   {
+    "word": "6D",
+    "pattern_before": "_ _ _ _ _ _",
+    "guess": "TENNIS",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "2D",
+    "pattern_before": "_ _ _ _ _ _ _",
+    "guess": "SAILING",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "8A",
+    "pattern_before": "_ _ _ _ _ _",
+    "guess": "SENSEX",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "5D",
+    "pattern_before": "_ _ _ _ _ _ E",
+    "guess": "THEATRE",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "3D",
+    "pattern_before": "_ _ _ _",
+    "guess": "GOLD",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "4A",
+    "pattern_before": "A _ T _ O _ _ _ T",
+    "guess": "ASTRONAUT",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "1D",
+    "pattern_before": "_ _ A _ _",
+    "guess": "DRAFT",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "7A",
+    "pattern_before": "T _ _ _",
+    "guess": "",
+    "correct": false,
+    "miss_streak": 1
+   }
+  ],
+  "entertainment_fan": [
+   {
+    "word": "4A",
+    "pattern_before": "_ _ _ _ _ _ _ _ _",
+    "guess": "ASTRONAUT",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "7A",
+    "pattern_before": "_ _ _ _",
+    "guess": "TOYS",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "2D",
+    "pattern_before": "_ A _ _ _ _ _",
+    "guess": "SAILING",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "6D",
+    "pattern_before": "T _ _ _ _ _",
+    "guess": "TENNIS",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "5D",
+    "pattern_before": "T _ _ _ T _ _",
+    "guess": "THEATRE",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "8A",
+    "pattern_before": "_ E _ _ _ _",
+    "guess": "SENSEX",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "1D",
+    "pattern_before": "_ _ A _ _",
+    "guess": "DRAFT",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "3D",
+    "pattern_before": "_ O _ _",
+    "guess": "GOLD",
+    "correct": true,
+    "miss_streak": 0
+   }
+  ],
+  "current_affairs_fan": [
+   {
+    "word": "6D",
+    "pattern_before": "_ _ _ _ _ _",
+    "guess": "TENNIS",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "2D",
+    "pattern_before": "_ _ _ _ _ _ _",
+    "guess": "SAILING",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "8A",
+    "pattern_before": "_ _ _ _ _ _",
+    "guess": "SENSEX",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "5D",
+    "pattern_before": "_ _ _ _ _ _ E",
+    "guess": "THEATRE",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "3D",
+    "pattern_before": "_ _ _ _",
+    "guess": "GOLD",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "1D",
+    "pattern_before": "_ _ _ _ _",
+    "guess": "DRAFT",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "7A",
+    "pattern_before": "T _ _ _",
+    "guess": "TOYS",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "4A",
+    "pattern_before": "A _ T _ O _ A _ T",
+    "guess": "",
+    "correct": false,
+    "miss_streak": 1
+   }
+  ]
+ }
+}

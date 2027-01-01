@@ -1,0 +1,315 @@
+{
+ "id": "v0-2026-12-26",
+ "news_date": "2026-12-26",
+ "creator_version": 0,
+ "candidates_considered": 42,
+ "rejected": [
+  {
+   "answer": "TEA",
+   "reason": "answer is already used"
+  },
+  {
+   "answer": "CROWN",
+   "reason": "clue check: TITLE, also five letters, fits just as well."
+  },
+  {
+   "answer": "PANDAL",
+   "reason": "clue check: TEMPLE, also six letters, fits equally well; clue is vague."
+  },
+  {
+   "answer": "KOLKATA",
+   "reason": "clue check: Article never says Kolkata is the nearest big city to Benapole."
+  },
+  {
+   "answer": "CYBER",
+   "reason": "clue check: \"Such attacks\" refers to nothing; unclear without the article."
+  }
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "FALCON",
+   "clue": "I'm the bird in the name of Captain Vicky's ISPL team",
+   "style": "headline",
+   "in_headline": true,
+   "topic": "sports",
+   "predicted": {
+    "sports_fan": 0.7,
+    "entertainment_fan": 0.7,
+    "current_affairs_fan": 0.7
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "KARMA",
+   "clue": "Past-life accounting, questioned at the start of a review of 'Irandu Vaanam'",
+   "style": "body",
+   "in_headline": false,
+   "topic": "entertainment",
+   "predicted": {
+    "sports_fan": 0.7,
+    "entertainment_fan": 0.7,
+    "current_affairs_fan": 0.7
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "SANTA",
+   "clue": "Bearded visitor whose name is tied to year-end hopes for shares",
+   "style": "headline",
+   "in_headline": false,
+   "topic": "current_affairs",
+   "predicted": {
+    "sports_fan": 0.7,
+    "entertainment_fan": 0.7,
+    "current_affairs_fan": 0.7
+   }
+  },
+  {
+   "id": "4A",
+   "answer": "ASTANA",
+   "clue": "Manisha came back from 0-6 to win world gold in this city",
+   "style": "body",
+   "in_headline": false,
+   "topic": "sports",
+   "predicted": {
+    "sports_fan": 0.7,
+    "entertainment_fan": 0.7,
+    "current_affairs_fan": 0.7
+   }
+  },
+  {
+   "id": "5A",
+   "answer": "KOLKATA",
+   "clue": "Awami League's Obaidul Quader met the press at an undisclosed spot here",
+   "style": "body",
+   "in_headline": false,
+   "topic": "current_affairs",
+   "predicted": {
+    "sports_fan": 0.7,
+    "entertainment_fan": 0.7,
+    "current_affairs_fan": 0.7
+   }
+  },
+  {
+   "id": "6D",
+   "answer": "KNOT",
+   "clue": "Sailors tie it, shoelaces lose it, ships measure speed by it",
+   "style": "direct",
+   "in_headline": true,
+   "topic": "entertainment",
+   "predicted": {
+    "sports_fan": 0.7,
+    "entertainment_fan": 0.7,
+    "current_affairs_fan": 0.7
+   }
+  },
+  {
+   "id": "7D",
+   "answer": "TEA",
+   "clue": "Assam grows it, and you may be sipping it right now",
+   "style": "direct",
+   "in_headline": true,
+   "topic": "sports",
+   "predicted": {
+    "sports_fan": 0.7,
+    "entertainment_fan": 0.7,
+    "current_affairs_fan": 0.7
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "SOLAR",
+   "clue": "Like the power that takes every night off",
+   "style": "direct",
+   "in_headline": false,
+   "topic": "current_affairs",
+   "predicted": {
+    "sports_fan": 0.7,
+    "entertainment_fan": 0.7,
+    "current_affairs_fan": 0.7
+   }
+  }
+ ],
+ "predicted_solves": {
+  "sports_fan": 5.6,
+  "entertainment_fan": 5.6,
+  "current_affairs_fan": 5.6
+ },
+ "turns": {
+  "sports_fan": [
+   {
+    "word": "1D",
+    "pattern_before": "_ _ _ _ _ _",
+    "guess": "FALCON",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "4A",
+    "pattern_before": "A _ _ _ _ _",
+    "guess": "ASTANA",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "3D",
+    "pattern_before": "_ A _ _ _",
+    "guess": "SANTA",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "7D",
+    "pattern_before": "_ _ _",
+    "guess": "TEA",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "6D",
+    "pattern_before": "_ _ _ _",
+    "guess": "KNOT",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "8A",
+    "pattern_before": "_ O _ A _",
+    "guess": "SOLAR",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "2D",
+    "pattern_before": "_ A _ _ _",
+    "guess": "KARMA",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "5A",
+    "pattern_before": "_ O _ K A T A",
+    "guess": "KOLKATA",
+    "correct": true,
+    "miss_streak": 0
+   }
+  ],
+  "entertainment_fan": [
+   {
+    "word": "1D",
+    "pattern_before": "_ _ _ _ _ _",
+    "guess": "FALCON",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "7D",
+    "pattern_before": "_ _ _",
+    "guess": "TEA",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "2D",
+    "pattern_before": "_ _ _ _ _",
+    "guess": "KARMA",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "6D",
+    "pattern_before": "_ _ _ _",
+    "guess": "KNOT",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "3D",
+    "pattern_before": "_ _ _ _ _",
+    "guess": "SANTA",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "5A",
+    "pattern_before": "_ O _ K A T A",
+    "guess": "KOLKATA",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "4A",
+    "pattern_before": "A _ _ A _ A",
+    "guess": "ASTANA",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "8A",
+    "pattern_before": "_ O _ A _",
+    "guess": "SOLAR",
+    "correct": true,
+    "miss_streak": 0
+   }
+  ],
+  "current_affairs_fan": [
+   {
+    "word": "1D",
+    "pattern_before": "_ _ _ _ _ _",
+    "guess": "FALCON",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "5A",
+    "pattern_before": "_ O _ _ _ _ _",
+    "guess": "KOLKATA",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "6D",
+    "pattern_before": "K _ _ _",
+    "guess": "KNOT",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "7D",
+    "pattern_before": "T _ _",
+    "guess": "TEA",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "3D",
+    "pattern_before": "_ _ _ _ A",
+    "guess": "SANTA",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "8A",
+    "pattern_before": "_ O _ A _",
+    "guess": "SOLAR",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "2D",
+    "pattern_before": "_ _ _ _ A",
+    "guess": "KARMA",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "4A",
+    "pattern_before": "A _ _ A _ A",
+    "guess": "",
+    "correct": false,
+    "miss_streak": 1
+   }
+  ]
+ }
+}

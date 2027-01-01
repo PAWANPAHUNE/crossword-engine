@@ -1,0 +1,244 @@
+{
+ "puzzle_id": "round-3",
+ "news_date": "2026-12-23",
+ "grid": [
+  "DIU##C###",
+  "##K#KHAKI",
+  "##R##A###",
+  "#WAYANAD#",
+  "D#I##G###",
+  "A#N#OIL##",
+  "IYER#####",
+  "R########",
+  "Y########"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "direction": "across",
+   "row": 1,
+   "col": 1,
+   "answer": "DIU",
+   "clue": "Emraan Hashmi's horror-musical began filming here, with London next",
+   "topic": "entertainment",
+   "source": {
+    "title": "Emraan Hashmi starts shooting for Rooh: Report",
+    "url": "https://www.newindianexpress.com/entertainment/2026/Dec/23/hindinews2026dec22emraan-hashmi-starts-shooting-for-rooh-report",
+    "published_date": "2026-12-23"
+   }
+  },
+  {
+   "id": "2D",
+   "direction": "down",
+   "row": 1,
+   "col": 3,
+   "answer": "UKRAINE",
+   "clue": "Which country sends the Pro Wrestling League its only overseas captain this season?",
+   "topic": "sports",
+   "source": {
+    "title": "Meet Your Captains: World and Asian Games champions to lead PWL teams in Season 6",
+    "url": "https://www.newindianexpress.com/sport/sports-news/2026/Dec/23/meet-your-captains-world-and-asian-games-champions-to-lead-pwl-teams-in-season-6",
+    "published_date": "2026-12-23"
+   }
+  },
+  {
+   "id": "3D",
+   "direction": "down",
+   "row": 1,
+   "col": 6,
+   "answer": "CHANGI",
+   "clue": "Scoot's Tiruchirappalli flight turned back to this airport in September",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Indian passenger jailed in Singapore over flight assaults",
+    "url": "https://www.newindianexpress.com/india/2026/Dec/23/indian-passenger-jailed-in-singapore-over-flight-assaults",
+    "published_date": "2026-12-23"
+   }
+  },
+  {
+   "id": "4A",
+   "direction": "across",
+   "row": 2,
+   "col": 5,
+   "answer": "KHAKI",
+   "clue": "What do Taapsee and Sakshi both wear in Baawri's first motion poster?",
+   "topic": "entertainment",
+   "source": {
+    "title": "Taapsee Pannu and Sakshi Tanwar to come together for Baawri; release date out",
+    "url": "https://www.newindianexpress.com/entertainment/2026/Dec/23/hindinews2026dec22taapsee-pannu-and-sakshi-tanwar-to-come-together-for-baawri-release-date-out",
+    "published_date": "2026-12-23"
+   }
+  },
+  {
+   "id": "5A",
+   "direction": "across",
+   "row": 4,
+   "col": 2,
+   "answer": "WAYANAD",
+   "clue": "Before her record spell, Sajana trained hard for a week with players from here",
+   "topic": "sports",
+   "source": {
+    "title": "9 maidens, a hat-trick and a World Record to savour: Kerala all-rounder Sajana's dream day out",
+    "url": "https://www.newindianexpress.com/sport/cricket/2026/Dec/23/9-maidens-a-hat-trick-and-a-world-record-to-savour-kerala-all-rounder-sajanas-dream-day-out",
+    "published_date": "2026-12-23"
+   }
+  },
+  {
+   "id": "6D",
+   "direction": "down",
+   "row": 5,
+   "col": 1,
+   "answer": "DAIRY",
+   "clue": "Nitesh's third shop, bought after his Asian Games silver, sells this kind of product",
+   "topic": "sports",
+   "source": {
+    "title": "Sunil, Nitesh faces of Greco-Roman wrestling in India",
+    "url": "https://www.newindianexpress.com/sport/sports-news/2026/Dec/23/sunil-nitesh-faces-of-greco-roman-wrestling-in-india",
+    "published_date": "2026-12-23"
+   }
+  },
+  {
+   "id": "7A",
+   "direction": "across",
+   "row": 6,
+   "col": 5,
+   "answer": "OIL",
+   "clue": "Palms, olives and deserts can all be made to give it",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Markets recover after early decline; oil prices, global cues lift Sensex, Nifty marginally",
+    "url": "https://www.newindianexpress.com/business/2026/Dec/23/markets-recover-after-early-declineoil-prices-global-cues-lift-sensex-nifty-marginally",
+    "published_date": "2026-12-23"
+   }
+  },
+  {
+   "id": "8A",
+   "direction": "across",
+   "row": 7,
+   "col": 1,
+   "answer": "IYER",
+   "clue": "I am India's captain for the Zimbabwe ODIs; what is my surname?",
+   "topic": "sports",
+   "source": {
+    "title": "Shreyas Iyer named India captain for ODI series against Zimbabwe",
+    "url": "https://www.newindianexpress.com/sport/cricket/2026/Dec/23/shreyas-iyer-named-india-captain-for-odi-series-against-zimbabwe-3",
+    "published_date": "2026-12-23"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "2D",
+     "guess": "UKRAINE"
+    },
+    {
+     "word": "5A",
+     "guess": "WAYANAD"
+    },
+    {
+     "word": "8A",
+     "guess": "IYER"
+    },
+    {
+     "word": "7A",
+     "guess": "OIL"
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    },
+    {
+     "word": "4A",
+     "guess": ""
+    },
+    {
+     "word": "6D",
+     "guess": ""
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 4
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "1A",
+     "guess": "DIU"
+    },
+    {
+     "word": "8A",
+     "guess": "IYER"
+    },
+    {
+     "word": "7A",
+     "guess": "OIL"
+    },
+    {
+     "word": "4A",
+     "guess": "KHAKI"
+    },
+    {
+     "word": "2D",
+     "guess": "UKRAINE"
+    },
+    {
+     "word": "3D",
+     "guess": "CHANGI"
+    },
+    {
+     "word": "5A",
+     "guess": ""
+    },
+    {
+     "word": "6D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "IYER"
+    },
+    {
+     "word": "3D",
+     "guess": "CHANGI"
+    },
+    {
+     "word": "7A",
+     "guess": "OIL"
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    },
+    {
+     "word": "4A",
+     "guess": ""
+    },
+    {
+     "word": "6D",
+     "guess": "SHIRT"
+    },
+    {
+     "word": "5A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 3
+  }
+ ]
+}

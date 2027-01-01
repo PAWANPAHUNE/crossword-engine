@@ -1,0 +1,252 @@
+{
+ "puzzle_id": "v5-2026-12-27",
+ "news_date": "2026-12-27",
+ "grid": [
+  "##E######",
+  "PRIVACY##",
+  "##D##U###",
+  "###B#BAT#",
+  "#DRAMA###",
+  "###R#####",
+  "##POOJA##",
+  "###D#####",
+  "###ALBUM#"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "direction": "down",
+   "row": 1,
+   "col": 3,
+   "answer": "EID",
+   "clue": "Holiday that Vamshi Paidipally's film will reportedly miss because of longer shooting",
+   "topic": "entertainment",
+   "source": {
+    "title": "Monster first look: Salman Khan is no Messiah in Vamshi Paidipally’s upcoming actioner",
+    "url": "https://www.cinemaexpress.com/hindi/news/2026/Dec/27/monster-first-look-salman-khan-is-no-messiah-in-vamshi-paidipallys-upcoming-actioner",
+    "published_date": "2026-12-27"
+   }
+  },
+  {
+   "id": "2A",
+   "direction": "across",
+   "row": 2,
+   "col": 1,
+   "answer": "PRIVACY",
+   "clue": "Shivakumar promises Kohli this in full if he visits again",
+   "topic": "sports",
+   "source": {
+    "title": "After Kohli says fans scared his children during Kabini trip, Karnataka CM says security could have been arranged",
+    "url": "https://www.newindianexpress.com/sport/cricket/2026/Dec/27/crosses-a-line-virat-kohli-hits-out-at-fans-for-mobbing-car-with-children-inside",
+    "published_date": "2026-12-27"
+   }
+  },
+  {
+   "id": "3D",
+   "direction": "down",
+   "row": 2,
+   "col": 6,
+   "answer": "CUBA",
+   "clue": "Country whose president spoke of 'no surrender' in Villa Clara",
+   "topic": "current_affairs",
+   "source": {
+    "title": "US military build-up near Cuba raises fears of possible attack as Trump weighs intervention",
+    "url": "https://www.newindianexpress.com/world/2026/Dec/27/us-military-build-up-near-cuba-raises-fears-of-possible-attack-as-trump-weighs-intervention",
+    "published_date": "2026-12-27"
+   }
+  },
+  {
+   "id": "4D",
+   "direction": "down",
+   "row": 4,
+   "col": 4,
+   "answer": "BARODA",
+   "clue": "Team whose coach Prasanna wanted the opposition kept under 300",
+   "topic": "sports",
+   "source": {
+    "title": "Vijay Hazare Trophy: Baroda put brakes on TN's unbeaten run",
+    "url": "https://www.newindianexpress.com/sport/cricket/2026/Dec/27/vijay-hazare-trophy-baroda-put-brakes-on-tns-unbeaten-run",
+    "published_date": "2026-12-27"
+   }
+  },
+  {
+   "id": "5A",
+   "direction": "across",
+   "row": 4,
+   "col": 6,
+   "answer": "BAT",
+   "clue": "Sooryavanshi's use of this was 'crazy', says Suryakumar's admiring post",
+   "topic": "sports",
+   "source": {
+    "title": "Sooryavanshi show as Men in Blue finish year on a high",
+    "url": "https://www.newindianexpress.com/sport/cricket/2026/Dec/27/sooryavanshi-show-as-men-in-blue-finish-year-on-a-high",
+    "published_date": "2026-12-27"
+   }
+  },
+  {
+   "id": "6A",
+   "direction": "across",
+   "row": 5,
+   "col": 2,
+   "answer": "DRAMA",
+   "clue": "Hasan Mahmud's word for the chief prosecutor's trip to the border",
+   "topic": "current_affairs",
+   "source": {
+    "title": "'Will escort Hasina to Petrapole from Kolkata on Monday with 600-800 workers': Ex-Bangladesh FM",
+    "url": "https://www.newindianexpress.com/world/2026/Dec/27/will-escort-hasina-to-petrapole-from-kolkata-on-monday-with-600-800-workers-ex-bangladesh-fm",
+    "published_date": "2026-12-27"
+   }
+  },
+  {
+   "id": "7A",
+   "direction": "across",
+   "row": 7,
+   "col": 3,
+   "answer": "POOJA",
+   "clue": "Traditional event that S Vipin's romantic comedy team held at Venjaramoodu on Sunday",
+   "topic": "entertainment",
+   "source": {
+    "title": "Vaazha 2-fame Devaraj T R to headline S Vipin's next after Vyasanasametham Bandhumithradhikal",
+    "url": "https://www.cinemaexpress.com/malayalam/news/2026/Dec/27/vaazha-2-fame-devaraj-t-r-to-headline-s-vipins-next-after-vyasanasametham-bandhumithradhikal",
+    "published_date": "2026-12-27"
+   }
+  },
+  {
+   "id": "8A",
+   "direction": "across",
+   "row": 9,
+   "col": 4,
+   "answer": "ALBUM",
+   "clue": "Word from Latin for a blank white tablet, now full of songs",
+   "topic": "current_affairs",
+   "source": {
+    "title": "At least 21 killed in stampede ahead of French rapper Tiakola’s concert in Cameroon",
+    "url": "https://www.newindianexpress.com/world/2026/Dec/27/several-killed-in-stampede-ahead-of-french-rapper-tiakolas-concert-in-cameroon",
+    "published_date": "2026-12-27"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "4D",
+     "guess": "BARODA"
+    },
+    {
+     "word": "8A",
+     "guess": "ALBUM"
+    },
+    {
+     "word": "2A",
+     "guess": "PRIVACY"
+    },
+    {
+     "word": "5A",
+     "guess": "BAT"
+    },
+    {
+     "word": "3D",
+     "guess": "CUBA"
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    },
+    {
+     "word": "6A",
+     "guess": "DRAMA"
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "POOJA"
+    },
+    {
+     "word": "1D",
+     "guess": "EID"
+    },
+    {
+     "word": "8A",
+     "guess": "ALBUM"
+    },
+    {
+     "word": "3D",
+     "guess": "CUBA"
+    },
+    {
+     "word": "2A",
+     "guess": "PRIVACY"
+    },
+    {
+     "word": "6A",
+     "guess": ""
+    },
+    {
+     "word": "4D",
+     "guess": "BARODA"
+    },
+    {
+     "word": "5A",
+     "guess": "BAT"
+    },
+    {
+     "word": "6A",
+     "guess": "DRAMA"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "6A",
+     "guess": "DRAMA"
+    },
+    {
+     "word": "3D",
+     "guess": "CUBA"
+    },
+    {
+     "word": "8A",
+     "guess": "ALBUM"
+    },
+    {
+     "word": "1D",
+     "guess": "EID"
+    },
+    {
+     "word": "4D",
+     "guess": "BARODA"
+    },
+    {
+     "word": "5A",
+     "guess": "BAT"
+    },
+    {
+     "word": "2A",
+     "guess": "PRIVACY"
+    },
+    {
+     "word": "7A",
+     "guess": "POOJA"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  }
+ ]
+}

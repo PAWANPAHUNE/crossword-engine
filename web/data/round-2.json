@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "round-2",
+ "news_date": "2026-12-22",
+ "grid": [
+  "######D##",
+  "S###G#R##",
+  "ASTRONAUT",
+  "I#H#L#F#E",
+  "L#E#D#T#N",
+  "I#A#####N",
+  "N#TOYS##I",
+  "G#R#####S",
+  "#SENSEX##"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "direction": "down",
+   "row": 1,
+   "col": 7,
+   "answer": "DRAFT",
+   "clue": "Version of a letter that still expects the red pen",
+   "topic": "sports",
+   "source": {
+    "title": "National Sports Board invites public comments on draft framework",
+    "url": "https://www.newindianexpress.com/sport/2026/Dec/22/national-sports-board-invites-public-comments-on-draft-framework",
+    "published_date": "2026-12-22"
+   }
+  },
+  {
+   "id": "2D",
+   "direction": "down",
+   "row": 2,
+   "col": 1,
+   "answer": "SAILING",
+   "clue": "Olympic sport where everyone waits politely for the wind",
+   "topic": "sports",
+   "source": {
+    "title": "KIYG 2026: Maharashtra crowned champions, Telangana finish 10th with record haul",
+    "url": "https://www.newindianexpress.com/sport/sports-news/2026/Dec/22/kiyg-2026-maharashtra-crowned-champions-telangana-finish-10th-with-record-haul",
+    "published_date": "2026-12-22"
+   }
+  },
+  {
+   "id": "3D",
+   "direction": "down",
+   "row": 2,
+   "col": 5,
+   "answer": "GOLD",
+   "clue": "Olympic winners bite it, though their medals are mostly silver",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Gold loan margin calls doubled in H1 as PSU banks sought more collateral",
+    "url": "https://www.newindianexpress.com/business/2026/Dec/22/gold-loan-margin-calls-doubled-in-h1-as-psu-banks-sought-more-collateral",
+    "published_date": "2026-12-22"
+   }
+  },
+  {
+   "id": "4A",
+   "direction": "across",
+   "row": 3,
+   "col": 1,
+   "answer": "ASTRONAUT",
+   "clue": "What village girl Kalpana longs to be, with cab driver Krishna's support",
+   "topic": "entertainment",
+   "source": {
+    "title": "Aakasamlo Oka Tara on OTT: Here's when and where you can watch the Dulquer Salmaan-led drama",
+    "url": "https://www.newindianexpress.com/entertainment/entertainment-news/2026/Dec/22/telugunews2026dec20aakasamlo-oka-tara-on-ott-heres-when-and-where-you-can-watch-the-dulquer-salmaan-led-drama",
+    "published_date": "2026-12-22"
+   }
+  },
+  {
+   "id": "5D",
+   "direction": "down",
+   "row": 3,
+   "col": 3,
+   "answer": "THEATRE",
+   "clue": "Place where even a whisper must reach the back row",
+   "topic": "entertainment",
+   "source": {
+    "title": "Mohd Zeeshan Ayyub: Being part of women-led stories has been a conscious choice",
+    "url": "https://www.newindianexpress.com/entertainment/2026/Dec/22/hindiinterviews2026dec16mohd-zeeshan-ayyub-being-part-of-women-led-stories-has-been-a-conscious-choice",
+    "published_date": "2026-12-22"
+   }
+  },
+  {
+   "id": "6D",
+   "direction": "down",
+   "row": 3,
+   "col": 9,
+   "answer": "TENNIS",
+   "clue": "Love means nothing in this game, on grass or on a table",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Bangladesh ex-PM Hasina all set to go home after West secures safety guarantees",
+    "url": "https://www.newindianexpress.com/world/2026/Dec/22/bangladesh-ex-pm-hasina-all-set-to-go-home-after-west-secures-safety-guarantees",
+    "published_date": "2026-12-22"
+   }
+  },
+  {
+   "id": "7A",
+   "direction": "across",
+   "row": 7,
+   "col": 3,
+   "answer": "TOYS",
+   "clue": "Manoj Manchu's startup turned its own characters into these",
+   "topic": "entertainment",
+   "source": {
+    "title": "Manoj Manchu: I have always had special affection and admiration for Balayya anna",
+    "url": "https://www.newindianexpress.com/entertainment/entertainment-news/2026/Dec/22/teluguinterviews2026dec21manoj-manchu-i-have-always-had-special-affection-and-admiration-for-balayya-anna",
+    "published_date": "2026-12-22"
+   }
+  },
+  {
+   "id": "8A",
+   "direction": "across",
+   "row": 9,
+   "col": 2,
+   "answer": "SENSEX",
+   "clue": "Thirty big companies decide whether this Mumbai number smiles or sulks",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Stock markets fall in early trade; Sensex drops nearly 400 points",
+    "url": "https://www.newindianexpress.com/business/2026/Dec/22/stock-markets-fall-in-early-trade-sensex-drops-nearly-400-points",
+    "published_date": "2026-12-22"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "6D",
+     "guess": "TENNIS"
+    },
+    {
+     "word": "2D",
+     "guess": "SAILING"
+    },
+    {
+     "word": "8A",
+     "guess": "SENSEX"
+    },
+    {
+     "word": "5D",
+     "guess": "THEATRE"
+    },
+    {
+     "word": "3D",
+     "guess": "GOLD"
+    },
+    {
+     "word": "4A",
+     "guess": "ASTRONAUT"
+    },
+    {
+     "word": "1D",
+     "guess": "DRAFT"
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "4A",
+     "guess": "ASTRONAUT"
+    },
+    {
+     "word": "7A",
+     "guess": "TOYS"
+    },
+    {
+     "word": "2D",
+     "guess": "SAILING"
+    },
+    {
+     "word": "6D",
+     "guess": "TENNIS"
+    },
+    {
+     "word": "5D",
+     "guess": "THEATRE"
+    },
+    {
+     "word": "8A",
+     "guess": "SENSEX"
+    },
+    {
+     "word": "1D",
+     "guess": "DRAFT"
+    },
+    {
+     "word": "3D",
+     "guess": "GOLD"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "6D",
+     "guess": "TENNIS"
+    },
+    {
+     "word": "2D",
+     "guess": "SAILING"
+    },
+    {
+     "word": "8A",
+     "guess": "SENSEX"
+    },
+    {
+     "word": "5D",
+     "guess": "THEATRE"
+    },
+    {
+     "word": "3D",
+     "guess": "GOLD"
+    },
+    {
+     "word": "1D",
+     "guess": "DRAFT"
+    },
+    {
+     "word": "7A",
+     "guess": "TOYS"
+    },
+    {
+     "word": "4A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  }
+ ]
+}

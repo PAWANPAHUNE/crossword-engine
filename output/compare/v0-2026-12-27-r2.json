@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "v0-2026-12-27",
+ "news_date": "2026-12-27",
+ "grid": [
+  "######B##",
+  "####REELS",
+  "######N#P",
+  "###KING#I",
+  "SEVA##A#C",
+  "###B#BLUE",
+  "###I##U#J",
+  "###N##R#E",
+  "##BISCUIT"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "direction": "down",
+   "row": 1,
+   "col": 7,
+   "answer": "BENGALURU",
+   "clue": "Which city heard Sitharaman give the Vajpayee Memorial Lecture?",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Sitharaman calls for cutting imports of finished goods to salvage forex",
+    "url": "https://www.newindianexpress.com/business/2026/Dec/27/sitharaman-calls-for-cutting-imports-of-finished-goods-to-salvage-forex",
+    "published_date": "2026-12-27"
+   }
+  },
+  {
+   "id": "2A",
+   "direction": "across",
+   "row": 2,
+   "col": 5,
+   "answer": "REELS",
+   "clue": "Short Instagram videos that turn five minutes into an hour",
+   "topic": "entertainment",
+   "source": {
+    "title": "Vishnu Vishal on Irandu Vaanam response: 'Never received this much love'",
+    "url": "https://www.cinemaexpress.com/tamil/news/2026/Dec/27/vishnu-vishal-on-irandu-vaanam-response-never-received-this-much-love",
+    "published_date": "2026-12-27"
+   }
+  },
+  {
+   "id": "3D",
+   "direction": "down",
+   "row": 2,
+   "col": 9,
+   "answer": "SPICEJET",
+   "clue": "Indian budget airline with a whiff of the masala box",
+   "topic": "current_affairs",
+   "source": {
+    "title": "SpiceJet backs Ajay Singh, denies fund diversion",
+    "url": "https://www.newindianexpress.com/business/2026/Dec/27/spicejet-backs-ajay-singh-denies-fund-diversion",
+    "published_date": "2026-12-27"
+   }
+  },
+  {
+   "id": "4A",
+   "direction": "across",
+   "row": 4,
+   "col": 4,
+   "answer": "KING",
+   "clue": "I hide behind pawns, yet the whole chess game is about me",
+   "topic": "entertainment",
+   "source": {
+    "title": "First big update from Nagarjuna-starrer King 100 unveiled",
+    "url": "https://www.cinemaexpress.com/telugu/news/2026/Dec/27/first-big-update-from-nagarjuna-starrer-king-100-unveiled",
+    "published_date": "2026-12-27"
+   }
+  },
+  {
+   "id": "4D",
+   "direction": "down",
+   "row": 4,
+   "col": 4,
+   "answer": "KABINI",
+   "clue": "Where in Karnataka did Kohli's children see big cats in the wild?",
+   "topic": "sports",
+   "source": {
+    "title": "After Kohli says fans scared his children during Kabini trip, Karnataka CM says security could have been arranged",
+    "url": "https://www.newindianexpress.com/sport/cricket/2026/Dec/27/crosses-a-line-virat-kohli-hits-out-at-fans-for-mobbing-car-with-children-inside",
+    "published_date": "2026-12-27"
+   }
+  },
+  {
+   "id": "5A",
+   "direction": "across",
+   "row": 5,
+   "col": 1,
+   "answer": "SEVA",
+   "clue": "Selfless service, like rolling rotis for a gurdwara's langar",
+   "topic": "current_affairs",
+   "source": {
+    "title": "PM Modi urges states to make district-level strategies to gain from FTAs",
+    "url": "https://www.newindianexpress.com/india/2026/Dec/27/pm-modi-urges-states-to-make-district-level-strategies-to-gain-from-ftas",
+    "published_date": "2026-12-27"
+   }
+  },
+  {
+   "id": "6A",
+   "direction": "across",
+   "row": 6,
+   "col": 6,
+   "answer": "BLUE",
+   "clue": "Shade worn by Sooryavanshi as he hammered Sri Lanka for 66",
+   "topic": "sports",
+   "source": {
+    "title": "Sooryavanshi show as Men in Blue finish year on a high",
+    "url": "https://www.newindianexpress.com/sport/cricket/2026/Dec/27/sooryavanshi-show-as-men-in-blue-finish-year-on-a-high",
+    "published_date": "2026-12-27"
+   }
+  },
+  {
+   "id": "7A",
+   "direction": "across",
+   "row": 9,
+   "col": 3,
+   "answer": "BISCUIT",
+   "clue": "Tea-time snack that explains why Kamal Haasan and Rajinikanth went separate ways",
+   "topic": "entertainment",
+   "source": {
+    "title": "Kamal Haasan on why he and Rajinikanth decided to grow independently as actors in 1970s",
+    "url": "https://www.cinemaexpress.com/tamil/news/2026/Dec/27/kamal-haasan-on-why-he-and-rajinikanth-decided-to-grow-independently-as-actors-in-1970s",
+    "published_date": "2026-12-27"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "4D",
+     "guess": "KABINI"
+    },
+    {
+     "word": "3D",
+     "guess": "SPICEJET"
+    },
+    {
+     "word": "4A",
+     "guess": "KING"
+    },
+    {
+     "word": "2A",
+     "guess": "REELS"
+    },
+    {
+     "word": "5A",
+     "guess": "SEVA"
+    },
+    {
+     "word": "6A",
+     "guess": "BLUE"
+    },
+    {
+     "word": "7A",
+     "guess": "BISCUIT"
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "BISCUIT"
+    },
+    {
+     "word": "4A",
+     "guess": "KING"
+    },
+    {
+     "word": "3D",
+     "guess": "SPICEJET"
+    },
+    {
+     "word": "4D",
+     "guess": "KABINI"
+    },
+    {
+     "word": "5A",
+     "guess": "SEVA"
+    },
+    {
+     "word": "2A",
+     "guess": "REELS"
+    },
+    {
+     "word": "6A",
+     "guess": "BLUE"
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "1D",
+     "guess": "BENGALURU"
+    },
+    {
+     "word": "4A",
+     "guess": "KING"
+    },
+    {
+     "word": "3D",
+     "guess": "SPICEJET"
+    },
+    {
+     "word": "2A",
+     "guess": "REELS"
+    },
+    {
+     "word": "4D",
+     "guess": "KABINI"
+    },
+    {
+     "word": "5A",
+     "guess": "SEVA"
+    },
+    {
+     "word": "6A",
+     "guess": "BLUE"
+    },
+    {
+     "word": "7A",
+     "guess": "BISCUIT"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  }
+ ]
+}

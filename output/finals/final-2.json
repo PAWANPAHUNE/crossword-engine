@@ -1,0 +1,252 @@
+{
+ "puzzle_id": "final-2",
+ "news_date": "2026-12-30",
+ "grid": [
+  "########R",
+  "O#######A",
+  "O#C#O###E",
+  "TEA#I###E",
+  "Y#PILLARS",
+  "##T####O#",
+  "##A####B#",
+  "##I####E#",
+  "#ANSWERS#"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "direction": "down",
+   "row": 1,
+   "col": 9,
+   "answer": "RAEES",
+   "clue": "Rahul Dholakia quoted three favourite dialogues from this film on X",
+   "topic": "entertainment",
+   "source": {
+    "title": "Raees director comes to Shah Rukh Khan’s support amid controversies: ‘Dharam ka dhanda nahi karta’",
+    "url": "https://www.cinemaexpress.com/hindi/news/2026/Dec/30/raees-director-comes-to-shah-rukh-khans-support-amid-controversies-dharam-ka-dhanda-nahi-karta",
+    "published_date": "2026-12-30"
+   }
+  },
+  {
+   "id": "2D",
+   "direction": "down",
+   "row": 2,
+   "col": 1,
+   "answer": "OOTY",
+   "clue": "Jayasree's new venture in Happiloop involves a medical facility in this town",
+   "topic": "entertainment",
+   "source": {
+    "title": "Anand Menen: Happiloop is a fun film centred on Manju Warrier's performance",
+    "url": "https://www.newindianexpress.com/entertainment/2026/Dec/30/malayalaminterviews2026dec29anand-menen-happiloop-is-a-fun-film-centred-on-manju-warriers-performance",
+    "published_date": "2026-12-30"
+   }
+  },
+  {
+   "id": "3D",
+   "direction": "down",
+   "row": 3,
+   "col": 3,
+   "answer": "CAPTAIN",
+   "clue": "Title carried by Smit Machchhar, whom the UAE has honoured",
+   "topic": "current_affairs",
+   "source": {
+    "title": "UAE refers FlyDubai flight hijacking suspect for trial on terrorism charges",
+    "url": "https://www.newindianexpress.com/world/2026/Dec/30/uae-refers-flydubai-flight-hijacking-suspect-for-trial-on-terrorism-charges",
+    "published_date": "2026-12-30"
+   }
+  },
+  {
+   "id": "4D",
+   "direction": "down",
+   "row": 3,
+   "col": 5,
+   "answer": "OIL",
+   "clue": "Commodity whose softer price could not save the Sensex on Wednesday",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Slowing consumption growth, weakening rupee drag Indian markets on Wednesday",
+    "url": "https://www.newindianexpress.com/business/2026/Dec/30/slowing-consumption-growth-weakening-rupee-drag-indian-markets-on-wednesday",
+    "published_date": "2026-12-30"
+   }
+  },
+  {
+   "id": "5A",
+   "direction": "across",
+   "row": 4,
+   "col": 1,
+   "answer": "TEA",
+   "clue": "Only two balls were bowled in Melbourne on Wednesday after this break",
+   "topic": "sports",
+   "source": {
+    "title": "Rain plays a spoiler as 3rd test between Australia and New Zealand ends in a draw at the MCG",
+    "url": "https://www.newindianexpress.com/sport/cricket/2026/Dec/30/rain-plays-a-spoiler-as-3rd-test-between-australia-and-new-zealand-ends-in-a-draw-at-the-mcg-2",
+    "published_date": "2026-12-30"
+   }
+  },
+  {
+   "id": "6A",
+   "direction": "across",
+   "row": 5,
+   "col": 3,
+   "answer": "PILLARS",
+   "clue": "Upright markers you'd expect along the border India and Kathmandu are discussing",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Nepal says foreign secretary-level border dialogue with India revived after 12-year gap",
+    "url": "https://www.newindianexpress.com/world/2026/Dec/30/nepal-says-foreign-secretary-level-border-dialogue-with-india-revived-after-12-year-gap",
+    "published_date": "2026-12-30"
+   }
+  },
+  {
+   "id": "7D",
+   "direction": "down",
+   "row": 5,
+   "col": 8,
+   "answer": "ROBES",
+   "clue": "Garments Jacqueline West designed to give Timothée Chalamet's character a certain sadness",
+   "topic": "entertainment",
+   "source": {
+    "title": "Dune: Part Three set to release in China after weeks of uncertainty",
+    "url": "https://www.cinemaexpress.com/english/news/2026/Dec/30/dune-part-three-set-to-release-in-china-after-weeks-of-uncertainty",
+    "published_date": "2026-12-30"
+   }
+  },
+  {
+   "id": "8A",
+   "direction": "across",
+   "row": 9,
+   "col": 2,
+   "answer": "ANSWERS",
+   "clue": "After almost 20 years of playing, Nikin told himself he must have these",
+   "topic": "sports",
+   "source": {
+    "title": "How Nikin sought answers from within to score five VHT tons",
+    "url": "https://www.newindianexpress.com/sport/cricket/2026/Dec/30/how-nikin-sought-answers-from-within-to-score-five-vht-tons",
+    "published_date": "2026-12-30"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "ANSWERS"
+    },
+    {
+     "word": "5A",
+     "guess": "TEA"
+    },
+    {
+     "word": "6A",
+     "guess": "PILLARS"
+    },
+    {
+     "word": "4D",
+     "guess": "OIL"
+    },
+    {
+     "word": "7D",
+     "guess": "ROBES"
+    },
+    {
+     "word": "1D",
+     "guess": "RAEES"
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "1D",
+     "guess": "RAEES"
+    },
+    {
+     "word": "2D",
+     "guess": "OOTY"
+    },
+    {
+     "word": "5A",
+     "guess": "TEA"
+    },
+    {
+     "word": "7D",
+     "guess": "ROBES"
+    },
+    {
+     "word": "6A",
+     "guess": "PILLARS"
+    },
+    {
+     "word": "4D",
+     "guess": "OIL"
+    },
+    {
+     "word": "3D",
+     "guess": "CAPTAIN"
+    },
+    {
+     "word": "8A",
+     "guess": "ANSWERS"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "3D",
+     "guess": "CAPTAIN"
+    },
+    {
+     "word": "6A",
+     "guess": "PILLARS"
+    },
+    {
+     "word": "1D",
+     "guess": "RAEES"
+    },
+    {
+     "word": "5A",
+     "guess": "TEA"
+    },
+    {
+     "word": "4D",
+     "guess": "OIL"
+    },
+    {
+     "word": "8A",
+     "guess": "INNINGS"
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    },
+    {
+     "word": "7D",
+     "guess": "ROBES"
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  }
+ ]
+}

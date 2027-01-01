@@ -1,0 +1,330 @@
+{
+ "id": "v5-2026-12-28",
+ "news_date": "2026-12-28",
+ "creator_version": 5,
+ "candidates_considered": 42,
+ "rejected": [
+  {
+   "answer": "INFLATION",
+   "reason": "clue uses a form of the answer: FLAT"
+  },
+  {
+   "answer": "COLOMBIA",
+   "reason": "answer is not in the evidence as whole words"
+  },
+  {
+   "answer": "RAPID",
+   "reason": "clue check: BLITZ, also five letters, fits equally well or better."
+  },
+  {
+   "answer": "ROMANCE",
+   "reason": "clue check: Never says kind of what; unclear without the article."
+  },
+  {
+   "answer": "BETHLEHEM",
+   "reason": "clue check: The film's Bethlehem is an estate, not the town."
+  },
+  {
+   "answer": "FOREST",
+   "reason": "clue check: Singh objected to Rahul Gandhi's remarks, not the word itself."
+  },
+  {
+   "answer": "CUBA",
+   "reason": "clue check: IRAN, also four letters, fits equally well."
+  }
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "answer": "CLAP",
+   "clue": "A Kannada star should give the first one at Vivek's January film launch",
+   "style": "body",
+   "in_headline": false,
+   "topic": "entertainment",
+   "predicted": {
+    "sports_fan": 0.667,
+    "entertainment_fan": 0.922,
+    "current_affairs_fan": 0.597
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "PHONE",
+   "clue": "Iruvam players get to handle this belonging of the heroine's",
+   "style": "body",
+   "in_headline": false,
+   "topic": "entertainment",
+   "predicted": {
+    "sports_fan": 0.739,
+    "entertainment_fan": 0.944,
+    "current_affairs_fan": 0.677
+   }
+  },
+  {
+   "id": "3A",
+   "answer": "POPCORN",
+   "clue": "Food item in mid-air on director Nithin Krishnamurthy's new poster",
+   "style": "body",
+   "in_headline": false,
+   "topic": "entertainment",
+   "predicted": {
+    "sports_fan": 0.749,
+    "entertainment_fan": 0.946,
+    "current_affairs_fan": 0.688
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "NOKIA",
+   "clue": "Brand that Devajit Saikia recalled to show how the IPL keeps upgrading",
+   "style": "body",
+   "in_headline": false,
+   "topic": "sports",
+   "predicted": {
+    "sports_fan": 0.869,
+    "entertainment_fan": 0.847,
+    "current_affairs_fan": 0.648
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "DREAM",
+   "clue": "Director Vineesh says hold on to one and success will come",
+   "style": "body",
+   "in_headline": false,
+   "topic": "entertainment",
+   "predicted": {
+    "sports_fan": 0.687,
+    "entertainment_fan": 0.928,
+    "current_affairs_fan": 0.619
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "ROMANCE",
+   "clue": "Film genre that Pranav Sridhar and Teju Belawadi explore in ninety seconds",
+   "style": "body",
+   "in_headline": true,
+   "topic": "entertainment",
+   "predicted": {
+    "sports_fan": 0.895,
+    "entertainment_fan": 0.968,
+    "current_affairs_fan": 0.863
+   }
+  },
+  {
+   "id": "7D",
+   "answer": "ADEN",
+   "clue": "City where crowds, soldiers among them, rallied against the siege of Taiz",
+   "style": "body",
+   "in_headline": false,
+   "topic": "current_affairs",
+   "predicted": {
+    "sports_fan": 0.667,
+    "entertainment_fan": 0.816,
+    "current_affairs_fan": 0.798
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "CUBA",
+   "clue": "World chess champion Capablanca learned his first moves in this country",
+   "style": "direct",
+   "in_headline": true,
+   "topic": "current_affairs",
+   "predicted": {
+    "sports_fan": 0.957,
+    "entertainment_fan": 0.98,
+    "current_affairs_fan": 0.964
+   }
+  }
+ ],
+ "predicted_solves": {
+  "sports_fan": 6.23,
+  "entertainment_fan": 7.35,
+  "current_affairs_fan": 5.85
+ },
+ "turns": {
+  "sports_fan": [
+   {
+    "word": "4D",
+    "pattern_before": "_ _ _ _ _",
+    "guess": "NOKIA",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "8A",
+    "pattern_before": "_ _ _ A",
+    "guess": "CUBA",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "3A",
+    "pattern_before": "_ _ _ _ _ _ N",
+    "guess": "POPCORN",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "7D",
+    "pattern_before": "_ _ _ _",
+    "guess": "ADEN",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "6A",
+    "pattern_before": "_ _ _ A _ _ _",
+    "guess": "ROMANCE",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "2D",
+    "pattern_before": "_ _ O _ E",
+    "guess": "PHONE",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "5D",
+    "pattern_before": "_ R _ _ _",
+    "guess": "GRASP",
+    "correct": false,
+    "miss_streak": 1
+   },
+   {
+    "word": "1A",
+    "pattern_before": "_ _ _ P",
+    "guess": "",
+    "correct": false,
+    "miss_streak": 2
+   }
+  ],
+  "entertainment_fan": [
+   {
+    "word": "3A",
+    "pattern_before": "_ _ _ _ _ _ _",
+    "guess": "POPCORN",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "6A",
+    "pattern_before": "_ _ _ _ _ _ _",
+    "guess": "ROMANCE",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "5D",
+    "pattern_before": "_ R _ _ _",
+    "guess": "DREAM",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "2D",
+    "pattern_before": "_ _ O _ E",
+    "guess": "PHONE",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "1A",
+    "pattern_before": "_ _ _ P",
+    "guess": "CLAP",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "8A",
+    "pattern_before": "_ _ _ _",
+    "guess": "CUBA",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "4D",
+    "pattern_before": "N _ _ _ A",
+    "guess": "NOKIA",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "7D",
+    "pattern_before": "A _ _ _",
+    "guess": "ADEN",
+    "correct": true,
+    "miss_streak": 0
+   }
+  ],
+  "current_affairs_fan": [
+   {
+    "word": "7D",
+    "pattern_before": "_ _ _ _",
+    "guess": "ADEN",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "8A",
+    "pattern_before": "_ _ _ _",
+    "guess": "CUBA",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "6A",
+    "pattern_before": "_ _ _ A _ _ _",
+    "guess": "ROMANCE",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "5D",
+    "pattern_before": "_ R _ _ _",
+    "guess": "GRASP",
+    "correct": false,
+    "miss_streak": 1
+   },
+   {
+    "word": "4D",
+    "pattern_before": "_ _ _ _ A",
+    "guess": "NOKIA",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "2D",
+    "pattern_before": "_ _ _ _ E",
+    "guess": "PURSE",
+    "correct": false,
+    "miss_streak": 1
+   },
+   {
+    "word": "1A",
+    "pattern_before": "_ _ _ _",
+    "guess": "CLAP",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "2D",
+    "pattern_before": "P _ _ _ E",
+    "guess": "PHONE",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "3A",
+    "pattern_before": "_ _ _ _ O _ N",
+    "guess": "POPCORN",
+    "correct": true,
+    "miss_streak": 0
+   }
+  ]
+ }
+}

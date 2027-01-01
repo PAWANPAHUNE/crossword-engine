@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "round-4",
+ "news_date": "2026-12-24",
+ "grid": [
+  "###DEW###",
+  "###E#####",
+  "##BLITZ##",
+  "#S#O###A#",
+  "#O#R#OIL#",
+  "#L#E###T#",
+  "TARA###M#",
+  "#R#NORWAY",
+  "#######N#"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "direction": "across",
+   "row": 1,
+   "col": 4,
+   "answer": "DEW",
+   "clue": "Evening moisture that settled at Barabati Stadium but could not rescue Sri Lanka",
+   "topic": "sports",
+   "source": {
+    "title": "Kishan to the fore for India after shaky start in second T20I",
+    "url": "https://www.newindianexpress.com/sport/cricket/2026/Dec/24/kishan-to-the-fore-for-india-after-shaky-start-in-second-t20i",
+    "published_date": "2026-12-24"
+   }
+  },
+  {
+   "id": "1D",
+   "direction": "down",
+   "row": 1,
+   "col": 4,
+   "answer": "DELOREAN",
+   "clue": "Stainless-steel car whose doors open like a gull's wings",
+   "topic": "entertainment",
+   "source": {
+    "title": "King Movie Review: The emperor has no clothes",
+    "url": "https://www.newindianexpress.com/entertainment/review/2026/Dec/24/hindireview2026dec24king-movie-review-the-emperor-has-no-clothes",
+    "published_date": "2026-12-24"
+   }
+  },
+  {
+   "id": "2A",
+   "direction": "across",
+   "row": 3,
+   "col": 3,
+   "answer": "BLITZ",
+   "clue": "Total Chess mixes classical, rapid and this fastest format to find one champion",
+   "topic": "sports",
+   "source": {
+    "title": "Gukesh-Sindarov rematch in Chennai? Yes, if Total Chess has its way",
+    "url": "https://www.newindianexpress.com/sport/sports-news/2026/Dec/23/gukesh-sindarov-rematch-in-chennai-yes-if-total-chess-has-its-way",
+    "published_date": "2026-12-24"
+   }
+  },
+  {
+   "id": "3D",
+   "direction": "down",
+   "row": 4,
+   "col": 2,
+   "answer": "SOLAR",
+   "clue": "Kind of power that rests at night, and whose module prices are plunging",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Waaree Energies falls out of favour with investors",
+    "url": "https://www.newindianexpress.com/business/2026/Dec/24/waaree-energies-falls-out-of-favour-with-investors",
+    "published_date": "2026-12-24"
+   }
+  },
+  {
+   "id": "4D",
+   "direction": "down",
+   "row": 4,
+   "col": 8,
+   "answer": "ALTMAN",
+   "clue": "Tech boss sacked and brought back within five days in November 2023",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Sam Altman warns AI has reached turning point, urges stronger US government oversight",
+    "url": "https://www.newindianexpress.com/business/2026/Dec/24/sam-altman-warns-ai-has-reached-turning-point-urges-stronger-us-government-oversight",
+    "published_date": "2026-12-24"
+   }
+  },
+  {
+   "id": "5A",
+   "direction": "across",
+   "row": 5,
+   "col": 6,
+   "answer": "OIL",
+   "clue": "Imported fuel, sold in barrels, whose 3.5 per cent price drop helped the rupee",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Rupee rises 8 paise to 92.71 against US dollar in early trade",
+    "url": "https://www.newindianexpress.com/business/2026/Dec/24/rupee-rises-8-paise-to-9271-against-us-dollar-in-early-trade",
+    "published_date": "2026-12-24"
+   }
+  },
+  {
+   "id": "6A",
+   "direction": "across",
+   "row": 7,
+   "col": 1,
+   "answer": "TARA",
+   "clue": "Vali's queen in the Ramayana, or simply a star in Hindi",
+   "topic": "entertainment",
+   "source": {
+    "title": "Tara to hit 300-film mark with A for Anand",
+    "url": "https://www.newindianexpress.com/entertainment/entertainment-news/2026/Dec/24/kannadainterviews2026dec24tara-to-hit-300-film-mark-with-a-for-anand",
+    "published_date": "2026-12-24"
+   }
+  },
+  {
+   "id": "7A",
+   "direction": "across",
+   "row": 8,
+   "col": 4,
+   "answer": "NORWAY",
+   "clue": "Country where the Peace Prize is handed over every December",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Dutch court bans sales of Meta glasses in the Netherlands over privacy concerns",
+    "url": "https://www.newindianexpress.com/business/2026/Dec/24/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns",
+    "published_date": "2026-12-24"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "NORWAY"
+    },
+    {
+     "word": "1A",
+     "guess": "DEW"
+    },
+    {
+     "word": "1D",
+     "guess": "DELOREAN"
+    },
+    {
+     "word": "2A",
+     "guess": "BLITZ"
+    },
+    {
+     "word": "6A",
+     "guess": "TARA"
+    },
+    {
+     "word": "3D",
+     "guess": "SOLAR"
+    },
+    {
+     "word": "4D",
+     "guess": "ALTMAN"
+    },
+    {
+     "word": "5A",
+     "guess": "OIL"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "NORWAY"
+    },
+    {
+     "word": "2A",
+     "guess": "BLITZ"
+    },
+    {
+     "word": "1D",
+     "guess": "DELOREAN"
+    },
+    {
+     "word": "1A",
+     "guess": "DEW"
+    },
+    {
+     "word": "6A",
+     "guess": "TARA"
+    },
+    {
+     "word": "4D",
+     "guess": "ALTMAN"
+    },
+    {
+     "word": "3D",
+     "guess": "SOLAR"
+    },
+    {
+     "word": "5A",
+     "guess": "OIL"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "NORWAY"
+    },
+    {
+     "word": "5A",
+     "guess": "OIL"
+    },
+    {
+     "word": "1A",
+     "guess": "DEW"
+    },
+    {
+     "word": "1D",
+     "guess": "DELOREAN"
+    },
+    {
+     "word": "2A",
+     "guess": "BLITZ"
+    },
+    {
+     "word": "3D",
+     "guess": "SOLAR"
+    },
+    {
+     "word": "4D",
+     "guess": "ALTMAN"
+    },
+    {
+     "word": "6A",
+     "guess": "TARA"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  }
+ ]
+}

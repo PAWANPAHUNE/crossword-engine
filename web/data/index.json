@@ -1,0 +1,27 @@
+{
+ "sample": false,
+ "finals": [
+  "final-1",
+  "final-2",
+  "final-3"
+ ],
+ "rounds": [
+  "round-1",
+  "round-2",
+  "round-3",
+  "round-4",
+  "round-5"
+ ],
+ "traces": [
+  "final-1",
+  "final-2",
+  "final-3",
+  "round-1",
+  "round-2",
+  "round-3",
+  "round-4",
+  "round-5"
+ ],
+ "log": true,
+ "compare": true
+}

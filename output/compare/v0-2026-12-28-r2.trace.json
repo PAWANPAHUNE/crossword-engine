@@ -1,0 +1,346 @@
+{
+ "id": "v0-2026-12-28",
+ "news_date": "2026-12-28",
+ "creator_version": 0,
+ "candidates_considered": 42,
+ "rejected": [
+  {
+   "answer": "CRICKET",
+   "reason": "answer is already used"
+  },
+  {
+   "answer": "CROWN",
+   "reason": "clue check: TITLE has five letters and fits equally well"
+  },
+  {
+   "answer": "BOWLER",
+   "reason": "clue check: BATTER has six letters and fits equally well"
+  },
+  {
+   "answer": "NOKIA",
+   "reason": "clue check: No hint of phones; APPLE and other five-letter brands fit too"
+  },
+  {
+   "answer": "COMICS",
+   "reason": "clue check: Without the article, Muthu and Rani read as people, perhaps ACTORS"
+  },
+  {
+   "answer": "HOPE",
+   "reason": "clue check: LOVE has four letters and fits equally well"
+  },
+  {
+   "answer": "CAMEL",
+   "reason": "clue check: HORSE has five letters and fits equally well"
+  },
+  {
+   "answer": "MAHANADI",
+   "reason": "clue check: Never signals a river; \"my sharing\" is unclear without the article"
+  },
+  {
+   "answer": "CUBA",
+   "reason": "clue check: IRAN has four letters and fits equally well"
+  },
+  {
+   "answer": "MAGNETS",
+   "reason": "clue check: Article names rare earths, not magnets, as the possible new retaliation"
+  },
+  {
+   "answer": "MONSOON",
+   "reason": "clue check: ECONOMY has seven letters and fits; nothing hints at weather"
+  }
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "MONSOON",
+   "clue": "It reaches Kerala around June, and out come the umbrellas",
+   "style": "direct",
+   "in_headline": false,
+   "topic": "current_affairs",
+   "predicted": {
+    "sports_fan": 0.7,
+    "entertainment_fan": 0.7,
+    "current_affairs_fan": 0.7
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "CAMEL",
+   "clue": "Who am I? I cross the Thar with a hump for luggage",
+   "style": "direct",
+   "in_headline": false,
+   "topic": "entertainment",
+   "predicted": {
+    "sports_fan": 0.7,
+    "entertainment_fan": 0.7,
+    "current_affairs_fan": 0.7
+   }
+  },
+  {
+   "id": "3A",
+   "answer": "NOKIA",
+   "clue": "Old phone name a Gen Z IPL fan may know from Dad's drawer",
+   "style": "headline",
+   "in_headline": false,
+   "topic": "sports",
+   "predicted": {
+    "sports_fan": 0.7,
+    "entertainment_fan": 0.7,
+    "current_affairs_fan": 0.7
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "AIRPORTS",
+   "clue": "Pakyong, Bidar and Jamshedpur have these, but no scheduled planes",
+   "style": "body",
+   "in_headline": true,
+   "topic": "current_affairs",
+   "predicted": {
+    "sports_fan": 0.7,
+    "entertainment_fan": 0.7,
+    "current_affairs_fan": 0.7
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "ISTANBUL",
+   "clue": "Pranav's Qg4 set up a world title in this Bosphorus city",
+   "style": "body",
+   "in_headline": false,
+   "topic": "sports",
+   "predicted": {
+    "sports_fan": 0.7,
+    "entertainment_fan": 0.7,
+    "current_affairs_fan": 0.7
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "MONSTER",
+   "clue": "Salman Khan's next film, in which he is no Messiah",
+   "style": "headline",
+   "in_headline": true,
+   "topic": "entertainment",
+   "predicted": {
+    "sports_fan": 0.7,
+    "entertainment_fan": 0.7,
+    "current_affairs_fan": 0.7
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "POPCORN",
+   "clue": "Snack flying through a packed hall in Nithin Krishnamurthy's new poster",
+   "style": "body",
+   "in_headline": false,
+   "topic": "entertainment",
+   "predicted": {
+    "sports_fan": 0.7,
+    "entertainment_fan": 0.7,
+    "current_affairs_fan": 0.7
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "COMICS",
+   "clue": "Tinkle and Amar Chitra Katha, for example",
+   "style": "direct",
+   "in_headline": true,
+   "topic": "entertainment",
+   "predicted": {
+    "sports_fan": 0.7,
+    "entertainment_fan": 0.7,
+    "current_affairs_fan": 0.7
+   }
+  }
+ ],
+ "predicted_solves": {
+  "sports_fan": 5.6,
+  "entertainment_fan": 5.6,
+  "current_affairs_fan": 5.6
+ },
+ "turns": {
+  "sports_fan": [
+   {
+    "word": "5D",
+    "pattern_before": "_ _ _ _ _ _ _ _",
+    "guess": "ISTANBUL",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "2D",
+    "pattern_before": "_ _ _ _ _",
+    "guess": "CAMEL",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "6A",
+    "pattern_before": "M _ _ _ _ _ _",
+    "guess": "MONSTER",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "1D",
+    "pattern_before": "_ _ _ S _ _ _",
+    "guess": "MONSOON",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "3A",
+    "pattern_before": "_ O _ _ _",
+    "guess": "NOKIA",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "4D",
+    "pattern_before": "A _ R _ _ _ _ _",
+    "guess": "AIRSTRIP",
+    "correct": false,
+    "miss_streak": 1
+   },
+   {
+    "word": "7A",
+    "pattern_before": "_ O _ _ _ _ N",
+    "guess": "POPCORN",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "8A",
+    "pattern_before": "_ _ _ _ _ _",
+    "guess": "COMICS",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "4D",
+    "pattern_before": "A _ R _ O _ _ S",
+    "guess": "AIRPORTS",
+    "correct": true,
+    "miss_streak": 0
+   }
+  ],
+  "entertainment_fan": [
+   {
+    "word": "6A",
+    "pattern_before": "_ _ _ _ _ _ _",
+    "guess": "MONSTER",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "2D",
+    "pattern_before": "_ _ M _ _",
+    "guess": "CAMEL",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "1D",
+    "pattern_before": "_ _ _ S _ _ _",
+    "guess": "MONSOON",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "7A",
+    "pattern_before": "_ O _ _ _ _ _",
+    "guess": "POPCORN",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "4D",
+    "pattern_before": "_ _ R _ O _ _ _",
+    "guess": "AIRPORTS",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "5D",
+    "pattern_before": "_ _ _ _ N _ _ _",
+    "guess": "ISTANBUL",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "8A",
+    "pattern_before": "_ _ _ _ _ S",
+    "guess": "COMICS",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "3A",
+    "pattern_before": "_ O _ _ A",
+    "guess": "NOKIA",
+    "correct": true,
+    "miss_streak": 0
+   }
+  ],
+  "current_affairs_fan": [
+   {
+    "word": "1D",
+    "pattern_before": "_ _ _ _ _ _ _",
+    "guess": "MONSOON",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "2D",
+    "pattern_before": "_ _ _ _ _",
+    "guess": "CAMEL",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "4D",
+    "pattern_before": "_ _ _ _ _ _ _ _",
+    "guess": "AIRPORTS",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "3A",
+    "pattern_before": "_ O _ _ A",
+    "guess": "NOKIA",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "8A",
+    "pattern_before": "_ _ _ _ _ S",
+    "guess": "COMICS",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "5D",
+    "pattern_before": "_ _ _ _ _ _ _ _",
+    "guess": "ISTANBUL",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "6A",
+    "pattern_before": "M _ _ S _ _ R",
+    "guess": "MONSTER",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "7A",
+    "pattern_before": "_ O _ _ O _ N",
+    "guess": "POPCORN",
+    "correct": true,
+    "miss_streak": 0
+   }
+  ]
+ }
+}

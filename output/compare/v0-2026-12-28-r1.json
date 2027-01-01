@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "v0-2026-12-28",
+ "news_date": "2026-12-28",
+ "grid": [
+  "###M#####",
+  "C#NOKIA#I",
+  "A##N##I#S",
+  "MONSTER#T",
+  "E##O##P#A",
+  "L#POPCORN",
+  "###N##R#B",
+  "######T#U",
+  "#COMICS#L"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "direction": "down",
+   "row": 1,
+   "col": 4,
+   "answer": "MONSOON",
+   "clue": "It reaches Kerala around June, and out come the umbrellas",
+   "topic": "current_affairs",
+   "source": {
+    "title": "INTERVIEW | ‘Capital gains tax tweaks in Budget could bring back foreign investors’",
+    "url": "https://www.newindianexpress.com/business/2026/Dec/28/interview-capital-gains-tax-tweaks-in-budget-could-bring-back-foreign-investors",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "2D",
+   "direction": "down",
+   "row": 2,
+   "col": 1,
+   "answer": "CAMEL",
+   "clue": "Who am I? I cross the Thar with a hump for luggage",
+   "topic": "entertainment",
+   "source": {
+    "title": "Baawri trailer: Sakshi Tanwar and Taapsee Pannu are saas-bahu cops trying to solve a murder mystery",
+    "url": "https://www.cinemaexpress.com/hindi/news/2026/Dec/28/baawri-trailer-sakshi-tanwar-and-taapsee-pannu-are-saas-bahu-cops-trying-to-solve-a-murder-mystery",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "3A",
+   "direction": "across",
+   "row": 2,
+   "col": 3,
+   "answer": "NOKIA",
+   "clue": "Old phone name a Gen Z IPL fan may know from Dad's drawer",
+   "topic": "sports",
+   "source": {
+    "title": "Metamorphosis: How Indian cricket and IPL are connecting with Gen Z cricketers and fans",
+    "url": "https://www.newindianexpress.com/sport/sports-news/2026/Dec/27/metamorphosis-gen-z-and-gen-alpha-loading-for-future-of-ipl",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "4D",
+   "direction": "down",
+   "row": 2,
+   "col": 7,
+   "answer": "AIRPORTS",
+   "clue": "Pakyong, Bidar and Jamshedpur have these, but no scheduled planes",
+   "topic": "current_affairs",
+   "source": {
+    "title": "191 UDAN routes discontinued, 18 airports have no scheduled flights: Union Minister",
+    "url": "https://www.newindianexpress.com/india/2026/Dec/28/191-udan-routes-discontinued-18-airports-have-no-scheduled-flights-union-minister",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "5D",
+   "direction": "down",
+   "row": 2,
+   "col": 9,
+   "answer": "ISTANBUL",
+   "clue": "Pranav's Qg4 set up a world title in this Bosphorus city",
+   "topic": "sports",
+   "source": {
+    "title": "2026 FIDE World Rapid Championships: 20-year-old Pranav takes crown",
+    "url": "https://www.newindianexpress.com/sport/sports-news/2026/Dec/28/20-year-old-pranav-new-world-rapid-champion",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "6A",
+   "direction": "across",
+   "row": 4,
+   "col": 1,
+   "answer": "MONSTER",
+   "clue": "Salman Khan's next film, in which he is no Messiah",
+   "topic": "entertainment",
+   "source": {
+    "title": "Monster first look: Salman Khan is no Messiah in Vamshi Paidipally’s upcoming actioner",
+    "url": "https://www.newindianexpress.com/entertainment/2026/Dec/28/hindinews2026dec27monster-first-look-salman-khan-is-no-messiah-in-vamshi-paidipallys-upcoming-actioner",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "7A",
+   "direction": "across",
+   "row": 6,
+   "col": 3,
+   "answer": "POPCORN",
+   "clue": "Snack flying through a packed hall in Nithin Krishnamurthy's new poster",
+   "topic": "entertainment",
+   "source": {
+    "title": "Hombale Films likely to roll out Nithin Krishnamurthy’s next",
+    "url": "https://www.newindianexpress.com/entertainment/2026/Dec/28/kannadanews2026dec28hombale-films-likely-to-roll-out-nithin-krishnamurthys-next",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "8A",
+   "direction": "across",
+   "row": 9,
+   "col": 2,
+   "answer": "COMICS",
+   "clue": "Tinkle and Amar Chitra Katha, for example",
+   "topic": "entertainment",
+   "source": {
+    "title": "Chimbudeven: Comics is the best teacher of cinema",
+    "url": "https://www.newindianexpress.com/entertainment/2026/Dec/28/tamilinterviews2026dec28chimbudeven-comics-is-the-best-teacher-of-cinema",
+    "published_date": "2026-12-28"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "1D",
+     "guess": "MONSOON"
+    },
+    {
+     "word": "2D",
+     "guess": "CAMEL"
+    },
+    {
+     "word": "3A",
+     "guess": "NOKIA"
+    },
+    {
+     "word": "4D",
+     "guess": "AIRPORTS"
+    },
+    {
+     "word": "6A",
+     "guess": "MONSTER"
+    },
+    {
+     "word": "5D",
+     "guess": "ISTANBUL"
+    },
+    {
+     "word": "7A",
+     "guess": "POPCORN"
+    },
+    {
+     "word": "8A",
+     "guess": "COMICS"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "1D",
+     "guess": "MONSOON"
+    },
+    {
+     "word": "2D",
+     "guess": "CAMEL"
+    },
+    {
+     "word": "7A",
+     "guess": "POPCORN"
+    },
+    {
+     "word": "5D",
+     "guess": "ISTANBUL"
+    },
+    {
+     "word": "6A",
+     "guess": "MONSTER"
+    },
+    {
+     "word": "3A",
+     "guess": "NOKIA"
+    },
+    {
+     "word": "4D",
+     "guess": "AIRPORTS"
+    },
+    {
+     "word": "8A",
+     "guess": "COMICS"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "1D",
+     "guess": "MONSOON"
+    },
+    {
+     "word": "2D",
+     "guess": "CAMEL"
+    },
+    {
+     "word": "3A",
+     "guess": "NOKIA"
+    },
+    {
+     "word": "6A",
+     "guess": "MONSTER"
+    },
+    {
+     "word": "4D",
+     "guess": "AIRPORTS"
+    },
+    {
+     "word": "8A",
+     "guess": "COMICS"
+    },
+    {
+     "word": "5D",
+     "guess": "ISTANBUL"
+    },
+    {
+     "word": "7A",
+     "guess": "POPCORN"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  }
+ ]
+}

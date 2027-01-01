@@ -1,0 +1,315 @@
+{
+ "id": "v5-2026-12-26",
+ "news_date": "2026-12-26",
+ "creator_version": 5,
+ "candidates_considered": 42,
+ "rejected": [
+  {
+   "answer": "GLIMPSE",
+   "reason": "clue check: TRAILER, also seven letters, fits just as well"
+  },
+  {
+   "answer": "HAWAII",
+   "reason": "clue check: \"Here\" misleadingly suggests Tarantino was in Hawaii; it is the show's setting"
+  },
+  {
+   "answer": "LEATHER",
+   "reason": "clue check: Just the article's list with one item blanked out"
+  },
+  {
+   "answer": "EMPATHY",
+   "reason": "clue check: Just the article's list with its last item blanked out"
+  },
+  {
+   "answer": "PHISHING",
+   "reason": "clue check: Just the article's list with one item blanked out"
+  }
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "TEA",
+   "clue": "Melbourne's wet weather brought this cricket break forward by half an hour",
+   "style": "body",
+   "in_headline": true,
+   "topic": "sports",
+   "predicted": {
+    "sports_fan": 0.88,
+    "entertainment_fan": 0.91,
+    "current_affairs_fan": 0.772
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "PANDAL",
+   "clue": "The fight in 'King' first moved from here to a street dance stage",
+   "style": "body",
+   "in_headline": false,
+   "topic": "entertainment",
+   "predicted": {
+    "sports_fan": 0.732,
+    "entertainment_fan": 0.942,
+    "current_affairs_fan": 0.669
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "BOXERS",
+   "clue": "These athletes' December Nationals in Patna were put off for want of funds",
+   "style": "body",
+   "in_headline": true,
+   "topic": "sports",
+   "predicted": {
+    "sports_fan": 0.916,
+    "entertainment_fan": 0.938,
+    "current_affairs_fan": 0.835
+   }
+  },
+  {
+   "id": "4A",
+   "answer": "SANTA",
+   "clue": "His name is on the market spell where small-caps averaged 4.3%",
+   "style": "body",
+   "in_headline": false,
+   "topic": "current_affairs",
+   "predicted": {
+    "sports_fan": 0.714,
+    "entertainment_fan": 0.847,
+    "current_affairs_fan": 0.831
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "KARMA",
+   "clue": "The 'Irandu Vaanam' review begins by grumbling about this old idea",
+   "style": "body",
+   "in_headline": false,
+   "topic": "entertainment",
+   "predicted": {
+    "sports_fan": 0.687,
+    "entertainment_fan": 0.928,
+    "current_affairs_fan": 0.619
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "EMPATHY",
+   "clue": "Soft skill a new Dhanlaxmi Bank boss could use, besides settling quarrels",
+   "style": "headline",
+   "in_headline": false,
+   "topic": "current_affairs",
+   "predicted": {
+    "sports_fan": 0.926,
+    "entertainment_fan": 0.965,
+    "current_affairs_fan": 0.961
+   }
+  },
+  {
+   "id": "7D",
+   "answer": "HUG",
+   "clue": "Jiiva's 'Thagappan' keeps viewers waiting till the end for this",
+   "style": "body",
+   "in_headline": false,
+   "topic": "entertainment",
+   "predicted": {
+    "sports_fan": 0.646,
+    "entertainment_fan": 0.915,
+    "current_affairs_fan": 0.575
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "ASSAM",
+   "clue": "Indian badminton's third-term chief has a day job running this state",
+   "style": "body",
+   "in_headline": false,
+   "topic": "sports",
+   "predicted": {
+    "sports_fan": 0.869,
+    "entertainment_fan": 0.847,
+    "current_affairs_fan": 0.648
+   }
+  }
+ ],
+ "predicted_solves": {
+  "sports_fan": 6.37,
+  "entertainment_fan": 7.29,
+  "current_affairs_fan": 5.91
+ },
+ "turns": {
+  "sports_fan": [
+   {
+    "word": "1D",
+    "pattern_before": "_ _ _",
+    "guess": "TEA",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "8A",
+    "pattern_before": "_ _ _ _ _",
+    "guess": "ASSAM",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "3D",
+    "pattern_before": "_ _ _ _ _ S",
+    "guess": "BOXERS",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "6A",
+    "pattern_before": "E _ _ _ _ _ _",
+    "guess": "EMPATHY",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "2D",
+    "pattern_before": "_ _ _ _ A _",
+    "guess": "PANDAL",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "5D",
+    "pattern_before": "_ _ _ _ A",
+    "guess": "DOGMA",
+    "correct": false,
+    "miss_streak": 1
+   },
+   {
+    "word": "4A",
+    "pattern_before": "_ A _ _ A",
+    "guess": "",
+    "correct": false,
+    "miss_streak": 2
+   },
+   {
+    "word": "7D",
+    "pattern_before": "H _ _",
+    "guess": "",
+    "correct": false,
+    "miss_streak": 3
+   }
+  ],
+  "entertainment_fan": [
+   {
+    "word": "1D",
+    "pattern_before": "_ _ _",
+    "guess": "TEA",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "2D",
+    "pattern_before": "_ _ _ _ _ _",
+    "guess": "PANDAL",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "5D",
+    "pattern_before": "_ _ _ _ _",
+    "guess": "KARMA",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "8A",
+    "pattern_before": "A _ _ _ _",
+    "guess": "ASSAM",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "6A",
+    "pattern_before": "_ _ _ A _ _ _",
+    "guess": "EMPATHY",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "7D",
+    "pattern_before": "H _ _",
+    "guess": "HUG",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "3D",
+    "pattern_before": "_ _ _ E _ S",
+    "guess": "BOXERS",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "4A",
+    "pattern_before": "_ A _ _ A",
+    "guess": "",
+    "correct": false,
+    "miss_streak": 1
+   }
+  ],
+  "current_affairs_fan": [
+   {
+    "word": "8A",
+    "pattern_before": "_ _ _ _ _",
+    "guess": "ASSAM",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "1D",
+    "pattern_before": "_ _ _",
+    "guess": "TEA",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "6A",
+    "pattern_before": "_ _ _ _ _ _ _",
+    "guess": "EMPATHY",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "4A",
+    "pattern_before": "_ _ _ _ A",
+    "guess": "SANTA",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "2D",
+    "pattern_before": "_ A _ _ A _",
+    "guess": "PANDAL",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "3D",
+    "pattern_before": "_ _ _ E _ S",
+    "guess": "ROWERS",
+    "correct": false,
+    "miss_streak": 1
+   },
+   {
+    "word": "5D",
+    "pattern_before": "_ _ _ _ A",
+    "guess": "DRAMA",
+    "correct": false,
+    "miss_streak": 2
+   },
+   {
+    "word": "7D",
+    "pattern_before": "H _ _",
+    "guess": "",
+    "correct": false,
+    "miss_streak": 3
+   }
+  ]
+ }
+}

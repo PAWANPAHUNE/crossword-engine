@@ -1,0 +1,315 @@
+{
+ "id": "round-4",
+ "news_date": "2026-12-24",
+ "creator_version": 3,
+ "candidates_considered": 42,
+ "rejected": [
+  {
+   "answer": "CHRISTMAS",
+   "reason": "answer is already used"
+  },
+  {
+   "answer": "RUPEE",
+   "reason": "answer is already used"
+  },
+  {
+   "answer": "KHAKI",
+   "reason": "clue check: No film or police hint; WHITE or BLACK fit equally well."
+  },
+  {
+   "answer": "RUPEE",
+   "reason": "clue check: Article doesn't say this of Chaganti; 'every single one' is unclear."
+  },
+  {
+   "answer": "NOBEL",
+   "reason": "clue check: Jokes about scandals involving a death and misconduct; 'old pace' is unclear."
+  }
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "answer": "DEW",
+   "clue": "Evening moisture that settled at Barabati Stadium but could not rescue Sri Lanka",
+   "style": "body",
+   "in_headline": false,
+   "topic": "sports",
+   "predicted": {
+    "sports_fan": 0.532,
+    "entertainment_fan": 0.518,
+    "current_affairs_fan": 0.25
+   }
+  },
+  {
+   "id": "1D",
+   "answer": "DELOREAN",
+   "clue": "Stainless-steel car whose doors open like a gull's wings",
+   "style": "direct",
+   "in_headline": false,
+   "topic": "entertainment",
+   "predicted": {
+    "sports_fan": 0.957,
+    "entertainment_fan": 0.994,
+    "current_affairs_fan": 0.946
+   }
+  },
+  {
+   "id": "2A",
+   "answer": "BLITZ",
+   "clue": "Total Chess mixes classical, rapid and this fastest format to find one champion",
+   "style": "body",
+   "in_headline": false,
+   "topic": "sports",
+   "predicted": {
+    "sports_fan": 0.584,
+    "entertainment_fan": 0.57,
+    "current_affairs_fan": 0.291
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "SOLAR",
+   "clue": "Kind of power that rests at night, and whose module prices are plunging",
+   "style": "body",
+   "in_headline": false,
+   "topic": "current_affairs",
+   "predicted": {
+    "sports_fan": 0.34,
+    "entertainment_fan": 0.57,
+    "current_affairs_fan": 0.528
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "ALTMAN",
+   "clue": "Tech boss sacked and brought back within five days in November 2023",
+   "style": "direct",
+   "in_headline": true,
+   "topic": "current_affairs",
+   "predicted": {
+    "sports_fan": 0.954,
+    "entertainment_fan": 0.982,
+    "current_affairs_fan": 0.964
+   }
+  },
+  {
+   "id": "5A",
+   "answer": "OIL",
+   "clue": "Imported fuel, sold in barrels, whose 3.5 per cent price drop helped the rupee",
+   "style": "body",
+   "in_headline": false,
+   "topic": "current_affairs",
+   "predicted": {
+    "sports_fan": 0.294,
+    "entertainment_fan": 0.518,
+    "current_affairs_fan": 0.475
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "TARA",
+   "clue": "Vali's queen in the Ramayana, or simply a star in Hindi",
+   "style": "direct",
+   "in_headline": true,
+   "topic": "entertainment",
+   "predicted": {
+    "sports_fan": 0.944,
+    "entertainment_fan": 0.986,
+    "current_affairs_fan": 0.931
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "NORWAY",
+   "clue": "Country where the Peace Prize is handed over every December",
+   "style": "direct",
+   "in_headline": false,
+   "topic": "current_affairs",
+   "predicted": {
+    "sports_fan": 0.89,
+    "entertainment_fan": 0.954,
+    "current_affairs_fan": 0.946
+   }
+  }
+ ],
+ "predicted_solves": {
+  "sports_fan": 5.49,
+  "entertainment_fan": 6.09,
+  "current_affairs_fan": 5.33
+ },
+ "turns": {
+  "sports_fan": [
+   {
+    "word": "7A",
+    "pattern_before": "_ _ _ _ _ _",
+    "guess": "NORWAY",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "1A",
+    "pattern_before": "_ _ _",
+    "guess": "DEW",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "1D",
+    "pattern_before": "D _ _ _ _ _ _ N",
+    "guess": "DELOREAN",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "2A",
+    "pattern_before": "_ L _ _ _",
+    "guess": "BLITZ",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "6A",
+    "pattern_before": "_ _ _ A",
+    "guess": "TARA",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "3D",
+    "pattern_before": "_ _ _ A _",
+    "guess": "SOLAR",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "4D",
+    "pattern_before": "_ _ _ _ A _",
+    "guess": "ALTMAN",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "5A",
+    "pattern_before": "_ _ L",
+    "guess": "OIL",
+    "correct": true,
+    "miss_streak": 0
+   }
+  ],
+  "entertainment_fan": [
+   {
+    "word": "7A",
+    "pattern_before": "_ _ _ _ _ _",
+    "guess": "NORWAY",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "2A",
+    "pattern_before": "_ _ _ _ _",
+    "guess": "BLITZ",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "1D",
+    "pattern_before": "_ _ L _ _ _ _ N",
+    "guess": "DELOREAN",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "1A",
+    "pattern_before": "D _ _",
+    "guess": "DEW",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "6A",
+    "pattern_before": "_ _ _ A",
+    "guess": "TARA",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "4D",
+    "pattern_before": "_ _ _ _ A _",
+    "guess": "ALTMAN",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "3D",
+    "pattern_before": "_ _ _ A _",
+    "guess": "SOLAR",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "5A",
+    "pattern_before": "_ _ L",
+    "guess": "OIL",
+    "correct": true,
+    "miss_streak": 0
+   }
+  ],
+  "current_affairs_fan": [
+   {
+    "word": "7A",
+    "pattern_before": "_ _ _ _ _ _",
+    "guess": "NORWAY",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "5A",
+    "pattern_before": "_ _ _",
+    "guess": "OIL",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "1A",
+    "pattern_before": "_ _ _",
+    "guess": "DEW",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "1D",
+    "pattern_before": "D _ _ _ _ _ _ N",
+    "guess": "DELOREAN",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "2A",
+    "pattern_before": "_ L _ _ _",
+    "guess": "BLITZ",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "3D",
+    "pattern_before": "_ _ _ _ _",
+    "guess": "SOLAR",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "4D",
+    "pattern_before": "_ L _ _ A _",
+    "guess": "ALTMAN",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "6A",
+    "pattern_before": "_ A _ A",
+    "guess": "TARA",
+    "correct": true,
+    "miss_streak": 0
+   }
+  ]
+ }
+}

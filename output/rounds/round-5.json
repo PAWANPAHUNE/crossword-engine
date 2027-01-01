@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "round-5",
+ "news_date": "2026-12-25",
+ "grid": [
+  "####I#L##",
+  "A#STREAK#",
+  "R###E#D##",
+  "R###L#D#M",
+  "EXTRA#U#A",
+  "A###N###N",
+  "R##ODISHA",
+  "S#######L",
+  "#HELSINKI"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "direction": "down",
+   "row": 1,
+   "col": 5,
+   "answer": "IRELAND",
+   "clue": "Besides England, the country where Iyer's captaincy got off to a shaky start",
+   "topic": "sports",
+   "source": {
+    "title": "Iyer's place should not be questioned over lean run, players responding to his leadership: Gavaskar",
+    "url": "https://www.newindianexpress.com/sport/cricket/2026/Dec/25/iyers-place-should-not-be-questioned-over-lean-run-players-responding-to-his-leadership-gavaskar",
+    "published_date": "2026-12-25"
+   }
+  },
+  {
+   "id": "2D",
+   "direction": "down",
+   "row": 1,
+   "col": 7,
+   "answer": "LADDU",
+   "clue": "Dhanush was given theertham and this food at the Ranganayaka Mandapam",
+   "topic": "entertainment",
+   "source": {
+    "title": "Dhanush makes second temple visit in three days, offers prayers at Tirupati",
+    "url": "https://www.cinemaexpress.com/tamil/news/2026/Dec/25/dhanush-makes-second-temple-visit-in-three-days-offers-prayers-at-tirupati",
+    "published_date": "2026-12-25"
+   }
+  },
+  {
+   "id": "3D",
+   "direction": "down",
+   "row": 2,
+   "col": 1,
+   "answer": "ARREARS",
+   "clue": "Payments J&K's SPOs will not get for 2026, says the MHA order",
+   "topic": "current_affairs",
+   "source": {
+    "title": "MHA raises monthly honorarium of J&K police SPOs by Rs 3,000 from January 2027",
+    "url": "https://www.newindianexpress.com/india/2026/Dec/25/mha-raises-monthly-honorarium-of-jk-police-spos-by-rs-3000-from-january-2027",
+    "published_date": "2026-12-25"
+   }
+  },
+  {
+   "id": "4A",
+   "direction": "across",
+   "row": 2,
+   "col": 3,
+   "answer": "STREAK",
+   "clue": "Sequence that Tamil Nadu kept alive with a 21-run win in the fifth round",
+   "topic": "sports",
+   "source": {
+    "title": "Vijay Hazare Trophy: Deepesh stars in TN's winning streak",
+    "url": "https://www.newindianexpress.com/sport/cricket/2026/Dec/24/vijay-hazare-trophy-deepesh-stars-in-tns-winning-streak",
+    "published_date": "2026-12-25"
+   }
+  },
+  {
+   "id": "5D",
+   "direction": "down",
+   "row": 4,
+   "col": 9,
+   "answer": "MANALI",
+   "clue": "Hill town offering DJ music from 7 pm to 10 pm all Christmas week",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Himachal sees Christmas tourist rush, hotels record up to 90 per cent occupancy",
+    "url": "https://www.newindianexpress.com/india/2026/Dec/25/himachal-sees-christmas-tourist-rush-hotels-record-up-to-90-per-cent-occupancy",
+    "published_date": "2026-12-25"
+   }
+  },
+  {
+   "id": "6A",
+   "direction": "across",
+   "row": 5,
+   "col": 1,
+   "answer": "EXTRA",
+   "clue": "Run that the team enjoys but no batter can claim",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Lok Sabha clears Rs 1.57L cr extra grant demands",
+    "url": "https://www.newindianexpress.com/business/2026/Dec/25/lok-sabha-clears-rs-157l-cr-extra-grant-demands",
+    "published_date": "2026-12-25"
+   }
+  },
+  {
+   "id": "7A",
+   "direction": "across",
+   "row": 7,
+   "col": 4,
+   "answer": "ODISHA",
+   "clue": "State whose women needed a shoot-out to get past Maharashtra in Kolkata",
+   "topic": "sports",
+   "source": {
+    "title": "Punjab, Odisha reach final of women's hockey nationals",
+    "url": "https://www.newindianexpress.com/sport/sports-news/2026/Dec/25/punjab-odisha-reach-final-of-womens-hockey-nationals",
+    "published_date": "2026-12-25"
+   }
+  },
+  {
+   "id": "8A",
+   "direction": "across",
+   "row": 9,
+   "col": 2,
+   "answer": "HELSINKI",
+   "clue": "City where Trump sided with Putin over US spy agencies in 2018",
+   "topic": "current_affairs",
+   "source": {
+    "title": "'Nobody knows': Trump questions suspected Russian sabotage behind Serbia blasts",
+    "url": "https://www.newindianexpress.com/world/2026/Dec/25/nobody-knows-trump-questions-suspected-russian-sabotage-behind-serbia-blasts",
+    "published_date": "2026-12-25"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "ODISHA"
+    },
+    {
+     "word": "8A",
+     "guess": "HELSINKI"
+    },
+    {
+     "word": "1D",
+     "guess": "IRELAND"
+    },
+    {
+     "word": "4A",
+     "guess": "STREAK"
+    },
+    {
+     "word": "6A",
+     "guess": "EXTRA"
+    },
+    {
+     "word": "3D",
+     "guess": "ARREARS"
+    },
+    {
+     "word": "2D",
+     "guess": "LADDU"
+    },
+    {
+     "word": "5D",
+     "guess": "MANALI"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "2D",
+     "guess": "LADDU"
+    },
+    {
+     "word": "8A",
+     "guess": "HELSINKI"
+    },
+    {
+     "word": "5D",
+     "guess": "MANALI"
+    },
+    {
+     "word": "7A",
+     "guess": "ODISHA"
+    },
+    {
+     "word": "6A",
+     "guess": "EXTRA"
+    },
+    {
+     "word": "4A",
+     "guess": "STREAK"
+    },
+    {
+     "word": "3D",
+     "guess": "ARREARS"
+    },
+    {
+     "word": "1D",
+     "guess": "IRELAND"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "3D",
+     "guess": "ARREARS"
+    },
+    {
+     "word": "8A",
+     "guess": "HELSINKI"
+    },
+    {
+     "word": "6A",
+     "guess": "EXTRA"
+    },
+    {
+     "word": "4A",
+     "guess": "STREAK"
+    },
+    {
+     "word": "5D",
+     "guess": "MANALI"
+    },
+    {
+     "word": "7A",
+     "guess": "ODISHA"
+    },
+    {
+     "word": "2D",
+     "guess": "LADDU"
+    },
+    {
+     "word": "1D",
+     "guess": "IRELAND"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  }
+ ]
+}

@@ -1,0 +1,306 @@
+{
+ "version": 1,
+ "days": [
+  "2026-12-21",
+  "2026-12-22",
+  "2026-12-23",
+  "2026-12-24",
+  "2026-12-25"
+ ],
+ "fake": false,
+ "player_fingerprint": "b1efa8bd2477",
+ "weights": {
+  "bias": 1.565,
+  "is_sports_fan": 0.0767,
+  "is_entertainment_fan": 0.6315,
+  "is_current_affairs_fan": 0.0095,
+  "own_topic": 0.0307,
+  "in_headline": 0.3411,
+  "own_topic_in_headline": -0.4465,
+  "style_direct": 0.1051,
+  "style_headline": 0.4788,
+  "style_body": 0.1337,
+  "length": 0.0355,
+  "crossings": 0.9662
+ },
+ "lessons": [
+  {
+   "text": "For a body clue, pick an answer that does not stand in its headline, and ask for a detail found only in the article text. Do not add hints that let someone who skipped the story work it out.",
+   "evidence": "MEXICO, a body clue whose answer was in the headline, was solved by all three, including the two who do not read entertainment in full; ARSENAL, a body clue whose answer was not in the headline, was missed by current_affairs_fan."
+  },
+  {
+   "text": "In a headline clue, let the headline do the work: do not add a general-knowledge definition that gives the answer away by itself. Keep the wording fair, so that someone who saw the headline can still get there.",
+   "evidence": "All three headline clues (CRICKET, SHAMI, EARTH) were solved by all three solvers, and CRICKET's clue opened with a broad definition, 'India's favourite sport'."
+  },
+  {
+   "text": "In a direct clue, avoid stock nicknames and lists of obvious effects that point straight to the answer. Use a fresher, less direct angle that is still accurate and fits only one answer.",
+   "evidence": "CAMELS ('Ships of the desert') and POWER ('the fan stops and the candles come out') were solved by all three, while PAN, with a more oblique clue, was missed by sports_fan only."
+  }
+ ],
+ "observations": [
+  {
+   "puzzle": "round-1",
+   "persona": "sports_fan",
+   "answer": "MEXICO",
+   "topic": "entertainment",
+   "in_headline": true,
+   "style": "body",
+   "length": 6,
+   "crossings": 2,
+   "solved": 1
+  },
+  {
+   "puzzle": "round-1",
+   "persona": "sports_fan",
+   "answer": "CRICKET",
+   "topic": "entertainment",
+   "in_headline": false,
+   "style": "headline",
+   "length": 7,
+   "crossings": 3,
+   "solved": 1
+  },
+  {
+   "puzzle": "round-1",
+   "persona": "sports_fan",
+   "answer": "SHAMI",
+   "topic": "sports",
+   "in_headline": true,
+   "style": "headline",
+   "length": 5,
+   "crossings": 2,
+   "solved": 1
+  },
+  {
+   "puzzle": "round-1",
+   "persona": "sports_fan",
+   "answer": "EARTH",
+   "topic": "entertainment",
+   "in_headline": false,
+   "style": "headline",
+   "length": 5,
+   "crossings": 3,
+   "solved": 1
+  },
+  {
+   "puzzle": "round-1",
+   "persona": "sports_fan",
+   "answer": "ARSENAL",
+   "topic": "sports",
+   "in_headline": false,
+   "style": "body",
+   "length": 7,
+   "crossings": 1,
+   "solved": 1
+  },
+  {
+   "puzzle": "round-1",
+   "persona": "sports_fan",
+   "answer": "CAMELS",
+   "topic": "current_affairs",
+   "in_headline": false,
+   "style": "direct",
+   "length": 6,
+   "crossings": 3,
+   "solved": 1
+  },
+  {
+   "puzzle": "round-1",
+   "persona": "sports_fan",
+   "answer": "POWER",
+   "topic": "current_affairs",
+   "in_headline": false,
+   "style": "direct",
+   "length": 5,
+   "crossings": 3,
+   "solved": 1
+  },
+  {
+   "puzzle": "round-1",
+   "persona": "sports_fan",
+   "answer": "PAN",
+   "topic": "sports",
+   "in_headline": true,
+   "style": "direct",
+   "length": 3,
+   "crossings": 1,
+   "solved": 0
+  },
+  {
+   "puzzle": "round-1",
+   "persona": "entertainment_fan",
+   "answer": "MEXICO",
+   "topic": "entertainment",
+   "in_headline": true,
+   "style": "body",
+   "length": 6,
+   "crossings": 2,
+   "solved": 1
+  },
+  {
+   "puzzle": "round-1",
+   "persona": "entertainment_fan",
+   "answer": "CRICKET",
+   "topic": "entertainment",
+   "in_headline": false,
+   "style": "headline",
+   "length": 7,
+   "crossings": 3,
+   "solved": 1
+  },
+  {
+   "puzzle": "round-1",
+   "persona": "entertainment_fan",
+   "answer": "SHAMI",
+   "topic": "sports",
+   "in_headline": true,
+   "style": "headline",
+   "length": 5,
+   "crossings": 2,
+   "solved": 1
+  },
+  {
+   "puzzle": "round-1",
+   "persona": "entertainment_fan",
+   "answer": "EARTH",
+   "topic": "entertainment",
+   "in_headline": false,
+   "style": "headline",
+   "length": 5,
+   "crossings": 3,
+   "solved": 1
+  },
+  {
+   "puzzle": "round-1",
+   "persona": "entertainment_fan",
+   "answer": "ARSENAL",
+   "topic": "sports",
+   "in_headline": false,
+   "style": "body",
+   "length": 7,
+   "crossings": 1,
+   "solved": 1
+  },
+  {
+   "puzzle": "round-1",
+   "persona": "entertainment_fan",
+   "answer": "CAMELS",
+   "topic": "current_affairs",
+   "in_headline": false,
+   "style": "direct",
+   "length": 6,
+   "crossings": 3,
+   "solved": 1
+  },
+  {
+   "puzzle": "round-1",
+   "persona": "entertainment_fan",
+   "answer": "POWER",
+   "topic": "current_affairs",
+   "in_headline": false,
+   "style": "direct",
+   "length": 5,
+   "crossings": 3,
+   "solved": 1
+  },
+  {
+   "puzzle": "round-1",
+   "persona": "entertainment_fan",
+   "answer": "PAN",
+   "topic": "sports",
+   "in_headline": true,
+   "style": "direct",
+   "length": 3,
+   "crossings": 1,
+   "solved": 1
+  },
+  {
+   "puzzle": "round-1",
+   "persona": "current_affairs_fan",
+   "answer": "MEXICO",
+   "topic": "entertainment",
+   "in_headline": true,
+   "style": "body",
+   "length": 6,
+   "crossings": 2,
+   "solved": 1
+  },
+  {
+   "puzzle": "round-1",
+   "persona": "current_affairs_fan",
+   "answer": "CRICKET",
+   "topic": "entertainment",
+   "in_headline": false,
+   "style": "headline",
+   "length": 7,
+   "crossings": 3,
+   "solved": 1
+  },
+  {
+   "puzzle": "round-1",
+   "persona": "current_affairs_fan",
+   "answer": "SHAMI",
+   "topic": "sports",
+   "in_headline": true,
+   "style": "headline",
+   "length": 5,
+   "crossings": 2,
+   "solved": 1
+  },
+  {
+   "puzzle": "round-1",
+   "persona": "current_affairs_fan",
+   "answer": "EARTH",
+   "topic": "entertainment",
+   "in_headline": false,
+   "style": "headline",
+   "length": 5,
+   "crossings": 3,
+   "solved": 1
+  },
+  {
+   "puzzle": "round-1",
+   "persona": "current_affairs_fan",
+   "answer": "ARSENAL",
+   "topic": "sports",
+   "in_headline": false,
+   "style": "body",
+   "length": 7,
+   "crossings": 1,
+   "solved": 0
+  },
+  {
+   "puzzle": "round-1",
+   "persona": "current_affairs_fan",
+   "answer": "CAMELS",
+   "topic": "current_affairs",
+   "in_headline": false,
+   "style": "direct",
+   "length": 6,
+   "crossings": 3,
+   "solved": 1
+  },
+  {
+   "puzzle": "round-1",
+   "persona": "current_affairs_fan",
+   "answer": "POWER",
+   "topic": "current_affairs",
+   "in_headline": false,
+   "style": "direct",
+   "length": 5,
+   "crossings": 3,
+   "solved": 1
+  },
+  {
+   "puzzle": "round-1",
+   "persona": "current_affairs_fan",
+   "answer": "PAN",
+   "topic": "sports",
+   "in_headline": true,
+   "style": "direct",
+   "length": 3,
+   "crossings": 1,
+   "solved": 1
+  }
+ ]
+}

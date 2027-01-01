@@ -1,0 +1,256 @@
+{
+ "puzzle_id": "v5-2026-12-28",
+ "news_date": "2026-12-28",
+ "grid": [
+  "###CLAP##",
+  "######H##",
+  "##POPCORN",
+  "D#####N#O",
+  "ROMANCE#K",
+  "E##D####I",
+  "A##E#CUBA",
+  "M##N#####",
+  "#########"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "direction": "across",
+   "row": 1,
+   "col": 4,
+   "answer": "CLAP",
+   "clue": "A Kannada star should give the first one at Vivek's January film launch",
+   "topic": "entertainment",
+   "source": {
+    "title": "Director Vivek’s next to be a suspense crime thriller",
+    "url": "https://www.newindianexpress.com/entertainment/2026/Dec/28/kannadanews2026dec28director-viveks-next-to-be-a-suspense-crime-thriller",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "2D",
+   "direction": "down",
+   "row": 1,
+   "col": 7,
+   "answer": "PHONE",
+   "clue": "Iruvam players get to handle this belonging of the heroine's",
+   "topic": "entertainment",
+   "source": {
+    "title": "Manoj Annadurai on Iruvam: Varsha Bollamma was easily approachable",
+    "url": "https://www.cinemaexpress.com/tamil/interviews/2026/Dec/28/manoj-annadurai-on-iruvam-varsha-bollamma-was-easily-approachable",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "3A",
+   "direction": "across",
+   "row": 3,
+   "col": 3,
+   "answer": "POPCORN",
+   "clue": "Food item in mid-air on director Nithin Krishnamurthy's new poster",
+   "topic": "entertainment",
+   "source": {
+    "title": "Hombale Films likely to roll out Nithin Krishnamurthy’s next",
+    "url": "https://www.newindianexpress.com/entertainment/2026/Dec/28/kannadanews2026dec28hombale-films-likely-to-roll-out-nithin-krishnamurthys-next",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "4D",
+   "direction": "down",
+   "row": 3,
+   "col": 9,
+   "answer": "NOKIA",
+   "clue": "Brand that Devajit Saikia recalled to show how the IPL keeps upgrading",
+   "topic": "sports",
+   "source": {
+    "title": "Metamorphosis: How Indian cricket and IPL are connecting with Gen Z cricketers and fans",
+    "url": "https://www.newindianexpress.com/sport/sports-news/2026/Dec/27/metamorphosis-gen-z-and-gen-alpha-loading-for-future-of-ipl",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "5D",
+   "direction": "down",
+   "row": 4,
+   "col": 1,
+   "answer": "DREAM",
+   "clue": "Director Vineesh says hold on to one and success will come",
+   "topic": "entertainment",
+   "source": {
+    "title": "Life of Nithin to arrive on a new date",
+    "url": "https://www.newindianexpress.com/entertainment/2026/Dec/28/kannadanews2026dec28life-of-nithin-to-arrive-on-a-new-date",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "6A",
+   "direction": "across",
+   "row": 5,
+   "col": 1,
+   "answer": "ROMANCE",
+   "clue": "Film genre that Pranav Sridhar and Teju Belawadi explore in ninety seconds",
+   "topic": "entertainment",
+   "source": {
+    "title": "Roopa Rao to bring back old-school romance Bhayankara Preethi",
+    "url": "https://www.newindianexpress.com/entertainment/2026/Dec/28/kannadanews2026dec28roopa-rao-to-bring-back-old-school-romance-bhayankara-preethi",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "7D",
+   "direction": "down",
+   "row": 5,
+   "col": 4,
+   "answer": "ADEN",
+   "clue": "City where crowds, soldiers among them, rallied against the siege of Taiz",
+   "topic": "current_affairs",
+   "source": {
+    "title": "12 killed in airstrike at Yemeni market",
+    "url": "https://www.newindianexpress.com/world/2026/Dec/28/12-killed-in-airstrike-at-yemeni-market",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "8A",
+   "direction": "across",
+   "row": 7,
+   "col": 6,
+   "answer": "CUBA",
+   "clue": "World chess champion Capablanca learned his first moves in this country",
+   "topic": "current_affairs",
+   "source": {
+    "title": "'Unprovoked, unacceptable, violation of international law': World condemns Trump's strikes on Cuba",
+    "url": "https://www.newindianexpress.com/world/2026/Dec/28/unprovoked-unacceptable-violation-of-international-law-world-condemns-trumps-strikes-on-cuba",
+    "published_date": "2026-12-28"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "CUBA"
+    },
+    {
+     "word": "4D",
+     "guess": "NOKIA"
+    },
+    {
+     "word": "3A",
+     "guess": "POPCORN"
+    },
+    {
+     "word": "7D",
+     "guess": "ADEN"
+    },
+    {
+     "word": "2D",
+     "guess": "PHONE"
+    },
+    {
+     "word": "6A",
+     "guess": "ROMANCE"
+    },
+    {
+     "word": "5D",
+     "guess": "GRASP"
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "3A",
+     "guess": "POPCORN"
+    },
+    {
+     "word": "8A",
+     "guess": "CUBA"
+    },
+    {
+     "word": "2D",
+     "guess": "PHONE"
+    },
+    {
+     "word": "6A",
+     "guess": "ROMANCE"
+    },
+    {
+     "word": "1A",
+     "guess": "CLAP"
+    },
+    {
+     "word": "5D",
+     "guess": "DREAM"
+    },
+    {
+     "word": "7D",
+     "guess": "ADEN"
+    },
+    {
+     "word": "4D",
+     "guess": "NOKIA"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "CUBA"
+    },
+    {
+     "word": "7D",
+     "guess": "ADEN"
+    },
+    {
+     "word": "5D",
+     "guess": "FAITH"
+    },
+    {
+     "word": "6A",
+     "guess": "ROMANCE"
+    },
+    {
+     "word": "5D",
+     "guess": "GRASP"
+    },
+    {
+     "word": "2D",
+     "guess": "PURSE"
+    },
+    {
+     "word": "1A",
+     "guess": "CLAP"
+    },
+    {
+     "word": "4D",
+     "guess": "NOKIA"
+    },
+    {
+     "word": "2D",
+     "guess": "PHONE"
+    },
+    {
+     "word": "3A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  }
+ ]
+}

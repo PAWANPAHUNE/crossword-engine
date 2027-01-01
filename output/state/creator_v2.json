@@ -1,0 +1,574 @@
+{
+ "version": 2,
+ "days": [
+  "2026-12-21",
+  "2026-12-22",
+  "2026-12-23",
+  "2026-12-24",
+  "2026-12-25"
+ ],
+ "fake": false,
+ "player_fingerprint": "b1efa8bd2477",
+ "weights": {
+  "bias": 1.6065,
+  "is_sports_fan": -0.0413,
+  "is_entertainment_fan": 0.8438,
+  "is_current_affairs_fan": -0.0433,
+  "own_topic": 0.3054,
+  "in_headline": 0.4361,
+  "own_topic_in_headline": -0.4742,
+  "style_direct": 0.7325,
+  "style_headline": 0.6383,
+  "style_body": -0.6116,
+  "length": 0.1714,
+  "crossings": 0.0328
+ },
+ "lessons": [
+  {
+   "text": "For a body clue, pick an answer that does not stand in its headline, and ask for a detail found only in the article text. Do not add hints that let someone who skipped the story work it out.",
+   "evidence": "ASTRONAUT and TOYS, body clues whose answers were not in the headline, were the only words anyone missed (current_affairs_fan and sports_fan respectively), yet each was also solved by one solver who does not read entertainment in full."
+  },
+  {
+   "text": "In a headline clue, let the headline do the work: do not add a general-knowledge definition that gives the answer away by itself. Keep the wording fair, so that someone who saw the headline can still get there.",
+   "evidence": "All three headline clues (CRICKET, SHAMI, EARTH) were solved by all three solvers, and CRICKET's clue opened with a broad definition, 'India's favourite sport'; these results had no headline clues to test it further."
+  },
+  {
+   "text": "In a direct clue, a playful tone does not make it harder: leave out the extra fact, category or setting that settles the answer by itself. Give one accurate, less obvious angle that still fits only one answer.",
+   "evidence": "All six direct clues (DRAFT, SAILING, GOLD, THEATRE, TENNIS, SENSEX) were solved by all three solvers despite playful wording, and several carried strong pointers such as 'Olympic sport' with 'wind' for SAILING and 'Thirty big companies' with 'Mumbai number' for SENSEX."
+  },
+  {
+   "text": "For direct clues, do not propose only answers that every solver knows at once. Include some that are fair and familiar but come to mind less readily from a definition.",
+   "evidence": "The direct answers DRAFT, SAILING, GOLD, THEATRE, TENNIS and SENSEX were all widely known and none was missed by any solver, which alone gave each of them 6 of the 8 words."
+  }
+ ],
+ "observations": [
+  {
+   "puzzle": "round-1",
+   "persona": "sports_fan",
+   "answer": "MEXICO",
+   "topic": "entertainment",
+   "in_headline": true,
+   "style": "body",
+   "length": 6,
+   "crossings": 2,
+   "solved": 1
+  },
+  {
+   "puzzle": "round-1",
+   "persona": "sports_fan",
+   "answer": "CRICKET",
+   "topic": "entertainment",
+   "in_headline": false,
+   "style": "headline",
+   "length": 7,
+   "crossings": 3,
+   "solved": 1
+  },
+  {
+   "puzzle": "round-1",
+   "persona": "sports_fan",
+   "answer": "SHAMI",
+   "topic": "sports",
+   "in_headline": true,
+   "style": "headline",
+   "length": 5,
+   "crossings": 2,
+   "solved": 1
+  },
+  {
+   "puzzle": "round-1",
+   "persona": "sports_fan",
+   "answer": "EARTH",
+   "topic": "entertainment",
+   "in_headline": false,
+   "style": "headline",
+   "length": 5,
+   "crossings": 3,
+   "solved": 1
+  },
+  {
+   "puzzle": "round-1",
+   "persona": "sports_fan",
+   "answer": "ARSENAL",
+   "topic": "sports",
+   "in_headline": false,
+   "style": "body",
+   "length": 7,
+   "crossings": 1,
+   "solved": 1
+  },
+  {
+   "puzzle": "round-1",
+   "persona": "sports_fan",
+   "answer": "CAMELS",
+   "topic": "current_affairs",
+   "in_headline": false,
+   "style": "direct",
+   "length": 6,
+   "crossings": 3,
+   "solved": 1
+  },
+  {
+   "puzzle": "round-1",
+   "persona": "sports_fan",
+   "answer": "POWER",
+   "topic": "current_affairs",
+   "in_headline": false,
+   "style": "direct",
+   "length": 5,
+   "crossings": 3,
+   "solved": 1
+  },
+  {
+   "puzzle": "round-1",
+   "persona": "sports_fan",
+   "answer": "PAN",
+   "topic": "sports",
+   "in_headline": true,
+   "style": "direct",
+   "length": 3,
+   "crossings": 1,
+   "solved": 0
+  },
+  {
+   "puzzle": "round-1",
+   "persona": "entertainment_fan",
+   "answer": "MEXICO",
+   "topic": "entertainment",
+   "in_headline": true,
+   "style": "body",
+   "length": 6,
+   "crossings": 2,
+   "solved": 1
+  },
+  {
+   "puzzle": "round-1",
+   "persona": "entertainment_fan",
+   "answer": "CRICKET",
+   "topic": "entertainment",
+   "in_headline": false,
+   "style": "headline",
+   "length": 7,
+   "crossings": 3,
+   "solved": 1
+  },
+  {
+   "puzzle": "round-1",
+   "persona": "entertainment_fan",
+   "answer": "SHAMI",
+   "topic": "sports",
+   "in_headline": true,
+   "style": "headline",
+   "length": 5,
+   "crossings": 2,
+   "solved": 1
+  },
+  {
+   "puzzle": "round-1",
+   "persona": "entertainment_fan",
+   "answer": "EARTH",
+   "topic": "entertainment",
+   "in_headline": false,
+   "style": "headline",
+   "length": 5,
+   "crossings": 3,
+   "solved": 1
+  },
+  {
+   "puzzle": "round-1",
+   "persona": "entertainment_fan",
+   "answer": "ARSENAL",
+   "topic": "sports",
+   "in_headline": false,
+   "style": "body",
+   "length": 7,
+   "crossings": 1,
+   "solved": 1
+  },
+  {
+   "puzzle": "round-1",
+   "persona": "entertainment_fan",
+   "answer": "CAMELS",
+   "topic": "current_affairs",
+   "in_headline": false,
+   "style": "direct",
+   "length": 6,
+   "crossings": 3,
+   "solved": 1
+  },
+  {
+   "puzzle": "round-1",
+   "persona": "entertainment_fan",
+   "answer": "POWER",
+   "topic": "current_affairs",
+   "in_headline": false,
+   "style": "direct",
+   "length": 5,
+   "crossings": 3,
+   "solved": 1
+  },
+  {
+   "puzzle": "round-1",
+   "persona": "entertainment_fan",
+   "answer": "PAN",
+   "topic": "sports",
+   "in_headline": true,
+   "style": "direct",
+   "length": 3,
+   "crossings": 1,
+   "solved": 1
+  },
+  {
+   "puzzle": "round-1",
+   "persona": "current_affairs_fan",
+   "answer": "MEXICO",
+   "topic": "entertainment",
+   "in_headline": true,
+   "style": "body",
+   "length": 6,
+   "crossings": 2,
+   "solved": 1
+  },
+  {
+   "puzzle": "round-1",
+   "persona": "current_affairs_fan",
+   "answer": "CRICKET",
+   "topic": "entertainment",
+   "in_headline": false,
+   "style": "headline",
+   "length": 7,
+   "crossings": 3,
+   "solved": 1
+  },
+  {
+   "puzzle": "round-1",
+   "persona": "current_affairs_fan",
+   "answer": "SHAMI",
+   "topic": "sports",
+   "in_headline": true,
+   "style": "headline",
+   "length": 5,
+   "crossings": 2,
+   "solved": 1
+  },
+  {
+   "puzzle": "round-1",
+   "persona": "current_affairs_fan",
+   "answer": "EARTH",
+   "topic": "entertainment",
+   "in_headline": false,
+   "style": "headline",
+   "length": 5,
+   "crossings": 3,
+   "solved": 1
+  },
+  {
+   "puzzle": "round-1",
+   "persona": "current_affairs_fan",
+   "answer": "ARSENAL",
+   "topic": "sports",
+   "in_headline": false,
+   "style": "body",
+   "length": 7,
+   "crossings": 1,
+   "solved": 0
+  },
+  {
+   "puzzle": "round-1",
+   "persona": "current_affairs_fan",
+   "answer": "CAMELS",
+   "topic": "current_affairs",
+   "in_headline": false,
+   "style": "direct",
+   "length": 6,
+   "crossings": 3,
+   "solved": 1
+  },
+  {
+   "puzzle": "round-1",
+   "persona": "current_affairs_fan",
+   "answer": "POWER",
+   "topic": "current_affairs",
+   "in_headline": false,
+   "style": "direct",
+   "length": 5,
+   "crossings": 3,
+   "solved": 1
+  },
+  {
+   "puzzle": "round-1",
+   "persona": "current_affairs_fan",
+   "answer": "PAN",
+   "topic": "sports",
+   "in_headline": true,
+   "style": "direct",
+   "length": 3,
+   "crossings": 1,
+   "solved": 1
+  },
+  {
+   "puzzle": "round-2",
+   "persona": "sports_fan",
+   "answer": "DRAFT",
+   "topic": "sports",
+   "in_headline": true,
+   "style": "direct",
+   "length": 5,
+   "crossings": 1,
+   "solved": 1
+  },
+  {
+   "puzzle": "round-2",
+   "persona": "sports_fan",
+   "answer": "SAILING",
+   "topic": "sports",
+   "in_headline": false,
+   "style": "direct",
+   "length": 7,
+   "crossings": 1,
+   "solved": 1
+  },
+  {
+   "puzzle": "round-2",
+   "persona": "sports_fan",
+   "answer": "GOLD",
+   "topic": "current_affairs",
+   "in_headline": true,
+   "style": "direct",
+   "length": 4,
+   "crossings": 1,
+   "solved": 1
+  },
+  {
+   "puzzle": "round-2",
+   "persona": "sports_fan",
+   "answer": "ASTRONAUT",
+   "topic": "entertainment",
+   "in_headline": false,
+   "style": "body",
+   "length": 9,
+   "crossings": 5,
+   "solved": 1
+  },
+  {
+   "puzzle": "round-2",
+   "persona": "sports_fan",
+   "answer": "THEATRE",
+   "topic": "entertainment",
+   "in_headline": false,
+   "style": "direct",
+   "length": 7,
+   "crossings": 3,
+   "solved": 1
+  },
+  {
+   "puzzle": "round-2",
+   "persona": "sports_fan",
+   "answer": "TENNIS",
+   "topic": "current_affairs",
+   "in_headline": false,
+   "style": "direct",
+   "length": 6,
+   "crossings": 1,
+   "solved": 1
+  },
+  {
+   "puzzle": "round-2",
+   "persona": "sports_fan",
+   "answer": "TOYS",
+   "topic": "entertainment",
+   "in_headline": false,
+   "style": "body",
+   "length": 4,
+   "crossings": 1,
+   "solved": 0
+  },
+  {
+   "puzzle": "round-2",
+   "persona": "sports_fan",
+   "answer": "SENSEX",
+   "topic": "current_affairs",
+   "in_headline": true,
+   "style": "direct",
+   "length": 6,
+   "crossings": 1,
+   "solved": 1
+  },
+  {
+   "puzzle": "round-2",
+   "persona": "entertainment_fan",
+   "answer": "DRAFT",
+   "topic": "sports",
+   "in_headline": true,
+   "style": "direct",
+   "length": 5,
+   "crossings": 1,
+   "solved": 1
+  },
+  {
+   "puzzle": "round-2",
+   "persona": "entertainment_fan",
+   "answer": "SAILING",
+   "topic": "sports",
+   "in_headline": false,
+   "style": "direct",
+   "length": 7,
+   "crossings": 1,
+   "solved": 1
+  },
+  {
+   "puzzle": "round-2",
+   "persona": "entertainment_fan",
+   "answer": "GOLD",
+   "topic": "current_affairs",
+   "in_headline": true,
+   "style": "direct",
+   "length": 4,
+   "crossings": 1,
+   "solved": 1
+  },
+  {
+   "puzzle": "round-2",
+   "persona": "entertainment_fan",
+   "answer": "ASTRONAUT",
+   "topic": "entertainment",
+   "in_headline": false,
+   "style": "body",
+   "length": 9,
+   "crossings": 5,
+   "solved": 1
+  },
+  {
+   "puzzle": "round-2",
+   "persona": "entertainment_fan",
+   "answer": "THEATRE",
+   "topic": "entertainment",
+   "in_headline": false,
+   "style": "direct",
+   "length": 7,
+   "crossings": 3,
+   "solved": 1
+  },
+  {
+   "puzzle": "round-2",
+   "persona": "entertainment_fan",
+   "answer": "TENNIS",
+   "topic": "current_affairs",
+   "in_headline": false,
+   "style": "direct",
+   "length": 6,
+   "crossings": 1,
+   "solved": 1
+  },
+  {
+   "puzzle": "round-2",
+   "persona": "entertainment_fan",
+   "answer": "TOYS",
+   "topic": "entertainment",
+   "in_headline": false,
+   "style": "body",
+   "length": 4,
+   "crossings": 1,
+   "solved": 1
+  },
+  {
+   "puzzle": "round-2",
+   "persona": "entertainment_fan",
+   "answer": "SENSEX",
+   "topic": "current_affairs",
+   "in_headline": true,
+   "style": "direct",
+   "length": 6,
+   "crossings": 1,
+   "solved": 1
+  },
+  {
+   "puzzle": "round-2",
+   "persona": "current_affairs_fan",
+   "answer": "DRAFT",
+   "topic": "sports",
+   "in_headline": true,
+   "style": "direct",
+   "length": 5,
+   "crossings": 1,
+   "solved": 1
+  },
+  {
+   "puzzle": "round-2",
+   "persona": "current_affairs_fan",
+   "answer": "SAILING",
+   "topic": "sports",
+   "in_headline": false,
+   "style": "direct",
+   "length": 7,
+   "crossings": 1,
+   "solved": 1
+  },
+  {
+   "puzzle": "round-2",
+   "persona": "current_affairs_fan",
+   "answer": "GOLD",
+   "topic": "current_affairs",
+   "in_headline": true,
+   "style": "direct",
+   "length": 4,
+   "crossings": 1,
+   "solved": 1
+  },
+  {
+   "puzzle": "round-2",
+   "persona": "current_affairs_fan",
+   "answer": "ASTRONAUT",
+   "topic": "entertainment",
+   "in_headline": false,
+   "style": "body",
+   "length": 9,
+   "crossings": 5,
+   "solved": 0
+  },
+  {
+   "puzzle": "round-2",
+   "persona": "current_affairs_fan",
+   "answer": "THEATRE",
+   "topic": "entertainment",
+   "in_headline": false,
+   "style": "direct",
+   "length": 7,
+   "crossings": 3,
+   "solved": 1
+  },
+  {
+   "puzzle": "round-2",
+   "persona": "current_affairs_fan",
+   "answer": "TENNIS",
+   "topic": "current_affairs",
+   "in_headline": false,
+   "style": "direct",
+   "length": 6,
+   "crossings": 1,
+   "solved": 1
+  },
+  {
+   "puzzle": "round-2",
+   "persona": "current_affairs_fan",
+   "answer": "TOYS",
+   "topic": "entertainment",
+   "in_headline": false,
+   "style": "body",
+   "length": 4,
+   "crossings": 1,
+   "solved": 1
+  },
+  {
+   "puzzle": "round-2",
+   "persona": "current_affairs_fan",
+   "answer": "SENSEX",
+   "topic": "current_affairs",
+   "in_headline": true,
+   "style": "direct",
+   "length": 6,
+   "crossings": 1,
+   "solved": 1
+  }
+ ]
+}

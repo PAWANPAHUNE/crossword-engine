@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "v0-2026-12-26",
+ "news_date": "2026-12-26",
+ "grid": [
+  "##F##K#S#",
+  "##ASTANA#",
+  "##L##R#N#",
+  "##C##M#T#",
+  "#KOLKATA#",
+  "##N#N#E##",
+  "###SOLAR#",
+  "####T####",
+  "#########"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "direction": "down",
+   "row": 1,
+   "col": 3,
+   "answer": "FALCON",
+   "clue": "I'm the bird in the name of Captain Vicky's ISPL team",
+   "topic": "sports",
+   "source": {
+    "title": "Captain Vicky leads from front to help Falcon record seventh win in ISPL Season 4",
+    "url": "https://www.newindianexpress.com/sport/cricket/2026/Dec/26/captain-vicky-leads-from-front-to-help-falcon-record-seventh-win-in-ispl-season-4",
+    "published_date": "2026-12-26"
+   }
+  },
+  {
+   "id": "2D",
+   "direction": "down",
+   "row": 1,
+   "col": 6,
+   "answer": "KARMA",
+   "clue": "Past-life accounting, questioned at the start of a review of 'Irandu Vaanam'",
+   "topic": "entertainment",
+   "source": {
+    "title": "Irandu Vaanam Movie Review: A gentle tale of defiant love",
+    "url": "https://www.newindianexpress.com/entertainment/review/2026/Dec/26/tamilreview2026dec25irandu-vaanam-movie-review-a-gentle-tale-of-defiant-love",
+    "published_date": "2026-12-26"
+   }
+  },
+  {
+   "id": "3D",
+   "direction": "down",
+   "row": 1,
+   "col": 8,
+   "answer": "SANTA",
+   "clue": "Bearded visitor whose name is tied to year-end hopes for shares",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Prospects of Nifty year-end rally look uncertain this time",
+    "url": "https://www.newindianexpress.com/business/2026/Dec/26/prospects-of-nifty-year-end-rally-look-uncertain-this-time",
+    "published_date": "2026-12-26"
+   }
+  },
+  {
+   "id": "4A",
+   "direction": "across",
+   "row": 2,
+   "col": 3,
+   "answer": "ASTANA",
+   "clue": "Manisha came back from 0-6 to win world gold in this city",
+   "topic": "sports",
+   "source": {
+    "title": "In 2026 | Manisha makes history, Sujeet rises, Vinesh-WFI feud rages on",
+    "url": "https://www.newindianexpress.com/sport/sports-news/2026/Dec/26/in-2026-manisha-makes-history-sujeet-rises-vinesh-wfi-feud-rages-on",
+    "published_date": "2026-12-26"
+   }
+  },
+  {
+   "id": "5A",
+   "direction": "across",
+   "row": 5,
+   "col": 2,
+   "answer": "KOLKATA",
+   "clue": "Awami League's Obaidul Quader met the press at an undisclosed spot here",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Mobilising supporters at Benapole border ahead of Hasina's Dec 28 return: Awami League leader",
+    "url": "https://www.newindianexpress.com/world/2026/Dec/26/mobilising-supporters-at-benapole-border-ahead-of-hasinas-dec-28-return-awami-league-leader",
+    "published_date": "2026-12-26"
+   }
+  },
+  {
+   "id": "6D",
+   "direction": "down",
+   "row": 5,
+   "col": 5,
+   "answer": "KNOT",
+   "clue": "Sailors tie it, shoelaces lose it, ships measure speed by it",
+   "topic": "entertainment",
+   "source": {
+    "title": "Kala Bhairava ties the knot with Kavya Kalyanram",
+    "url": "https://www.cinemaexpress.com/telugu/news/2026/Dec/26/kala-bhairava-ties-the-knot-with-kavya-kalyanram",
+    "published_date": "2026-12-26"
+   }
+  },
+  {
+   "id": "7D",
+   "direction": "down",
+   "row": 5,
+   "col": 7,
+   "answer": "TEA",
+   "clue": "Assam grows it, and you may be sipping it right now",
+   "topic": "sports",
+   "source": {
+    "title": "Australia 81-3 at tea in rain-affected third New Zealand Test",
+    "url": "https://www.newindianexpress.com/sport/cricket/2026/Dec/26/australia-81-3-at-tea-in-rain-affected-third-new-zealand-test",
+    "published_date": "2026-12-26"
+   }
+  },
+  {
+   "id": "8A",
+   "direction": "across",
+   "row": 7,
+   "col": 4,
+   "answer": "SOLAR",
+   "clue": "Like the power that takes every night off",
+   "topic": "current_affairs",
+   "source": {
+    "title": "India adds 51.69 GW RE capacity in 11 months",
+    "url": "https://www.newindianexpress.com/business/2026/Dec/26/india-adds-5169-gw-re-capacity-in-11-months",
+    "published_date": "2026-12-26"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "1D",
+     "guess": "FALCON"
+    },
+    {
+     "word": "4A",
+     "guess": "ASTANA"
+    },
+    {
+     "word": "3D",
+     "guess": "SANTA"
+    },
+    {
+     "word": "7D",
+     "guess": "TEA"
+    },
+    {
+     "word": "6D",
+     "guess": "KNOT"
+    },
+    {
+     "word": "8A",
+     "guess": "SOLAR"
+    },
+    {
+     "word": "2D",
+     "guess": "KARMA"
+    },
+    {
+     "word": "5A",
+     "guess": "KOLKATA"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "1D",
+     "guess": "FALCON"
+    },
+    {
+     "word": "7D",
+     "guess": "TEA"
+    },
+    {
+     "word": "2D",
+     "guess": "KARMA"
+    },
+    {
+     "word": "6D",
+     "guess": "KNOT"
+    },
+    {
+     "word": "3D",
+     "guess": "SANTA"
+    },
+    {
+     "word": "8A",
+     "guess": "SOLAR"
+    },
+    {
+     "word": "4A",
+     "guess": "ASTANA"
+    },
+    {
+     "word": "5A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "1D",
+     "guess": "FALCON"
+    },
+    {
+     "word": "6D",
+     "guess": "KNOT"
+    },
+    {
+     "word": "5A",
+     "guess": "KOLKATA"
+    },
+    {
+     "word": "3D",
+     "guess": "SANTA"
+    },
+    {
+     "word": "7D",
+     "guess": "TEA"
+    },
+    {
+     "word": "8A",
+     "guess": "SOLAR"
+    },
+    {
+     "word": "2D",
+     "guess": "KARMA"
+    },
+    {
+     "word": "4A",
+     "guess": "ASTANA"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  }
+ ]
+}

@@ -1,0 +1,256 @@
+{
+ "puzzle_id": "final-1",
+ "news_date": "2026-12-29",
+ "grid": [
+  "###HEAT#D",
+  "######R#R",
+  "##B##VISA",
+  "##U###U#F",
+  "##F#D#M#T",
+  "##F#HOPE#",
+  "##A#A#H##",
+  "##L#K####",
+  "POOJA####"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "direction": "across",
+   "row": 1,
+   "col": 4,
+   "answer": "HEAT",
+   "clue": "Weather trouble for Australia's bowlers on day three against New Zealand in Melbourne",
+   "topic": "sports",
+   "source": {
+    "title": "Australia 157-3, lead by 11, in battle to save New Zealand series",
+    "url": "https://www.newindianexpress.com/sport/cricket/2026/Dec/29/australia-157-3-lead-by-11-in-battle-to-save-new-zealand-series",
+    "published_date": "2026-12-29"
+   }
+  },
+  {
+   "id": "2D",
+   "direction": "down",
+   "row": 1,
+   "col": 7,
+   "answer": "TRIUMPH",
+   "clue": "British motorcycle brand that also rolls out of Bajaj's factory in Chakan",
+   "topic": "sports",
+   "source": {
+    "title": "Intense prep, teamwork and collective effort behind Tamil Nadu women basket ball triumph",
+    "url": "https://www.newindianexpress.com/sport/2026/Dec/28/intense-prep-teamwork-and-collective-effort-behind-tamil-nadu-women-basket-ball-triumph",
+    "published_date": "2026-12-29"
+   }
+  },
+  {
+   "id": "3D",
+   "direction": "down",
+   "row": 1,
+   "col": 9,
+   "answer": "DRAFT",
+   "clue": "Process by which Pranav Prince and Siya Deodhar will get their 3x3 team-mates",
+   "topic": "sports",
+   "source": {
+    "title": "India Basketball League announces captains to lead 3x3 teams",
+    "url": "https://www.newindianexpress.com/sport/sports-news/2026/Dec/29/india-basketball-league-announces-captains-to-lead-3x3-teams",
+    "published_date": "2026-12-29"
+   }
+  },
+  {
+   "id": "4D",
+   "direction": "down",
+   "row": 3,
+   "col": 3,
+   "answer": "BUFFALO",
+   "clue": "Animal carrying Joemon Jyothir on a fantasy comedy's poster",
+   "topic": "entertainment",
+   "source": {
+    "title": "First look of Indrajith Sukumaran’s Kaalante Thankakkudam unveiled",
+    "url": "https://www.newindianexpress.com/entertainment/2026/Dec/29/malayalamnews2026dec27first-look-of-indrajith-sukumarans-kaalante-thankakkudam-unveiled",
+    "published_date": "2026-12-29"
+   }
+  },
+  {
+   "id": "5A",
+   "direction": "across",
+   "row": 3,
+   "col": 6,
+   "answer": "VISA",
+   "clue": "Document that an Indian source thinks Mohamed Latheef got wrong",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Maldivian presidential aide denied entry to India, held at Chennai airport for six hours: Report",
+    "url": "https://www.newindianexpress.com/india/2026/Dec/29/maldivian-presidential-aide-denied-entry-to-india-report-2",
+    "published_date": "2026-12-29"
+   }
+  },
+  {
+   "id": "6D",
+   "direction": "down",
+   "row": 5,
+   "col": 5,
+   "answer": "DHAKA",
+   "clue": "Envoy Dinesh Trivedi was called in to hear a protest in this city",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Dhaka traps itself in extradition game",
+    "url": "https://www.newindianexpress.com/india/2026/Dec/29/dhaka-traps-itself-in-extradition-game-2",
+    "published_date": "2026-12-29"
+   }
+  },
+  {
+   "id": "7A",
+   "direction": "across",
+   "row": 6,
+   "col": 5,
+   "answer": "HOPE",
+   "clue": "Trump says America's disunity gives Tehran a certificate of this",
+   "topic": "current_affairs",
+   "source": {
+    "title": "'On one yard line with Iran': Trump blames Democrats for Iran not making peace deal",
+    "url": "https://www.newindianexpress.com/world/2026/Dec/29/on-one-yard-line-with-iran-trump-blames-democrats-for-iran-not-making-peace-deal",
+    "published_date": "2026-12-29"
+   }
+  },
+  {
+   "id": "8A",
+   "direction": "across",
+   "row": 9,
+   "col": 1,
+   "answer": "POOJA",
+   "clue": "It came before the first shot of a youthful comedy in Venjaramoodu",
+   "topic": "entertainment",
+   "source": {
+    "title": "Vaazha 2-fame Devaraj T R to headline S Vipin's next after Vyasanasametham Bandhumithradhikal",
+    "url": "https://www.newindianexpress.com/entertainment/2026/Dec/29/malayalamnews2026dec27vaazha-2-fame-devaraj-t-r-to-headline-s-vipins-next-after-vyasanasametham-bandhumithradhikal",
+    "published_date": "2026-12-29"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "2D",
+     "guess": "TRIUMPH"
+    },
+    {
+     "word": "1A",
+     "guess": "HEAT"
+    },
+    {
+     "word": "3D",
+     "guess": "DRAFT"
+    },
+    {
+     "word": "5A",
+     "guess": "VISA"
+    },
+    {
+     "word": "6D",
+     "guess": "DHAKA"
+    },
+    {
+     "word": "7A",
+     "guess": "HOPE"
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    },
+    {
+     "word": "8A",
+     "guess": "POOJA"
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "4D",
+     "guess": "BUFFALO"
+    },
+    {
+     "word": "1A",
+     "guess": "RAIN"
+    },
+    {
+     "word": "2D",
+     "guess": "TRIUMPH"
+    },
+    {
+     "word": "3D",
+     "guess": "DRAFT"
+    },
+    {
+     "word": "8A",
+     "guess": "POOJA"
+    },
+    {
+     "word": "5A",
+     "guess": "VISA"
+    },
+    {
+     "word": "6D",
+     "guess": "DHAKA"
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    },
+    {
+     "word": "7A",
+     "guess": "HOPE"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "6D",
+     "guess": "DHAKA"
+    },
+    {
+     "word": "7A",
+     "guess": "HOPE"
+    },
+    {
+     "word": "5A",
+     "guess": "VISA"
+    },
+    {
+     "word": "2D",
+     "guess": "TRIUMPH"
+    },
+    {
+     "word": "3D",
+     "guess": "DRAFT"
+    },
+    {
+     "word": "1A",
+     "guess": "GUST"
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  }
+ ]
+}
