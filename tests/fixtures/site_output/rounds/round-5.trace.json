@@ -1,0 +1,356 @@
+{
+ "id": "round-5",
+ "news_date": "2026-12-25",
+ "creator_version": 4,
+ "candidates_considered": 41,
+ "rejected": [
+  {
+   "answer": "SITAR",
+   "reason": "the clue contains the answer"
+  },
+  {
+   "answer": "ACTOR",
+   "reason": "no usable clue"
+  },
+  {
+   "answer": "TREATY",
+   "reason": "no usable clue"
+  },
+  {
+   "answer": "ARENA",
+   "reason": "no usable clue"
+  },
+  {
+   "answer": "TEA",
+   "reason": "evidence is not in the article"
+  },
+  {
+   "answer": "SQUAD",
+   "reason": "evidence is not in the article"
+  },
+  {
+   "answer": "SERVE",
+   "reason": "answer is not in the evidence"
+  },
+  {
+   "answer": "CINEMA",
+   "reason": "clue check: the article says this happened last year"
+  },
+  {
+   "answer": "ALBUM",
+   "reason": "clue check: asks for a person, the answer is a place"
+  },
+  {
+   "answer": "TUNNEL",
+   "reason": "clue check: two readings are possible"
+  },
+  {
+   "answer": "NET",
+   "reason": "clue check: two readings are possible"
+  },
+  {
+   "answer": "PITCH",
+   "reason": "clue check: two readings are possible"
+  },
+  {
+   "answer": "STRIKE",
+   "reason": "clue check: the article says this happened last year"
+  },
+  {
+   "answer": "METRO",
+   "reason": "clue check: needs the article to make sense"
+  },
+  {
+   "answer": "CHORUS",
+   "reason": "clue check: the article says this happened last year"
+  },
+  {
+   "answer": "PORTAL",
+   "reason": "clue check: also fits another common word"
+  },
+  {
+   "answer": "MEDAL",
+   "reason": "clue check: the article says this happened last year"
+  }
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "answer": "MEDAL",
+   "clue": "A teenage sprinter took home her first one",
+   "style": "direct",
+   "in_headline": true,
+   "topic": "sports",
+   "predicted": {
+    "sports_fan": 0.853,
+    "entertainment_fan": 0.755,
+    "current_affairs_fan": 0.802
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "LOAN",
+   "clue": "A co-op cleared this debt two years early",
+   "style": "direct",
+   "in_headline": true,
+   "topic": "current_affairs",
+   "predicted": {
+    "sports_fan": 0.754,
+    "entertainment_fan": 0.801,
+    "current_affairs_fan": 0.929
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "VOTERS",
+   "clue": "They lined up before sunrise for their first ballot",
+   "style": "body",
+   "in_headline": true,
+   "topic": "current_affairs",
+   "predicted": {
+    "sports_fan": 0.266,
+    "entertainment_fan": 0.323,
+    "current_affairs_fan": 0.609
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "TARIFF",
+   "clue": "Import charge that drops on spare parts",
+   "style": "headline",
+   "in_headline": true,
+   "topic": "current_affairs",
+   "predicted": {
+    "sports_fan": 0.598,
+    "entertainment_fan": 0.661,
+    "current_affairs_fan": 0.864
+   }
+  },
+  {
+   "id": "5A",
+   "answer": "LENDER",
+   "clue": "Bank that stopped charging small savers",
+   "style": "body",
+   "in_headline": true,
+   "topic": "current_affairs",
+   "predicted": {
+    "sports_fan": 0.364,
+    "entertainment_fan": 0.429,
+    "current_affairs_fan": 0.71
+   }
+  },
+  {
+   "id": "6D",
+   "answer": "ENGINE",
+   "clue": "Farm waste powers this test machine",
+   "style": "headline",
+   "in_headline": true,
+   "topic": "current_affairs",
+   "predicted": {
+    "sports_fan": 0.598,
+    "entertainment_fan": 0.661,
+    "current_affairs_fan": 0.864
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "RAP",
+   "clue": "Spoken-rhythm music, here in three languages",
+   "style": "body",
+   "in_headline": true,
+   "topic": "entertainment",
+   "predicted": {
+    "sports_fan": 0.294,
+    "entertainment_fan": 0.576,
+    "current_affairs_fan": 0.418
+   }
+  },
+  {
+   "id": "8A",
+   "answer": "LITHIUM",
+   "clue": "Battery metal confirmed under a dry lake",
+   "style": "headline",
+   "in_headline": true,
+   "topic": "current_affairs",
+   "predicted": {
+    "sports_fan": 0.587,
+    "entertainment_fan": 0.651,
+    "current_affairs_fan": 0.859
+   }
+  }
+ ],
+ "predicted_solves": {
+  "sports_fan": 4.31,
+  "entertainment_fan": 4.86,
+  "current_affairs_fan": 6.05
+ },
+ "turns": {
+  "sports_fan": [
+   {
+    "word": "1A",
+    "pattern_before": "_ _ _ _ _",
+    "guess": "MEDAL",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "2D",
+    "pattern_before": "L _ _ _",
+    "guess": "LOAN",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "4D",
+    "pattern_before": "_ _ _ _ _ _",
+    "guess": "TARIFF",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "6D",
+    "pattern_before": "_ _ _ _ _ _",
+    "guess": "ENGINE",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "8A",
+    "pattern_before": "_ I _ _ I _ _",
+    "guess": "INNINGS",
+    "correct": false,
+    "miss_streak": 1
+   },
+   {
+    "word": "5A",
+    "pattern_before": "_ E N _ _ _",
+    "guess": "ENGINE",
+    "correct": false,
+    "miss_streak": 2
+   },
+   {
+    "word": "7A",
+    "pattern_before": "_ A _",
+    "guess": "NET",
+    "correct": false,
+    "miss_streak": 3
+   }
+  ],
+  "entertainment_fan": [
+   {
+    "word": "2D",
+    "pattern_before": "_ _ _ _",
+    "guess": "LOAN",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "1A",
+    "pattern_before": "_ _ _ _ L",
+    "guess": "ALBUM",
+    "correct": false,
+    "miss_streak": 1
+   },
+   {
+    "word": "4D",
+    "pattern_before": "_ _ _ _ _ _",
+    "guess": "BRIDGE",
+    "correct": false,
+    "miss_streak": 2
+   },
+   {
+    "word": "6D",
+    "pattern_before": "_ _ _ _ _ _",
+    "guess": "ENGINE",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "8A",
+    "pattern_before": "_ _ _ _ I _ _",
+    "guess": "",
+    "correct": false,
+    "miss_streak": 1
+   },
+   {
+    "word": "7A",
+    "pattern_before": "_ _ _",
+    "guess": "NET",
+    "correct": false,
+    "miss_streak": 2
+   },
+   {
+    "word": "5A",
+    "pattern_before": "_ E N _ _ _",
+    "guess": "ENGINE",
+    "correct": false,
+    "miss_streak": 3
+   },
+   {
+    "word": "3D",
+    "pattern_before": "_ _ _ _ _ _",
+    "guess": "VOTERS",
+    "correct": true,
+    "miss_streak": 0
+   }
+  ],
+  "current_affairs_fan": [
+   {
+    "word": "2D",
+    "pattern_before": "_ _ _ _",
+    "guess": "LOAN",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "4D",
+    "pattern_before": "_ _ _ _ _ _",
+    "guess": "",
+    "correct": false,
+    "miss_streak": 1
+   },
+   {
+    "word": "6D",
+    "pattern_before": "_ _ _ _ _ _",
+    "guess": "ENGINE",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "8A",
+    "pattern_before": "_ _ _ _ I _ _",
+    "guess": "LITHIUM",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "1A",
+    "pattern_before": "_ _ _ _ L",
+    "guess": "MEDAL",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "5A",
+    "pattern_before": "_ E N _ _ _",
+    "guess": "LENDER",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "3D",
+    "pattern_before": "_ _ _ E _ _",
+    "guess": "VOTERS",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "7A",
+    "pattern_before": "_ _ _",
+    "guess": "RAP",
+    "correct": true,
+    "miss_streak": 0
+   }
+  ]
+ }
+}

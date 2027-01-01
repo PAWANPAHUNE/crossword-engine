@@ -1,0 +1,363 @@
+{
+ "id": "round-1",
+ "news_date": "2026-12-21",
+ "creator_version": 0,
+ "candidates_considered": 41,
+ "rejected": [
+  {
+   "answer": "DAM",
+   "reason": "the clue contains the answer"
+  },
+  {
+   "answer": "RALLY",
+   "reason": "answer is not in the evidence"
+  },
+  {
+   "answer": "TREATY",
+   "reason": "no usable clue"
+  },
+  {
+   "answer": "VOTERS",
+   "reason": "evidence is not in the article"
+  },
+  {
+   "answer": "LITHIUM",
+   "reason": "answer is not in the evidence"
+  },
+  {
+   "answer": "SENATE",
+   "reason": "no usable clue"
+  },
+  {
+   "answer": "SATELLITE",
+   "reason": "answer is not in the evidence"
+  },
+  {
+   "answer": "SENATE",
+   "reason": "clue check: two readings are possible"
+  },
+  {
+   "answer": "SATELLITE",
+   "reason": "clue check: two readings are possible"
+  },
+  {
+   "answer": "MEDAL",
+   "reason": "clue check: needs the article to make sense"
+  },
+  {
+   "answer": "SENSOR",
+   "reason": "clue check: also fits another common word"
+  },
+  {
+   "answer": "GUITAR",
+   "reason": "clue check: the article says this happened last year"
+  },
+  {
+   "answer": "RUPEE",
+   "reason": "clue check: asks for a person, the answer is a place"
+  },
+  {
+   "answer": "COMEDY",
+   "reason": "clue check: the article says this happened last year"
+  },
+  {
+   "answer": "NURSES",
+   "reason": "clue check: the article says this happened last year"
+  },
+  {
+   "answer": "DRAMA",
+   "reason": "clue check: two readings are possible"
+  },
+  {
+   "answer": "TEA",
+   "reason": "clue check: the article says this happened last year"
+  }
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "TEA",
+   "clue": "Leaves now sold by online bids",
+   "style": "body",
+   "in_headline": true,
+   "topic": "current_affairs",
+   "predicted": {
+    "sports_fan": 0.7,
+    "entertainment_fan": 0.7,
+    "current_affairs_fan": 0.7
+   }
+  },
+  {
+   "id": "2A",
+   "answer": "SERVE",
+   "clue": "Tennis stroke a qualifier rebuilt over the winter",
+   "style": "body",
+   "in_headline": true,
+   "topic": "sports",
+   "predicted": {
+    "sports_fan": 0.7,
+    "entertainment_fan": 0.7,
+    "current_affairs_fan": 0.7
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "EXPORT",
+   "clue": "Selling abroad; for spices it grew again",
+   "style": "headline",
+   "in_headline": true,
+   "topic": "current_affairs",
+   "predicted": {
+    "sports_fan": 0.7,
+    "entertainment_fan": 0.7,
+    "current_affairs_fan": 0.7
+   }
+  },
+  {
+   "id": "4A",
+   "answer": "GOAL",
+   "clue": "It came in added time and moved Harbour FC up",
+   "style": "headline",
+   "in_headline": true,
+   "topic": "sports",
+   "predicted": {
+    "sports_fan": 0.7,
+    "entertainment_fan": 0.7,
+    "current_affairs_fan": 0.7
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "OVERS",
+   "clue": "Sets of six balls; rain left each side only twelve",
+   "style": "direct",
+   "in_headline": true,
+   "topic": "sports",
+   "predicted": {
+    "sports_fan": 0.7,
+    "entertainment_fan": 0.7,
+    "current_affairs_fan": 0.7
+   }
+  },
+  {
+   "id": "6D",
+   "answer": "LYRICS",
+   "clue": "An 82-year-old poet supplied them for a dance tune",
+   "style": "direct",
+   "in_headline": true,
+   "topic": "entertainment",
+   "predicted": {
+    "sports_fan": 0.7,
+    "entertainment_fan": 0.7,
+    "current_affairs_fan": 0.7
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "RUNNER",
+   "clue": "He crossed a desert course in worn sandals",
+   "style": "headline",
+   "in_headline": true,
+   "topic": "sports",
+   "predicted": {
+    "sports_fan": 0.7,
+    "entertainment_fan": 0.7,
+    "current_affairs_fan": 0.7
+   }
+  },
+  {
+   "id": "8D",
+   "answer": "NET",
+   "clue": "A hole in this held up a cup final",
+   "style": "body",
+   "in_headline": true,
+   "topic": "sports",
+   "predicted": {
+    "sports_fan": 0.7,
+    "entertainment_fan": 0.7,
+    "current_affairs_fan": 0.7
+   }
+  }
+ ],
+ "predicted_solves": {
+  "sports_fan": 5.6,
+  "entertainment_fan": 5.6,
+  "current_affairs_fan": 5.6
+ },
+ "turns": {
+  "sports_fan": [
+   {
+    "word": "5D",
+    "pattern_before": "_ _ _ _ _",
+    "guess": "OVERS",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "4A",
+    "pattern_before": "_ O _ _",
+    "guess": "GOAL",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "7A",
+    "pattern_before": "_ _ _ _ _ R",
+    "guess": "STUMPS",
+    "correct": false,
+    "miss_streak": 1
+   },
+   {
+    "word": "6D",
+    "pattern_before": "L _ _ _ _ _",
+    "guess": "LYRICS",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "3D",
+    "pattern_before": "_ _ _ _ _ _",
+    "guess": "",
+    "correct": false,
+    "miss_streak": 1
+   },
+   {
+    "word": "8D",
+    "pattern_before": "_ _ _",
+    "guess": "",
+    "correct": false,
+    "miss_streak": 2
+   },
+   {
+    "word": "2A",
+    "pattern_before": "_ _ _ _ _",
+    "guess": "SERVE",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "1D",
+    "pattern_before": "_ _ A",
+    "guess": "",
+    "correct": false,
+    "miss_streak": 1
+   }
+  ],
+  "entertainment_fan": [
+   {
+    "word": "6D",
+    "pattern_before": "_ _ _ _ _ _",
+    "guess": "LYRICS",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "5D",
+    "pattern_before": "_ _ _ _ _",
+    "guess": "COACH",
+    "correct": false,
+    "miss_streak": 1
+   },
+   {
+    "word": "4A",
+    "pattern_before": "_ _ _ L",
+    "guess": "LOAN",
+    "correct": false,
+    "miss_streak": 2
+   },
+   {
+    "word": "7A",
+    "pattern_before": "_ _ _ _ _ _",
+    "guess": "",
+    "correct": false,
+    "miss_streak": 3
+   },
+   {
+    "word": "3D",
+    "pattern_before": "_ _ _ _ _ _",
+    "guess": "EXPORT",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "1D",
+    "pattern_before": "_ _ _",
+    "guess": "TEA",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "8D",
+    "pattern_before": "_ _ _",
+    "guess": "",
+    "correct": false,
+    "miss_streak": 1
+   },
+   {
+    "word": "2A",
+    "pattern_before": "_ E _ _ _",
+    "guess": "RELAY",
+    "correct": false,
+    "miss_streak": 2
+   }
+  ],
+  "current_affairs_fan": [
+   {
+    "word": "3D",
+    "pattern_before": "_ _ _ _ _ _",
+    "guess": "EXPORT",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "5D",
+    "pattern_before": "_ _ _ _ _",
+    "guess": "OVERS",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "6D",
+    "pattern_before": "_ _ _ _ _ _",
+    "guess": "STREAM",
+    "correct": false,
+    "miss_streak": 1
+   },
+   {
+    "word": "4A",
+    "pattern_before": "_ O _ _",
+    "guess": "GOAL",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "7A",
+    "pattern_before": "R _ _ _ _ R",
+    "guess": "RUNNER",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "1D",
+    "pattern_before": "_ _ A",
+    "guess": "",
+    "correct": false,
+    "miss_streak": 1
+   },
+   {
+    "word": "8D",
+    "pattern_before": "N _ _",
+    "guess": "NET",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "2A",
+    "pattern_before": "_ E _ _ _",
+    "guess": "CAMEO",
+    "correct": false,
+    "miss_streak": 1
+   }
+  ]
+ }
+}

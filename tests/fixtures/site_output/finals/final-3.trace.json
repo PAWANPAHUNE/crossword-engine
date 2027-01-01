@@ -1,0 +1,342 @@
+{
+ "id": "final-3",
+ "news_date": "2026-12-31",
+ "creator_version": 5,
+ "candidates_considered": 41,
+ "rejected": [
+  {
+   "answer": "WICKET",
+   "reason": "no usable clue"
+  },
+  {
+   "answer": "OVERS",
+   "reason": "evidence is not in the article"
+  },
+  {
+   "answer": "SCREEN",
+   "reason": "evidence is not in the article"
+  },
+  {
+   "answer": "CAMEO",
+   "reason": "evidence is not in the article"
+  },
+  {
+   "answer": "SERVE",
+   "reason": "the clue contains the answer"
+  },
+  {
+   "answer": "TUNES",
+   "reason": "no usable clue"
+  },
+  {
+   "answer": "BRIDGE",
+   "reason": "the clue contains the answer"
+  },
+  {
+   "answer": "MERGER",
+   "reason": "clue check: the article says this happened last year"
+  },
+  {
+   "answer": "SINGER",
+   "reason": "clue check: two readings are possible"
+  },
+  {
+   "answer": "TRAILER",
+   "reason": "clue check: needs the article to make sense"
+  },
+  {
+   "answer": "SCREEN",
+   "reason": "clue check: two readings are possible"
+  },
+  {
+   "answer": "SENSOR",
+   "reason": "clue check: also fits another common word"
+  },
+  {
+   "answer": "RELAY",
+   "reason": "clue check: asks for a person, the answer is a place"
+  },
+  {
+   "answer": "RUPEE",
+   "reason": "clue check: two readings are possible"
+  },
+  {
+   "answer": "INNINGS",
+   "reason": "clue check: also fits another common word"
+  },
+  {
+   "answer": "MEDAL",
+   "reason": "clue check: the article says this happened last year"
+  },
+  {
+   "answer": "PORTAL",
+   "reason": "clue check: the article says this happened last year"
+  }
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "answer": "PORTAL",
+   "clue": "Tax website that now speaks five more languages",
+   "style": "direct",
+   "in_headline": true,
+   "topic": "current_affairs",
+   "predicted": {
+    "sports_fan": 0.691,
+    "entertainment_fan": 0.748,
+    "current_affairs_fan": 0.911
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "OFFICE",
+   "clue": "Place for letters that will also handle money",
+   "style": "direct",
+   "in_headline": true,
+   "topic": "current_affairs",
+   "predicted": {
+    "sports_fan": 0.739,
+    "entertainment_fan": 0.79,
+    "current_affairs_fan": 0.928
+   }
+  },
+  {
+   "id": "3A",
+   "answer": "ALBUM",
+   "clue": "Eleven new songs arrived together at midnight",
+   "style": "headline",
+   "in_headline": true,
+   "topic": "entertainment",
+   "predicted": {
+    "sports_fan": 0.546,
+    "entertainment_fan": 0.805,
+    "current_affairs_fan": 0.68
+   }
+  },
+  {
+   "id": "3D",
+   "answer": "ANIME",
+   "clue": "Japanese animation that pulled in a record crowd",
+   "style": "body",
+   "in_headline": true,
+   "topic": "entertainment",
+   "predicted": {
+    "sports_fan": 0.36,
+    "entertainment_fan": 0.659,
+    "current_affairs_fan": 0.499
+   }
+  },
+  {
+   "id": "4A",
+   "answer": "CABINET",
+   "clue": "Ministers' group that approved a coastal railway",
+   "style": "direct",
+   "in_headline": true,
+   "topic": "current_affairs",
+   "predicted": {
+    "sports_fan": 0.774,
+    "entertainment_fan": 0.82,
+    "current_affairs_fan": 0.94
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "TITLE",
+   "clue": "What a 14-year-old chess player kept",
+   "style": "body",
+   "in_headline": true,
+   "topic": "sports",
+   "predicted": {
+    "sports_fan": 0.593,
+    "entertainment_fan": 0.428,
+    "current_affairs_fan": 0.499
+   }
+  },
+  {
+   "id": "6A",
+   "answer": "SENATE",
+   "clue": "Campus body that backed free bus travel",
+   "style": "direct",
+   "in_headline": true,
+   "topic": "current_affairs",
+   "predicted": {
+    "sports_fan": 0.739,
+    "entertainment_fan": 0.79,
+    "current_affairs_fan": 0.928
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "SEQUEL",
+   "clue": "Second film in a rainy-season comedy story",
+   "style": "body",
+   "in_headline": true,
+   "topic": "entertainment",
+   "predicted": {
+    "sports_fan": 0.251,
+    "entertainment_fan": 0.535,
+    "current_affairs_fan": 0.372
+   }
+  }
+ ],
+ "predicted_solves": {
+  "sports_fan": 4.69,
+  "entertainment_fan": 5.58,
+  "current_affairs_fan": 5.76
+ },
+ "turns": {
+  "sports_fan": [
+   {
+    "word": "4A",
+    "pattern_before": "_ _ _ _ _ _ _",
+    "guess": "CABINET",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "2D",
+    "pattern_before": "_ _ _ _ C _",
+    "guess": "OFFICE",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "6A",
+    "pattern_before": "_ _ _ _ _ _",
+    "guess": "",
+    "correct": false,
+    "miss_streak": 1
+   },
+   {
+    "word": "1A",
+    "pattern_before": "_ O _ _ _ _",
+    "guess": "",
+    "correct": false,
+    "miss_streak": 2
+   },
+   {
+    "word": "5D",
+    "pattern_before": "T _ _ _ _",
+    "guess": "SERVE",
+    "correct": false,
+    "miss_streak": 3
+   }
+  ],
+  "entertainment_fan": [
+   {
+    "word": "4A",
+    "pattern_before": "_ _ _ _ _ _ _",
+    "guess": "CABINET",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "3A",
+    "pattern_before": "_ _ _ _ _",
+    "guess": "ALBUM",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "2D",
+    "pattern_before": "_ _ _ _ C _",
+    "guess": "PORTAL",
+    "correct": false,
+    "miss_streak": 1
+   },
+   {
+    "word": "6A",
+    "pattern_before": "_ _ _ _ _ _",
+    "guess": "SENATE",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "1A",
+    "pattern_before": "_ _ _ _ _ _",
+    "guess": "EXPORT",
+    "correct": false,
+    "miss_streak": 1
+   },
+   {
+    "word": "3D",
+    "pattern_before": "A _ I _ E",
+    "guess": "ANIME",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "7A",
+    "pattern_before": "_ _ _ _ _ _",
+    "guess": "SEQUEL",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "5D",
+    "pattern_before": "T _ T _ E",
+    "guess": "",
+    "correct": false,
+    "miss_streak": 1
+   }
+  ],
+  "current_affairs_fan": [
+   {
+    "word": "4A",
+    "pattern_before": "_ _ _ _ _ _ _",
+    "guess": "",
+    "correct": false,
+    "miss_streak": 1
+   },
+   {
+    "word": "2D",
+    "pattern_before": "_ _ _ _ _ _",
+    "guess": "OFFICE",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "6A",
+    "pattern_before": "_ _ _ _ _ _",
+    "guess": "SENATE",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "1A",
+    "pattern_before": "_ O _ _ _ _",
+    "guess": "PORTAL",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "3A",
+    "pattern_before": "_ _ _ _ _",
+    "guess": "ALBUM",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "3D",
+    "pattern_before": "A _ _ _ E",
+    "guess": "MEDAL",
+    "correct": false,
+    "miss_streak": 1
+   },
+   {
+    "word": "5D",
+    "pattern_before": "_ _ T _ _",
+    "guess": "RALLY",
+    "correct": false,
+    "miss_streak": 2
+   },
+   {
+    "word": "7A",
+    "pattern_before": "_ _ _ _ _ _",
+    "guess": "TICKET",
+    "correct": false,
+    "miss_streak": 3
+   }
+  ]
+ }
+}

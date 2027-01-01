@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "round-3",
+ "news_date": "2026-12-23",
+ "grid": [
+  "#R#######",
+  "DERBY####",
+  "#L#U#I###",
+  "#A#DANCE#",
+  "#Y#G#N##D",
+  "###E#I##R",
+  "#PATENT#A",
+  "#####G##M",
+  "ORCHESTRA"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "direction": "down",
+   "row": 1,
+   "col": 2,
+   "answer": "RELAY",
+   "clue": "Race where a dropped baton ended four runners' hopes",
+   "topic": "sports",
+   "source": {
+    "title": "Baton slip costs relay team a place in the final",
+    "url": "https://example.com/sample/baton-slip-costs-relay-team-a-place-in-the-final",
+    "published_date": "2026-12-23"
+   }
+  },
+  {
+   "id": "2A",
+   "direction": "across",
+   "row": 2,
+   "col": 1,
+   "answer": "DERBY",
+   "clue": "Match between neighbours that finished all square",
+   "topic": "sports",
+   "source": {
+    "title": "City derby ends level after late red card",
+    "url": "https://example.com/sample/city-derby-ends-level-after-late-red-card",
+    "published_date": "2026-12-23"
+   }
+  },
+  {
+   "id": "3D",
+   "direction": "down",
+   "row": 2,
+   "col": 4,
+   "answer": "BUDGET",
+   "clue": "Annual spending plan that gave schools more",
+   "topic": "current_affairs",
+   "source": {
+    "title": "City budget raises school funding",
+    "url": "https://example.com/sample/city-budget-raises-school-funding",
+    "published_date": "2026-12-23"
+   }
+  },
+  {
+   "id": "4D",
+   "direction": "down",
+   "row": 3,
+   "col": 6,
+   "answer": "INNINGS",
+   "clue": "A batter's long stay that rescued a draw",
+   "topic": "sports",
+   "source": {
+    "title": "Captain's patient innings saves the Test",
+    "url": "https://example.com/sample/captain-s-patient-innings-saves-the-test",
+    "published_date": "2026-12-23"
+   }
+  },
+  {
+   "id": "5A",
+   "direction": "across",
+   "row": 4,
+   "col": 4,
+   "answer": "DANCE",
+   "clue": "Hill-country steps that the internet copied",
+   "topic": "entertainment",
+   "source": {
+    "title": "Folk dance from the hills goes viral",
+    "url": "https://example.com/sample/folk-dance-from-the-hills-goes-viral",
+    "published_date": "2026-12-23"
+   }
+  },
+  {
+   "id": "6D",
+   "direction": "down",
+   "row": 5,
+   "col": 9,
+   "answer": "DRAMA",
+   "clue": "Its screenplay, set before a judge, won a prize",
+   "topic": "entertainment",
+   "source": {
+    "title": "Courtroom drama wins best screenplay",
+    "url": "https://example.com/sample/courtroom-drama-wins-best-screenplay",
+    "published_date": "2026-12-23"
+   }
+  },
+  {
+   "id": "7A",
+   "direction": "across",
+   "row": 7,
+   "col": 2,
+   "answer": "PATENT",
+   "clue": "Legal right granted for a battery made of paper",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Student wins patent for paper battery",
+    "url": "https://example.com/sample/student-wins-patent-for-paper-battery",
+    "published_date": "2026-12-23"
+   }
+  },
+  {
+   "id": "8A",
+   "direction": "across",
+   "row": 9,
+   "col": 1,
+   "answer": "ORCHESTRA",
+   "clue": "Large group that performed on a moving train",
+   "topic": "entertainment",
+   "source": {
+    "title": "Orchestra plays in a moving train",
+    "url": "https://example.com/sample/orchestra-plays-in-a-moving-train",
+    "published_date": "2026-12-23"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "4D",
+     "guess": "INNINGS"
+    },
+    {
+     "word": "3D",
+     "guess": "BUDGET"
+    },
+    {
+     "word": "6D",
+     "guess": "RELAY"
+    },
+    {
+     "word": "2A",
+     "guess": "DERBY"
+    },
+    {
+     "word": "1D",
+     "guess": "COACH"
+    },
+    {
+     "word": "5A",
+     "guess": "DANCE"
+    },
+    {
+     "word": "7A",
+     "guess": "OFFICE"
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 4
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "3D",
+     "guess": "BUDGET"
+    },
+    {
+     "word": "4D",
+     "guess": "INNINGS"
+    },
+    {
+     "word": "6D",
+     "guess": "DRAMA"
+    },
+    {
+     "word": "5A",
+     "guess": "DANCE"
+    },
+    {
+     "word": "8A",
+     "guess": "ORCHESTRA"
+    },
+    {
+     "word": "2A",
+     "guess": "METRO"
+    },
+    {
+     "word": "7A",
+     "guess": "PATENT"
+    },
+    {
+     "word": "1D",
+     "guess": "ROBOT"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "3D",
+     "guess": "BUDGET"
+    },
+    {
+     "word": "4D",
+     "guess": "INNINGS"
+    },
+    {
+     "word": "6D",
+     "guess": "DRAMA"
+    },
+    {
+     "word": "7A",
+     "guess": "PATENT"
+    },
+    {
+     "word": "2A",
+     "guess": "DRAMA"
+    },
+    {
+     "word": "5A",
+     "guess": "DANCE"
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    },
+    {
+     "word": "1D",
+     "guess": "RELAY"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  }
+ ]
+}

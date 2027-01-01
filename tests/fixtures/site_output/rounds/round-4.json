@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "round-4",
+ "news_date": "2026-12-24",
+ "grid": [
+  "S########",
+  "T#ARENA##",
+  "U####U#S#",
+  "M#S#TRAIN",
+  "P#C##S#N#",
+  "STRIKE#G#",
+  "##E##S#E#",
+  "##E####R#",
+  "TUNNEL###"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "direction": "down",
+   "row": 1,
+   "col": 1,
+   "answer": "STUMPS",
+   "clue": "Three sticks, or the end of a day's play",
+   "topic": "sports",
+   "source": {
+    "title": "Rain forces early stumps on day two",
+    "url": "https://example.com/sample/rain-forces-early-stumps-on-day-two",
+    "published_date": "2026-12-24"
+   }
+  },
+  {
+   "id": "2A",
+   "direction": "across",
+   "row": 2,
+   "col": 3,
+   "answer": "ARENA",
+   "clue": "Indoor games will move into this new hall",
+   "topic": "sports",
+   "source": {
+    "title": "New arena to host indoor games",
+    "url": "https://example.com/sample/new-arena-to-host-indoor-games",
+    "published_date": "2026-12-24"
+   }
+  },
+  {
+   "id": "3D",
+   "direction": "down",
+   "row": 2,
+   "col": 6,
+   "answer": "NURSES",
+   "clue": "Hospital staff with a new place to live",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Nurses get new hostel near hospital",
+    "url": "https://example.com/sample/nurses-get-new-hostel-near-hospital",
+    "published_date": "2026-12-24"
+   }
+  },
+  {
+   "id": "4D",
+   "direction": "down",
+   "row": 3,
+   "col": 8,
+   "answer": "SINGER",
+   "clue": "Vocalist back after six quiet years",
+   "topic": "entertainment",
+   "source": {
+    "title": "Singer returns to stage after six-year break",
+    "url": "https://example.com/sample/singer-returns-to-stage-after-six-year-break",
+    "published_date": "2026-12-24"
+   }
+  },
+  {
+   "id": "5D",
+   "direction": "down",
+   "row": 4,
+   "col": 3,
+   "answer": "SCREEN",
+   "clue": "Big white rectangle that filled a beach with viewers",
+   "topic": "entertainment",
+   "source": {
+    "title": "Open-air screen draws thousands to the beach",
+    "url": "https://example.com/sample/open-air-screen-draws-thousands-to-the-beach",
+    "published_date": "2026-12-24"
+   }
+  },
+  {
+   "id": "6A",
+   "direction": "across",
+   "row": 4,
+   "col": 5,
+   "answer": "TRAIN",
+   "clue": "It now carries a coach full of books",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Night train adds a library coach",
+    "url": "https://example.com/sample/night-train-adds-a-library-coach",
+    "published_date": "2026-12-24"
+   }
+  },
+  {
+   "id": "7A",
+   "direction": "across",
+   "row": 6,
+   "col": 1,
+   "answer": "STRIKE",
+   "clue": "Overnight talks got dock staff back to work",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Port strike ends after overnight talks",
+    "url": "https://example.com/sample/port-strike-ends-after-overnight-talks",
+    "published_date": "2026-12-24"
+   }
+  },
+  {
+   "id": "8A",
+   "direction": "across",
+   "row": 9,
+   "col": 1,
+   "answer": "TUNNEL",
+   "clue": "Route through a hill, finished a year early",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Hill tunnel opens a year ahead of plan",
+    "url": "https://example.com/sample/hill-tunnel-opens-a-year-ahead-of-plan",
+    "published_date": "2026-12-24"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "2A",
+     "guess": "ARENA"
+    },
+    {
+     "word": "1D",
+     "guess": "STUMPS"
+    },
+    {
+     "word": "4D",
+     "guess": "SINGER"
+    },
+    {
+     "word": "3D",
+     "guess": "NURSES"
+    },
+    {
+     "word": "6A",
+     "guess": "TRAIN"
+    },
+    {
+     "word": "5D",
+     "guess": "SCREEN"
+    },
+    {
+     "word": "8A",
+     "guess": "TUNNEL"
+    },
+    {
+     "word": "7A",
+     "guess": "RUNNER"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "4D",
+     "guess": "SINGER"
+    },
+    {
+     "word": "5D",
+     "guess": "SCREEN"
+    },
+    {
+     "word": "2A",
+     "guess": "ARENA"
+    },
+    {
+     "word": "3D",
+     "guess": "NURSES"
+    },
+    {
+     "word": "6A",
+     "guess": "RELAY"
+    },
+    {
+     "word": "1D",
+     "guess": "VOTERS"
+    },
+    {
+     "word": "8A",
+     "guess": "STRIKE"
+    },
+    {
+     "word": "7A",
+     "guess": "STRIKE"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "3D",
+     "guess": "NURSES"
+    },
+    {
+     "word": "6A",
+     "guess": "TRAIN"
+    },
+    {
+     "word": "8A",
+     "guess": "TUNNEL"
+    },
+    {
+     "word": "2A",
+     "guess": "ARENA"
+    },
+    {
+     "word": "4D",
+     "guess": "SINGER"
+    },
+    {
+     "word": "5D",
+     "guess": "SCREEN"
+    },
+    {
+     "word": "7A",
+     "guess": "STRIKE"
+    },
+    {
+     "word": "1D",
+     "guess": "STUMPS"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  }
+ ]
+}

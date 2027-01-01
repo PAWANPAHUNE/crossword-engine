@@ -1,0 +1,356 @@
+{
+ "id": "final-2",
+ "news_date": "2026-12-30",
+ "creator_version": 5,
+ "candidates_considered": 41,
+ "rejected": [
+  {
+   "answer": "SENATE",
+   "reason": "the clue contains the answer"
+  },
+  {
+   "answer": "STREAM",
+   "reason": "the clue contains the answer"
+  },
+  {
+   "answer": "NET",
+   "reason": "evidence is not in the article"
+  },
+  {
+   "answer": "POSTER",
+   "reason": "no usable clue"
+  },
+  {
+   "answer": "ALBUM",
+   "reason": "answer is not in the evidence"
+  },
+  {
+   "answer": "LOAN",
+   "reason": "the clue contains the answer"
+  },
+  {
+   "answer": "SERVE",
+   "reason": "answer is not in the evidence"
+  },
+  {
+   "answer": "BUDGET",
+   "reason": "clue check: needs the article to make sense"
+  },
+  {
+   "answer": "TREATY",
+   "reason": "clue check: two readings are possible"
+  },
+  {
+   "answer": "STUMPS",
+   "reason": "clue check: the article says this happened last year"
+  },
+  {
+   "answer": "TEA",
+   "reason": "clue check: the article says this happened last year"
+  },
+  {
+   "answer": "GOAL",
+   "reason": "clue check: asks for a person, the answer is a place"
+  },
+  {
+   "answer": "KEEPER",
+   "reason": "clue check: asks for a person, the answer is a place"
+  },
+  {
+   "answer": "POSTER",
+   "reason": "clue check: two readings are possible"
+  },
+  {
+   "answer": "TUNES",
+   "reason": "clue check: also fits another common word"
+  },
+  {
+   "answer": "RUNNER",
+   "reason": "clue check: the article says this happened last year"
+  },
+  {
+   "answer": "TICKET",
+   "reason": "clue check: asks for a person, the answer is a place"
+  }
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "answer": "TICKET",
+   "clue": "Students now pay less for this festival slip",
+   "style": "direct",
+   "in_headline": true,
+   "topic": "entertainment",
+   "predicted": {
+    "sports_fan": 0.691,
+    "entertainment_fan": 0.885,
+    "current_affairs_fan": 0.798
+   }
+  },
+  {
+   "id": "2D",
+   "answer": "RALLY",
+   "clue": "Three seconds decided this race on hill roads",
+   "style": "body",
+   "in_headline": true,
+   "topic": "sports",
+   "predicted": {
+    "sports_fan": 0.535,
+    "entertainment_fan": 0.371,
+    "current_affairs_fan": 0.44
+   }
+  },
+  {
+   "id": "3A",
+   "answer": "CINEMA",
+   "clue": "Port-town hall that is showing films again",
+   "style": "headline",
+   "in_headline": true,
+   "topic": "entertainment",
+   "predicted": {
+    "sports_fan": 0.593,
+    "entertainment_fan": 0.833,
+    "current_affairs_fan": 0.72
+   }
+  },
+  {
+   "id": "4D",
+   "answer": "CHORUS",
+   "clue": "Part of a hit song handed to a school choir",
+   "style": "direct",
+   "in_headline": true,
+   "topic": "entertainment",
+   "predicted": {
+    "sports_fan": 0.691,
+    "entertainment_fan": 0.885,
+    "current_affairs_fan": 0.798
+   }
+  },
+  {
+   "id": "5A",
+   "answer": "SOLAR",
+   "clue": "Kind of park that will light forty thousand homes",
+   "style": "headline",
+   "in_headline": true,
+   "topic": "current_affairs",
+   "predicted": {
+    "sports_fan": 0.659,
+    "entertainment_fan": 0.72,
+    "current_affairs_fan": 0.898
+   }
+  },
+  {
+   "id": "5D",
+   "answer": "STUDIO",
+   "clue": "Film company that swapped sets for a salt desert",
+   "style": "body",
+   "in_headline": true,
+   "topic": "entertainment",
+   "predicted": {
+    "sports_fan": 0.298,
+    "entertainment_fan": 0.593,
+    "current_affairs_fan": 0.428
+   }
+  },
+  {
+   "id": "6D",
+   "answer": "ROBOT",
+   "clue": "Machine that now folds cartons by itself",
+   "style": "headline",
+   "in_headline": true,
+   "topic": "current_affairs",
+   "predicted": {
+    "sports_fan": 0.546,
+    "entertainment_fan": 0.616,
+    "current_affairs_fan": 0.846
+   }
+  },
+  {
+   "id": "7A",
+   "answer": "SENSOR",
+   "clue": "Low-cost device that tells farmers about frost",
+   "style": "direct",
+   "in_headline": true,
+   "topic": "current_affairs",
+   "predicted": {
+    "sports_fan": 0.739,
+    "entertainment_fan": 0.79,
+    "current_affairs_fan": 0.928
+   }
+  }
+ ],
+ "predicted_solves": {
+  "sports_fan": 4.75,
+  "entertainment_fan": 5.69,
+  "current_affairs_fan": 5.86
+ },
+ "turns": {
+  "sports_fan": [
+   {
+    "word": "7A",
+    "pattern_before": "_ _ _ _ _ _",
+    "guess": "POSTER",
+    "correct": false,
+    "miss_streak": 1
+   },
+   {
+    "word": "1D",
+    "pattern_before": "_ _ _ _ _ _",
+    "guess": "TICKET",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "4D",
+    "pattern_before": "_ _ _ _ _ _",
+    "guess": "CHORUS",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "5A",
+    "pattern_before": "_ _ _ _ _",
+    "guess": "SOLAR",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "3A",
+    "pattern_before": "_ I _ _ _ _",
+    "guess": "SINGER",
+    "correct": false,
+    "miss_streak": 1
+   },
+   {
+    "word": "6D",
+    "pattern_before": "R _ _ _ _",
+    "guess": "",
+    "correct": false,
+    "miss_streak": 2
+   },
+   {
+    "word": "2D",
+    "pattern_before": "_ _ _ L _",
+    "guess": "ACTOR",
+    "correct": false,
+    "miss_streak": 3
+   }
+  ],
+  "entertainment_fan": [
+   {
+    "word": "1D",
+    "pattern_before": "_ _ _ _ _ _",
+    "guess": "TICKET",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "4D",
+    "pattern_before": "_ _ _ _ _ _",
+    "guess": "CHORUS",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "3A",
+    "pattern_before": "_ I _ _ _ _",
+    "guess": "CINEMA",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "7A",
+    "pattern_before": "S _ _ _ _ _",
+    "guess": "SENSOR",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "5A",
+    "pattern_before": "_ _ _ _ _",
+    "guess": "SOLAR",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "6D",
+    "pattern_before": "R _ _ _ _",
+    "guess": "DERBY",
+    "correct": false,
+    "miss_streak": 1
+   },
+   {
+    "word": "5D",
+    "pattern_before": "S _ _ _ _ O",
+    "guess": "COMEDY",
+    "correct": false,
+    "miss_streak": 2
+   },
+   {
+    "word": "2D",
+    "pattern_before": "_ A _ L _",
+    "guess": "DERBY",
+    "correct": false,
+    "miss_streak": 3
+   }
+  ],
+  "current_affairs_fan": [
+   {
+    "word": "7A",
+    "pattern_before": "_ _ _ _ _ _",
+    "guess": "SENSOR",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "5A",
+    "pattern_before": "_ _ _ _ _",
+    "guess": "SOLAR",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "6D",
+    "pattern_before": "R _ _ _ _",
+    "guess": "ROBOT",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "1D",
+    "pattern_before": "_ _ _ _ _ _",
+    "guess": "TICKET",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "4D",
+    "pattern_before": "_ _ _ _ _ S",
+    "guess": "CHORUS",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "3A",
+    "pattern_before": "_ I _ _ _ _",
+    "guess": "CINEMA",
+    "correct": true,
+    "miss_streak": 0
+   },
+   {
+    "word": "2D",
+    "pattern_before": "_ A _ L _",
+    "guess": "CAMEO",
+    "correct": false,
+    "miss_streak": 1
+   },
+   {
+    "word": "5D",
+    "pattern_before": "S _ _ _ _ O",
+    "guess": "ENGINE",
+    "correct": false,
+    "miss_streak": 2
+   }
+  ]
+ }
+}

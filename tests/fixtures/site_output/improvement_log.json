@@ -1,0 +1,493 @@
+[
+ {
+  "round": 1,
+  "news_date": "2026-12-21",
+  "creator_version": 0,
+  "player_fingerprint": "sample-000000",
+  "personas": {
+   "sports_fan": {
+    "solved": 4,
+    "gave_up": false,
+    "in_band": false,
+    "predicted": 5.6
+   },
+   "entertainment_fan": {
+    "solved": 3,
+    "gave_up": false,
+    "in_band": false,
+    "predicted": 5.6
+   },
+   "current_affairs_fan": {
+    "solved": 5,
+    "gave_up": false,
+    "in_band": true,
+    "predicted": 5.6
+   }
+  },
+  "weight_changes": [
+   {
+    "feature": "bias",
+    "label": "Every word, whoever plays",
+    "old": 0.847,
+    "new": 0.286
+   },
+   {
+    "feature": "is_sports_fan",
+    "label": "The sports fan plays",
+    "old": 0.0,
+    "new": -0.135
+   },
+   {
+    "feature": "is_current_affairs_fan",
+    "label": "The current affairs fan plays",
+    "old": 0.0,
+    "new": 0.135
+   },
+   {
+    "feature": "own_topic",
+    "label": "The word is from the persona's own topic",
+    "old": 0.0,
+    "new": 0.63
+   },
+   {
+    "feature": "in_headline",
+    "label": "The answer stands in its headline",
+    "old": 0.0,
+    "new": 0.405
+   },
+   {
+    "feature": "own_topic_in_headline",
+    "label": "Own topic and in the headline, on top of both",
+    "old": 0.0,
+    "new": -0.18
+   },
+   {
+    "feature": "style_direct",
+    "label": "Direct clue: a definition or a known fact",
+    "old": 0.0,
+    "new": 0.405
+   },
+   {
+    "feature": "style_headline",
+    "label": "Headline clue: leans on what the headline says",
+    "old": 0.0,
+    "new": 0.09
+   },
+   {
+    "feature": "style_body",
+    "label": "Body clue: needs a detail from the article text",
+    "old": 0.0,
+    "new": -0.495
+   },
+   {
+    "feature": "length",
+    "label": "The answer is two letters longer",
+    "old": 0.0,
+    "new": -0.045
+   },
+   {
+    "feature": "crossings",
+    "label": "One more letter is shared with another word",
+    "old": 0.0,
+    "new": 0.113
+   }
+  ],
+  "lessons_added": [
+   {
+    "text": "Give readers outside the topic a plain definition as well as the news detail.",
+    "evidence": "Two readers missed NET with no guess."
+   }
+  ],
+  "lessons_removed": []
+ },
+ {
+  "round": 2,
+  "news_date": "2026-12-22",
+  "creator_version": 1,
+  "player_fingerprint": "sample-000000",
+  "personas": {
+   "sports_fan": {
+    "solved": 7,
+    "gave_up": false,
+    "in_band": false,
+    "predicted": 5.18
+   },
+   "entertainment_fan": {
+    "solved": 2,
+    "gave_up": true,
+    "in_band": false,
+    "predicted": 5.63
+   },
+   "current_affairs_fan": {
+    "solved": 7,
+    "gave_up": false,
+    "in_band": false,
+    "predicted": 5.66
+   }
+  },
+  "weight_changes": [
+   {
+    "feature": "bias",
+    "label": "Every word, whoever plays",
+    "old": 0.286,
+    "new": -0.023
+   },
+   {
+    "feature": "is_sports_fan",
+    "label": "The sports fan plays",
+    "old": -0.135,
+    "new": -0.209
+   },
+   {
+    "feature": "is_current_affairs_fan",
+    "label": "The current affairs fan plays",
+    "old": 0.135,
+    "new": 0.209
+   },
+   {
+    "feature": "own_topic",
+    "label": "The word is from the persona's own topic",
+    "old": 0.63,
+    "new": 0.976
+   },
+   {
+    "feature": "in_headline",
+    "label": "The answer stands in its headline",
+    "old": 0.405,
+    "new": 0.628
+   },
+   {
+    "feature": "own_topic_in_headline",
+    "label": "Own topic and in the headline, on top of both",
+    "old": -0.18,
+    "new": -0.279
+   },
+   {
+    "feature": "style_direct",
+    "label": "Direct clue: a definition or a known fact",
+    "old": 0.405,
+    "new": 0.628
+   },
+   {
+    "feature": "style_headline",
+    "label": "Headline clue: leans on what the headline says",
+    "old": 0.09,
+    "new": 0.14
+   },
+   {
+    "feature": "style_body",
+    "label": "Body clue: needs a detail from the article text",
+    "old": -0.495,
+    "new": -0.767
+   },
+   {
+    "feature": "length",
+    "label": "The answer is two letters longer",
+    "old": -0.045,
+    "new": -0.07
+   },
+   {
+    "feature": "crossings",
+    "label": "One more letter is shared with another word",
+    "old": 0.113,
+    "new": 0.175
+   }
+  ],
+  "lessons_added": [
+   {
+    "text": "Do not hang a clue on a number that only the article gives.",
+    "evidence": "METRO was solved only by the reader who had the full article."
+   },
+   {
+    "text": "Avoid clues that fit two common words.",
+    "evidence": "Wrong guesses for ACTOR were good answers to the clue as written."
+   }
+  ],
+  "lessons_removed": []
+ },
+ {
+  "round": 3,
+  "news_date": "2026-12-23",
+  "creator_version": 2,
+  "player_fingerprint": "sample-000000",
+  "personas": {
+   "sports_fan": {
+    "solved": 4,
+    "gave_up": false,
+    "in_band": false,
+    "predicted": 4.51
+   },
+   "entertainment_fan": {
+    "solved": 6,
+    "gave_up": false,
+    "in_band": true,
+    "predicted": 4.93
+   },
+   "current_affairs_fan": {
+    "solved": 6,
+    "gave_up": false,
+    "in_band": true,
+    "predicted": 5.05
+   }
+  },
+  "weight_changes": [
+   {
+    "feature": "bias",
+    "label": "Every word, whoever plays",
+    "old": -0.023,
+    "new": -0.193
+   },
+   {
+    "feature": "is_sports_fan",
+    "label": "The sports fan plays",
+    "old": -0.209,
+    "new": -0.25
+   },
+   {
+    "feature": "is_current_affairs_fan",
+    "label": "The current affairs fan plays",
+    "old": 0.209,
+    "new": 0.25
+   },
+   {
+    "feature": "own_topic",
+    "label": "The word is from the persona's own topic",
+    "old": 0.976,
+    "new": 1.167
+   },
+   {
+    "feature": "in_headline",
+    "label": "The answer stands in its headline",
+    "old": 0.628,
+    "new": 0.75
+   },
+   {
+    "feature": "own_topic_in_headline",
+    "label": "Own topic and in the headline, on top of both",
+    "old": -0.279,
+    "new": -0.333
+   },
+   {
+    "feature": "style_direct",
+    "label": "Direct clue: a definition or a known fact",
+    "old": 0.628,
+    "new": 0.75
+   },
+   {
+    "feature": "style_headline",
+    "label": "Headline clue: leans on what the headline says",
+    "old": 0.14,
+    "new": 0.167
+   },
+   {
+    "feature": "style_body",
+    "label": "Body clue: needs a detail from the article text",
+    "old": -0.767,
+    "new": -0.917
+   },
+   {
+    "feature": "length",
+    "label": "The answer is two letters longer",
+    "old": -0.07,
+    "new": -0.084
+   },
+   {
+    "feature": "crossings",
+    "label": "One more letter is shared with another word",
+    "old": 0.175,
+    "new": 0.209
+   }
+  ],
+  "lessons_added": [
+   {
+    "text": "Keep one short word with many crossings as a way in.",
+    "evidence": "All readers solved ORCHESTRA once two letters were filled."
+   }
+  ],
+  "lessons_removed": []
+ },
+ {
+  "round": 4,
+  "news_date": "2026-12-24",
+  "creator_version": 3,
+  "player_fingerprint": "sample-000000",
+  "personas": {
+   "sports_fan": {
+    "solved": 7,
+    "gave_up": false,
+    "in_band": false,
+    "predicted": 5.1
+   },
+   "entertainment_fan": {
+    "solved": 5,
+    "gave_up": false,
+    "in_band": true,
+    "predicted": 5.5
+   },
+   "current_affairs_fan": {
+    "solved": 8,
+    "gave_up": false,
+    "in_band": false,
+    "predicted": 6.24
+   }
+  },
+  "weight_changes": [
+   {
+    "feature": "bias",
+    "label": "Every word, whoever plays",
+    "old": -0.193,
+    "new": -0.286
+   },
+   {
+    "feature": "is_sports_fan",
+    "label": "The sports fan plays",
+    "old": -0.25,
+    "new": -0.273
+   },
+   {
+    "feature": "is_current_affairs_fan",
+    "label": "The current affairs fan plays",
+    "old": 0.25,
+    "new": 0.273
+   },
+   {
+    "feature": "own_topic",
+    "label": "The word is from the persona's own topic",
+    "old": 1.167,
+    "new": 1.272
+   },
+   {
+    "feature": "in_headline",
+    "label": "The answer stands in its headline",
+    "old": 0.75,
+    "new": 0.818
+   },
+   {
+    "feature": "own_topic_in_headline",
+    "label": "Own topic and in the headline, on top of both",
+    "old": -0.333,
+    "new": -0.363
+   },
+   {
+    "feature": "style_direct",
+    "label": "Direct clue: a definition or a known fact",
+    "old": 0.75,
+    "new": 0.818
+   },
+   {
+    "feature": "style_headline",
+    "label": "Headline clue: leans on what the headline says",
+    "old": 0.167,
+    "new": 0.182
+   },
+   {
+    "feature": "style_body",
+    "label": "Body clue: needs a detail from the article text",
+    "old": -0.917,
+    "new": -0.999
+   },
+   {
+    "feature": "crossings",
+    "label": "One more letter is shared with another word",
+    "old": 0.209,
+    "new": 0.227
+   }
+  ],
+  "lessons_added": [
+   {
+    "text": "Avoid clues that fit two common words.",
+    "evidence": "Wrong guesses for TRAIN were good answers to the clue as written."
+   },
+   {
+    "text": "Give readers outside the topic a plain definition as well as the news detail.",
+    "evidence": "Two readers missed ARENA with no guess."
+   }
+  ],
+  "lessons_removed": []
+ },
+ {
+  "round": 5,
+  "news_date": "2026-12-25",
+  "creator_version": 4,
+  "player_fingerprint": "sample-000000",
+  "personas": {
+   "sports_fan": {
+    "solved": 4,
+    "gave_up": true,
+    "in_band": false,
+    "predicted": 4.31
+   },
+   "entertainment_fan": {
+    "solved": 3,
+    "gave_up": false,
+    "in_band": false,
+    "predicted": 4.86
+   },
+   "current_affairs_fan": {
+    "solved": 7,
+    "gave_up": false,
+    "in_band": false,
+    "predicted": 6.05
+   }
+  },
+  "weight_changes": [
+   {
+    "feature": "bias",
+    "label": "Every word, whoever plays",
+    "old": -0.286,
+    "new": -0.337
+   },
+   {
+    "feature": "is_sports_fan",
+    "label": "The sports fan plays",
+    "old": -0.273,
+    "new": -0.285
+   },
+   {
+    "feature": "is_current_affairs_fan",
+    "label": "The current affairs fan plays",
+    "old": 0.273,
+    "new": 0.285
+   },
+   {
+    "feature": "own_topic",
+    "label": "The word is from the persona's own topic",
+    "old": 1.272,
+    "new": 1.33
+   },
+   {
+    "feature": "in_headline",
+    "label": "The answer stands in its headline",
+    "old": 0.818,
+    "new": 0.855
+   },
+   {
+    "feature": "own_topic_in_headline",
+    "label": "Own topic and in the headline, on top of both",
+    "old": -0.363,
+    "new": -0.38
+   },
+   {
+    "feature": "style_direct",
+    "label": "Direct clue: a definition or a known fact",
+    "old": 0.818,
+    "new": 0.855
+   },
+   {
+    "feature": "style_body",
+    "label": "Body clue: needs a detail from the article text",
+    "old": -0.999,
+    "new": -1.044
+   }
+  ],
+  "lessons_added": [
+   {
+    "text": "Name the kind of thing asked for: person, place, object or event.",
+    "evidence": "Guesses for LITHIUM were the wrong kind of word."
+   }
+  ],
+  "lessons_removed": [
+   "Keep one short word with many crossings as a way in."
+  ]
+ }
+]

@@ -1,0 +1,244 @@
+{
+ "puzzle_id": "round-5",
+ "news_date": "2026-12-25",
+ "grid": [
+  "#MEDAL#V#",
+  "#####O#O#",
+  "#####A#T#",
+  "#T#LENDER",
+  "RAP#N##R#",
+  "#R##G##S#",
+  "LITHIUM##",
+  "#F##N####",
+  "#F##E####"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "direction": "across",
+   "row": 1,
+   "col": 2,
+   "answer": "MEDAL",
+   "clue": "A teenage sprinter took home her first one",
+   "topic": "sports",
+   "source": {
+    "title": "Teenage sprinter wins her first medal at state meet",
+    "url": "https://example.com/sample/teenage-sprinter-wins-her-first-medal-at-state-meet",
+    "published_date": "2026-12-25"
+   }
+  },
+  {
+   "id": "2D",
+   "direction": "down",
+   "row": 1,
+   "col": 6,
+   "answer": "LOAN",
+   "clue": "A co-op cleared this debt two years early",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Women's co-op repays loan two years early",
+    "url": "https://example.com/sample/women-s-co-op-repays-loan-two-years-early",
+    "published_date": "2026-12-25"
+   }
+  },
+  {
+   "id": "3D",
+   "direction": "down",
+   "row": 1,
+   "col": 8,
+   "answer": "VOTERS",
+   "clue": "They lined up before sunrise for their first ballot",
+   "topic": "current_affairs",
+   "source": {
+    "title": "First-time voters queue before dawn",
+    "url": "https://example.com/sample/first-time-voters-queue-before-dawn",
+    "published_date": "2026-12-25"
+   }
+  },
+  {
+   "id": "4D",
+   "direction": "down",
+   "row": 4,
+   "col": 2,
+   "answer": "TARIFF",
+   "clue": "Import charge that drops on spare parts",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Lower tariff on spare parts begins in January",
+    "url": "https://example.com/sample/lower-tariff-on-spare-parts-begins-in-january",
+    "published_date": "2026-12-25"
+   }
+  },
+  {
+   "id": "5A",
+   "direction": "across",
+   "row": 4,
+   "col": 4,
+   "answer": "LENDER",
+   "clue": "Bank that stopped charging small savers",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Lender drops fees on small accounts",
+    "url": "https://example.com/sample/lender-drops-fees-on-small-accounts",
+    "published_date": "2026-12-25"
+   }
+  },
+  {
+   "id": "6D",
+   "direction": "down",
+   "row": 4,
+   "col": 5,
+   "answer": "ENGINE",
+   "clue": "Farm waste powers this test machine",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Startup tests engine that runs on farm waste",
+    "url": "https://example.com/sample/startup-tests-engine-that-runs-on-farm-waste",
+    "published_date": "2026-12-25"
+   }
+  },
+  {
+   "id": "7A",
+   "direction": "across",
+   "row": 5,
+   "col": 1,
+   "answer": "RAP",
+   "clue": "Spoken-rhythm music, here in three languages",
+   "topic": "entertainment",
+   "source": {
+    "title": "Rap in three languages tops radio list",
+    "url": "https://example.com/sample/rap-in-three-languages-tops-radio-list",
+    "published_date": "2026-12-25"
+   }
+  },
+  {
+   "id": "8A",
+   "direction": "across",
+   "row": 7,
+   "col": 1,
+   "answer": "LITHIUM",
+   "clue": "Battery metal confirmed under a dry lake",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Lithium find confirmed in dry lake",
+    "url": "https://example.com/sample/lithium-find-confirmed-in-dry-lake",
+    "published_date": "2026-12-25"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "1A",
+     "guess": "MEDAL"
+    },
+    {
+     "word": "2D",
+     "guess": "LOAN"
+    },
+    {
+     "word": "4D",
+     "guess": "TARIFF"
+    },
+    {
+     "word": "6D",
+     "guess": "ENGINE"
+    },
+    {
+     "word": "8A",
+     "guess": "INNINGS"
+    },
+    {
+     "word": "5A",
+     "guess": "ENGINE"
+    },
+    {
+     "word": "7A",
+     "guess": "NET"
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 4
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "2D",
+     "guess": "LOAN"
+    },
+    {
+     "word": "1A",
+     "guess": "ALBUM"
+    },
+    {
+     "word": "4D",
+     "guess": "BRIDGE"
+    },
+    {
+     "word": "6D",
+     "guess": "ENGINE"
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    },
+    {
+     "word": "7A",
+     "guess": "NET"
+    },
+    {
+     "word": "5A",
+     "guess": "ENGINE"
+    },
+    {
+     "word": "3D",
+     "guess": "VOTERS"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 3
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "2D",
+     "guess": "LOAN"
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    },
+    {
+     "word": "6D",
+     "guess": "ENGINE"
+    },
+    {
+     "word": "8A",
+     "guess": "LITHIUM"
+    },
+    {
+     "word": "1A",
+     "guess": "MEDAL"
+    },
+    {
+     "word": "5A",
+     "guess": "LENDER"
+    },
+    {
+     "word": "3D",
+     "guess": "VOTERS"
+    },
+    {
+     "word": "7A",
+     "guess": "RAP"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  }
+ ]
+}

@@ -1,0 +1,244 @@
+{
+ "puzzle_id": "final-2",
+ "news_date": "2026-12-30",
+ "grid": [
+  "##T###R##",
+  "#CINEMA##",
+  "##C###L##",
+  "C#K#SOLAR",
+  "H#E#T#Y#O",
+  "O#T#U###B",
+  "R###D###O",
+  "U###I###T",
+  "SENSOR###"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "direction": "down",
+   "row": 1,
+   "col": 3,
+   "answer": "TICKET",
+   "clue": "Students now pay less for this festival slip",
+   "topic": "entertainment",
+   "source": {
+    "title": "Festival ticket prices cut for students",
+    "url": "https://example.com/sample/festival-ticket-prices-cut-for-students",
+    "published_date": "2026-12-30"
+   }
+  },
+  {
+   "id": "2D",
+   "direction": "down",
+   "row": 1,
+   "col": 7,
+   "answer": "RALLY",
+   "clue": "Three seconds decided this race on hill roads",
+   "topic": "sports",
+   "source": {
+    "title": "Hill rally won by three seconds",
+    "url": "https://example.com/sample/hill-rally-won-by-three-seconds",
+    "published_date": "2026-12-30"
+   }
+  },
+  {
+   "id": "3A",
+   "direction": "across",
+   "row": 2,
+   "col": 2,
+   "answer": "CINEMA",
+   "clue": "Port-town hall that is showing films again",
+   "topic": "entertainment",
+   "source": {
+    "title": "Oldest cinema in port town reopens",
+    "url": "https://example.com/sample/oldest-cinema-in-port-town-reopens",
+    "published_date": "2026-12-30"
+   }
+  },
+  {
+   "id": "4D",
+   "direction": "down",
+   "row": 4,
+   "col": 1,
+   "answer": "CHORUS",
+   "clue": "Part of a hit song handed to a school choir",
+   "topic": "entertainment",
+   "source": {
+    "title": "School choir sings chorus on chart topper",
+    "url": "https://example.com/sample/school-choir-sings-chorus-on-chart-topper",
+    "published_date": "2026-12-30"
+   }
+  },
+  {
+   "id": "5A",
+   "direction": "across",
+   "row": 4,
+   "col": 5,
+   "answer": "SOLAR",
+   "clue": "Kind of park that will light forty thousand homes",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Solar park to power forty thousand homes",
+    "url": "https://example.com/sample/solar-park-to-power-forty-thousand-homes",
+    "published_date": "2026-12-30"
+   }
+  },
+  {
+   "id": "5D",
+   "direction": "down",
+   "row": 4,
+   "col": 5,
+   "answer": "STUDIO",
+   "clue": "Film company that swapped sets for a salt desert",
+   "topic": "entertainment",
+   "source": {
+    "title": "Studio moves its shoot to a salt flat",
+    "url": "https://example.com/sample/studio-moves-its-shoot-to-a-salt-flat",
+    "published_date": "2026-12-30"
+   }
+  },
+  {
+   "id": "6D",
+   "direction": "down",
+   "row": 4,
+   "col": 9,
+   "answer": "ROBOT",
+   "clue": "Machine that now folds cartons by itself",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Warehouse robot learns to fold cartons",
+    "url": "https://example.com/sample/warehouse-robot-learns-to-fold-cartons",
+    "published_date": "2026-12-30"
+   }
+  },
+  {
+   "id": "7A",
+   "direction": "across",
+   "row": 9,
+   "col": 1,
+   "answer": "SENSOR",
+   "clue": "Low-cost device that tells farmers about frost",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Cheap sensor warns farms of frost",
+    "url": "https://example.com/sample/cheap-sensor-warns-farms-of-frost",
+    "published_date": "2026-12-30"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "POSTER"
+    },
+    {
+     "word": "1D",
+     "guess": "TICKET"
+    },
+    {
+     "word": "4D",
+     "guess": "CHORUS"
+    },
+    {
+     "word": "5A",
+     "guess": "SOLAR"
+    },
+    {
+     "word": "3A",
+     "guess": "SINGER"
+    },
+    {
+     "word": "6D",
+     "guess": ""
+    },
+    {
+     "word": "2D",
+     "guess": "ACTOR"
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 3
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "1D",
+     "guess": "TICKET"
+    },
+    {
+     "word": "4D",
+     "guess": "CHORUS"
+    },
+    {
+     "word": "3A",
+     "guess": "CINEMA"
+    },
+    {
+     "word": "7A",
+     "guess": "SENSOR"
+    },
+    {
+     "word": "5A",
+     "guess": "SOLAR"
+    },
+    {
+     "word": "6D",
+     "guess": "DERBY"
+    },
+    {
+     "word": "5D",
+     "guess": "COMEDY"
+    },
+    {
+     "word": "2D",
+     "guess": "DERBY"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "7A",
+     "guess": "SENSOR"
+    },
+    {
+     "word": "5A",
+     "guess": "SOLAR"
+    },
+    {
+     "word": "6D",
+     "guess": "ROBOT"
+    },
+    {
+     "word": "1D",
+     "guess": "TICKET"
+    },
+    {
+     "word": "4D",
+     "guess": "CHORUS"
+    },
+    {
+     "word": "3A",
+     "guess": "CINEMA"
+    },
+    {
+     "word": "2D",
+     "guess": "CAMEO"
+    },
+    {
+     "word": "5D",
+     "guess": "ENGINE"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  }
+ ]
+}
