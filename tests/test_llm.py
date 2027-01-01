@@ -1,6 +1,7 @@
 import json
 import os
 import subprocess
+import sys
 import tempfile
 import unittest
 from pathlib import Path
@@ -48,6 +49,19 @@ class CLI(unittest.TestCase):
                                           "CLAUDE_CONFIG_DIR": "/conf"})
         self.assertEqual(files, [])
         self.assertFalse(Path(options["cwd"]).exists())
+
+    def test_a_real_child_process_gets_the_prompt_and_nothing_else(self):
+        stub = ("import json, os, sys; print(json.dumps({'type': 'result', 'is_error': False, 'result': json.dumps("
+                "{'args': sys.argv[1:], 'env': sorted(os.environ), 'files': os.listdir(), "
+                "'prompt': sys.stdin.buffer.read().decode('utf-8')})}))")
+        model = llm.ClaudeCLI(self.cache, lambda command, **options: subprocess.run([sys.executable, "-c", stub, *command[1:]], **options))
+        with mock.patch.dict(os.environ, {"SECRET_TOKEN": "x"}):
+            got = json.loads(model.complete("m", "sys", "Zo\u00eb\u2019s \u20b950 \u2013 clue\n" * 3000))
+        self.assertEqual(got["prompt"], "Zo\u00eb\u2019s \u20b950 \u2013 clue\n" * 3000)
+        self.assertEqual(got["files"], [])
+        self.assertLessEqual({n for n in got["env"] if not n.startswith("__")},  # macOS adds names of its own
+                             {"HOME", "USER", "PATH", "TERM", "LANG", "LC_CTYPE", "CLAUDE_CONFIG_DIR"})
+        self.assertEqual(got["args"][got["args"].index("--tools") + 1], "")
 
     def test_answer_may_be_an_item_in_a_list(self):
         body = [{"type": "system"}, json.loads(reply("listed").stdout)]
