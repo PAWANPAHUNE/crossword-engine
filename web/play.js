@@ -132,11 +132,15 @@ export default async function play({ index, rest }) {
             h("b", {}, parseInt(id)), h("span", {}, o.clue, h("span", { class: "len" }, ` (${o.answer.length})`))),
           open && h("p", { class: "found" }, h("b", {}, o.answer), source(o.source)));
       })))));
+    const held = [...actions.children].indexOf(document.activeElement);
     actions.replaceChildren(...game.done ? [h("button", { type: "button", class: "main", onclick: restart }, "Start again")] : [
       h("button", { type: "button", class: "main", onclick: check, disabled: !Object.keys(game.letters).length }, "Check"),
       h("button", { type: "button", onclick: reveal, disabled: settled(word) }, `Reveal ${word}`),
       h("button", { type: "button", class: "plain", onclick: () => { if (sure) finish(); else { sure = true; draw(); } } },
         sure ? "Yes, show every answer" : "Stop and compare")]);
+    // The buttons are new: a keyboard user stays on the same one, or goes to the grid when it can no longer be used.
+    const same = actions.children[held];
+    if (held >= 0) (same && !same.disabled ? same : tiles.get(cell)).focus({ preventScroll: true });
     bar.replaceChildren(inkbar([...IDS.map(p => ({ ...READERS[p], text: game.done ? `${of(p).words_solved} of 8${of(p).gave_up ? ", gave up" : ""}` : h("span", {}, "Sealed", h("span", { class: "wide" }, " until you finish")) })),
       { ink: "k", name: "You", text: `${game.solved.length} of 8` }]));
     result.hidden = !game.done;

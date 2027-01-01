@@ -73,8 +73,10 @@ def play(page, url):
     assert page.locator(".tile.here").get_attribute("aria-label") != here
     page.locator(".clues button").first.click()
     page.keyboard.type("Q" * len(words[0]["answer"]))
-    page.click("text=Check")
+    page.locator(".actions button:text-is('Check')").focus()
+    page.keyboard.press("Enter")
     assert page.locator(".tile.wrong").count() == len(words[0]["answer"])
+    assert page.evaluate("document.activeElement.textContent") == "Check", "a keyboard user must keep their place after Check"
     page.locator(".clues button").first.click()
     for word in words[:-1]:
         page.locator(f".clues li button:has(b:text-is('{word['id'][:-1]}'))").nth(
@@ -131,6 +133,29 @@ def live(page, url):
     assert page.inner_text(".error") == "" and page.locator(".answers li").count() == 8
 
 
+def published(page, folder):
+    """The results as they are committed in web/data, on a phone: the test on unseen days comes first, in its own numbers."""
+    web = folder / "published"
+    shutil.copytree(ROOT / "web", web, ignore=shutil.ignore_patterns("screenshots"))
+    url, read = static(web), lambda name: json.loads((web / "data" / f"{name}.json").read_text())
+    page.set_viewport_size({"width": 390, "height": 844})
+    for route in ("play", "watch", "learning", "how", "live"):
+        page.goto("about:blank")
+        page.goto(f"{url}#/{route}")
+        page.wait_for_selector("main h1:not(:text('Loading'))")
+        assert page.locator(".sample").is_hidden() and "could not be shown" not in page.inner_text("main"), route
+        assert page.evaluate("document.documentElement.scrollWidth <= innerWidth"), f"{route} is wider than a phone"
+    page.goto(f"{url}#/learning")
+    page.wait_for_selector(".learning")
+    for version in read("comparison")["versions"].values():
+        assert f"{version['in_band_share']:.0%}" in page.inner_text("h1"), "the headline is the comparison"
+    for entry in read("improvement_log"):
+        assert page.locator(f".proofs a[href='#/watch/round-{entry['round']}']").count() == 1
+    plays = [p["words_solved"] for name in read("index")["finals"] for p in read(name)["plays"]]
+    assert f"{sum(n in (5, 6) for n in plays)} of {len(plays)} plays" in page.inner_text(".finals h2")
+    page.set_viewport_size({"width": 1280, "height": 720})
+
+
 def hostile(folder: Path) -> Path:
     """Article text is not ours: every string that reaches the page is turned into an attack."""
     out = folder / "hostile"
@@ -166,6 +191,8 @@ def main():
             check(page, served)
             print("ok", check.__name__)
 
+        published(page, folder)
+        print("ok published results")
         url = static(copy_site(folder, "evil", hostile(folder)))
         for route in ("play", "watch", "learning", "how"):
             page.goto("about:blank")

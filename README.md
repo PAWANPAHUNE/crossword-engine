@@ -2,17 +2,63 @@
 
 Two agents. The **creator** turns one day's news into a 9x9 crossword of 8 connected words. The **player** solves it as
 three personas who read different parts of the news. After every puzzle the creator looks at how they did and changes
-itself, so that each of them solves 5 or 6 of the 8 words. Nobody steps in between rounds.
+itself. Its goal: each of them solves 5 or 6 of the 8 words. Nobody steps in between rounds.
+
+One page on the whole project: [ONE_PAGE.md](ONE_PAGE.md).
+
+## Results
+
+**On days that neither had seen, the trained creator (v5) hit the goal in 52% of plays, the first one (v0) in 0%.**
+The mean distance from the goal fell from 1.78 words to 0.70. Each made 3 puzzles, and each persona played each puzzle
+3 times ([comparison](output/compare/comparison.md)).
+
+| Plays with 5 or 6 solved | Sports fan | Current affairs fan | Entertainment fan | All |
+| --- | --- | --- | --- | --- |
+| v0, unseen days | 0 of 9 | 0 of 9 | 0 of 9 | 0 of 27 |
+| v5, unseen days | 8 of 9 | 5 of 9 | 1 of 9 | 14 of 27 |
+| v5, the three finals | 2 of 3 | 2 of 3 | 0 of 3 | 4 of 9 |
+
+- **The five learning rounds alone do not show improvement:** 0, 0, 1, 0 and 0 of 3 personas hit the goal. Every round
+  has different news, so the comparison, where v0 and v5 work from the same days, is the evidence.
+- **What happened in the rounds:** rounds 1 and 2 were too easy. Round 3, with 6 clues that need a detail from the
+  article, was too hard for two of the three. The creator then added hints, and in rounds 4 and 5 everybody solved all
+  8. After both it wrote stricter lessons. Round 5 was still made by v4; v5 was first tested in the comparison and the
+  finals ([improvement log](output/improvement_log.md)).
+- **The finals** ([1](output/finals/final-1.json), [2](output/finals/final-2.json), [3](output/finals/final-3.json)) were
+  0.67 words from the goal on average.
+
+Weak spots:
+
+- The entertainment fan is never really challenged: 7 or 8 words solved in every final.
+- VISA and DHAKA each appear in both final 1 and final 3. Nothing stops an answer from coming back on another day.
+- 3 puzzles per creator is a small sample: an indication, not a proof.
 
 ## For the reviewer: three things to try first
 
 1. **Play a puzzle, then see how the three readers did.** `python3 -m engine serve`, open the address it prints, and stay on
    *Play*. After the last word your result is printed over theirs. This needs no sign-in and makes no model call.
-2. **See what it learned.** *Learning* shows the five rounds, what the creator changed after each, and the first creator
-   against the trained one on unseen days. *Watch* replays any game guess by guess.
+2. **See what it learned.** *Learning* starts with the first creator against the trained one on unseen days, then shows the
+   finals, the five rounds and what the creator changed after each. *Watch* replays any game guess by guess.
 3. **Watch a new puzzle being made.** *Live*: pick a day. It uses your Claude sign-in (4 Opus calls and about 25 Haiku calls) and
    changes nothing in the results. To see it free and offline, with made-up news and a stand-in model:
    `python3 -m engine rounds --fake`, then `python3 -m engine serve --fake`.
+
+## Check the official results
+
+No sign-in and no model calls:
+
+```
+python3 check_puzzle.py output/finals/final-?.json output/rounds/round-?.json
+python3 -m unittest discover -s tests
+```
+
+`output/` holds the official run, and it is finished: `rounds`, `compare` and `finals` see that and make nothing new there.
+To make your own run, which does call the models, name your own folder:
+
+```
+python3 -m engine rounds --out my-run
+python3 -m engine finals --out my-run
+```
 
 ## Set up
 
@@ -111,20 +157,19 @@ at the puzzle. After that come the clues, lengths, known letters and its own wro
 hint about which articles were used. A missed word can be tried again only when a crossing gives it a new letter. A hash of
 its model, prompts and rules is in every log entry, and a run stops if it changes.
 
-## What a run costs in model calls
+## What the official run cost in model calls
 
-Counted from a `--fake` run. The stand-in rarely gets a second try at a word, so expect more player calls with the real
-model.
+It took 2 hours 9 minutes.
 
-| | Opus 5.6 | Haiku 5.5 (the player) |
-| --- | --- | --- |
-| One round | 5: three to propose, one to check, one for the lessons | 22 to 24, one per turn |
-| `rounds` (5 puzzles) | 25 | 117 |
-| `compare` (6 puzzles, 18 times three plays) | 24 | 411 |
-| `finals` (3 puzzles) | 12 | 72 |
+| | Opus 5.6 (creator) | tokens in / out | Haiku 5.5 (player) | tokens in / out |
+| --- | --- | --- | --- | --- |
+| `rounds` (5 puzzles) | 25 calls | 415k / 137k | 119 calls | 1.38M / 79k |
+| `compare` (6 puzzles, each played 3 times) | 24 calls | 478k / 169k | 439 calls | 4.81M / 281k |
+| `finals` (3 puzzles) | 12 calls | 267k / 106k | 75 calls | 918k / 52k |
 
-If the first answers give no valid grid, that puzzle takes 4 more Opus calls. A player call is roughly 5,000 to 10,000
-tokens, nearly all of it the news it reads. Every command prints its calls and tokens at the end.
+A puzzle takes 4 Opus calls (three to propose, one to check), and a round one more for the lessons. If the first answers give
+no valid grid, that puzzle takes 4 more. The player makes one call per turn, about 12,000 tokens each, nearly all of it the
+news it reads. Every command prints its calls and tokens at the end.
 
 ## For other code
 

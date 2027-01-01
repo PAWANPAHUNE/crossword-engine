@@ -189,7 +189,8 @@ details summary { cursor: pointer; font-weight: 600; padding-block: .6rem; }
 
 /* Learning */
 .learning, .how, .live { display: grid; gap: 1.5rem; } .learning section, .how section { display: grid; gap: 1rem; margin-top: 2.5rem; }
-.learning h1, .how h1 { max-width: 22ch; }
+.learning h1 { max-width: 30ch; } .how h1 { max-width: 22ch; }
+.by-reader { display: grid; gap: .3rem; border-top: 1px solid var(--line); padding-top: .6rem; } .by-reader li { display: grid; grid-template-columns: .8rem minmax(0, 10.5rem) 3.2rem minmax(4.75rem, 1fr); gap: .45rem; align-items: center; } .by-reader b { white-space: nowrap; } .by-reader small { color: var(--soft); }
 .proofs { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 1.25rem; }
 .proofs li { display: grid; gap: .75rem; align-content: start; } .proofs h3 { display: flex; justify-content: space-between; align-items: baseline; gap: .5rem; }
 .proofs .sheet { padding: 1rem; transition: transform .25s var(--ease); } .proofs .sheet:hover { transform: translateY(-3px); }

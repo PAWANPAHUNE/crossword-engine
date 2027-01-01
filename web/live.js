@@ -24,7 +24,7 @@ async function* events(response) {
 export default async function live({ onleave }) {
   let status = null;
   try {
-    const r = await fetch("api/status");
+    const r = ["127.0.0.1", "localhost"].includes(location.hostname) && await fetch("api/status"); // `serve` only ever runs here
     if (r.ok) status = await r.json();
   } catch { /* the published site has no server */ }
   if (!status?.live) return h("div", { class: "page live" }, h("h1", {}, "Live mode runs on your own computer"),

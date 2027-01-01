@@ -1,4 +1,7 @@
-import { READERS, IDS, h, s, load, squares, solvedBy, distance, inBand, plate, strip, picker, day, plural, tipped, empty } from "./lib.js";
+import { READERS, IDS, h, s, load, squares, solvedBy, distance, inBand, plate, strip, picker, day, label, plural, tipped, empty } from "./lib.js";
+
+// Solves per round of the official run. The sentence about what went wrong was written for these and is shown only with them.
+const OFFICIAL = "787 787 463 888 888";
 
 const num = (n, digits = 1) => Number(n).toFixed(digits).replace("-", "\u2212");
 const table = (caption, head, rows) => h("details", { class: "data" }, h("summary", {}, "Show the numbers"),
@@ -59,6 +62,13 @@ function changes(log) {
   return box;
 }
 
+// How one maker's plays went for one reader; also tells which colour is which reader.
+const byReader = plays => h("ul", { class: "by-reader" }, IDS.map(p => {
+  const mine = plays.filter(x => x.persona === p).map(x => x.solved), easy = mine.filter(n => n > 6).length, hard = mine.filter(n => n < 5).length;
+  return h("li", {}, h("i", { class: `dot ${READERS[p].ink}` }), h("span", {}, READERS[p].name), h("b", {}, `${mine.filter(inBand).length} of ${mine.length}`),
+    h("small", {}, [easy && `${easy} too easy`, hard && `${hard} too hard`].filter(Boolean).join(", ")));
+}));
+
 function compared({ days, replicates, versions }) {
   const names = { v0: "First maker, before any round", v5: "Trained maker, after five rounds" }, shown = Object.keys(names).filter(v => versions[v]);
   const counts = Object.fromEntries(shown.map(v => [v, Array.from({ length: 9 }, (_, n) => IDS.flatMap(p => versions[v].plays.filter(x => x.solved === n && x.persona === p)))]));
@@ -67,14 +77,15 @@ function compared({ days, replicates, versions }) {
   const line = a && b ? (b.in_band_share > a.in_band_share ? `On unseen days the trained maker hit the target in ${percent(b)} of plays. The first maker: ${percent(a)}.`
     : b.in_band_share < a.in_band_share ? `On unseen days the trained maker did worse: ${percent(b)} of plays on target, against ${percent(a)} before training.`
     : `On unseen days training changed nothing: ${percent(b)} of plays on target, before and after.`) : "Only one maker has been tested so far.";
-  return [h("h2", {}, line),
+  return [h("h1", {}, line),
+    h("p", { class: "lead" }, "The goal is that every reader solves 5 or 6 of the 8 words. This test shows whether the maker learned to do that. The training rounds cannot show it, because each used different news."),
     h("p", {}, `Each maker made one puzzle a day for ${plural(days.length, "day")} that no round had used (${days.map(day).join(", ")}). Each reader played each puzzle ${plural(replicates, "time")}. One dot is one play.`),
     h("div", { class: "panels pair" }, shown.map(v => h("figure", {}, h("figcaption", {}, names[v]),
       s("svg", { class: "chart dots", viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": `${names[v]}. Plays by words solved: ${counts[v].map((c, n) => `${n}: ${c.length}`).join(", ")}` },
         s("rect", { class: "band", x: x(4.5), y: 0, width: x(6.5) - x(4.5), height: H - 24 }), s("line", { class: "grid", x1: 4, x2: W - 4, y1: H - 24, y2: H - 24 }),
         counts[v].map((column, n) => [s("text", { x: x(n), y: H - 7, "text-anchor": "middle" }, n),
           column.map((play, i) => tipped(s("circle", { class: `mark-${READERS[play.persona].ink}`, cx: x(n), cy: H - 33 - i * G, r: 6 }), [READERS[play.persona].name, `${day(play.day)}, play ${play.replicate + 1}`, `Solved ${play.solved} of 8`]))])),
-      h("p", {}, h("b", {}, `${percent(versions[v])} on target`), `, on average ${num(versions[v].mean_distance, 2)} words away from it, over ${plural(versions[v].plays.length, "play")}.`)))),
+      h("p", {}, h("b", {}, `${percent(versions[v])} on target`), `, on average ${num(versions[v].mean_distance, 2)} words away from it, over ${plural(versions[v].plays.length, "play")}.`), byReader(versions[v].plays)))),
     h("p", { class: "note" }, `Read this with care. ${plural(days.length, "day")} and ${plural(days.length, "puzzle")} per maker is a small test, and repeat plays of one puzzle are not independent. A gap this size could still be luck.`),
     table("Plays by words solved", ["Words solved", ...shown.map(v => names[v])], Array.from({ length: 9 }, (_, n) => [n, ...shown.map(v => counts[v][n].length)]))];
 }
@@ -84,24 +95,34 @@ export default async function learning({ index }) {
     empty("No rounds so far", "After the five training rounds this page shows how the readers did and what the maker changed.", "python3 -m engine rounds\npython3 -m engine site"));
   const [log, comparison] = await Promise.all([index.log ? load("improvement_log") : [], index.compare ? load("comparison") : null]);
   const rounds = await Promise.all(log.map(async r => index.rounds.includes(`round-${r.round}`) ? load(`round-${r.round}`) : null));
+  const finals = await Promise.all(index.finals.map(load)), played = finals.flatMap(f => f.plays.map(x => x.words_solved));
   const hits = r => IDS.filter(p => r.personas[p].in_band).length, first = log[0], last = log.at(-1);
   const legend = h("ul", { class: "legend" }, h("li", {}, h("i", { class: "key-actual" }), "Words solved"), h("li", {}, h("i", { class: "key-expected" }), "What the maker expected"), h("li", {}, h("i", { class: "key-band" }), "Target, 5 or 6"));
+  const scores = log.map(hits).join(", ").replace(/, (\d+)$/, " and $1"), up = log.length > 1 && hits(last) > hits(first);
+  const official = log.map(r => IDS.map(p => r.personas[p].solved).join("")).join(" ") === OFFICIAL;
+  const inks = h("p", {}, "Printers pull test sheets until the inks line up. Here each reader is an ink, and a plate slips out of line by as many words as that reader missed the target.");
+  const proof = (name, date, puzzle, id, plays) => {
+    const grid = puzzle && squares(puzzle);
+    return h("li", {}, h("h3", {}, name, h("small", {}, day(date))),
+      grid && h("a", { class: "sheet", href: `#/watch/${id}`, "aria-label": `Watch ${name}` }, plate(grid, { title: `${name} grid in three inks`,
+        layers: puzzle.plays.map(x => ({ ink: READERS[x.persona].ink, words: solvedBy(grid, x), off: distance(x.words_solved) })) })),
+      h("div", { class: "strips" }, IDS.map(p => strip(READERS[p].ink, plays[p].solved, { name: READERS[p].short, note: plays[p].gave_up && "gave up" }))));
+  };
   return h("div", { class: "page learning" },
-    h("h1", {}, !log.length ? "No training rounds to show" : log.length === 1 ? `Round 1: ${hits(first)} of 3 readers on target` : `Round ${first.round}: ${hits(first)} of 3 readers on target. Round ${last.round}: ${hits(last)} of 3.`),
+    comparison ? compared(comparison) : h("h1", {}, !log.length ? "No training rounds to show" : `Readers on target, round by round: ${scores} of 3`),
+    finals.length > 0 && h("section", { class: "finals" }, h("h2", {}, `Final puzzles: ${played.filter(inBand).length} of ${played.length} plays on target`),
+      h("p", {}, `The trained maker made these from ${plural(finals.length, "more unseen day")}. Each reader played once, and landed ${num(played.reduce((sum, n) => sum + distance(n), 0) / played.length, 2)} words from the target on average.`), inks,
+      h("ol", { class: "proofs" }, finals.map(f => proof(label(f.puzzle_id), f.news_date, f, f.puzzle_id, Object.fromEntries(f.plays.map(x => [x.persona, { solved: x.words_solved, gave_up: x.gave_up }])))))),
     log.length > 0 && [
-      h("p", { class: "lead" }, "The maker wants every reader to solve 5 or 6 of the 8 words. After each round it looks only at how they played, changes itself, and makes the next puzzle from another day."),
-      h("section", {}, h("h2", {}, "One proof per round"),
-        h("p", {}, "Printers pull test sheets until the inks line up. Here each reader is an ink, and a plate slips out of line by as many words as that reader missed the target."),
-        h("ol", { class: "proofs" }, log.map((r, i) => {
-          const grid = rounds[i] && squares(rounds[i]);
-          return h("li", {}, h("h3", {}, `Round ${r.round}`, h("small", {}, day(r.news_date))),
-            grid && h("a", { class: "sheet", href: `#/watch/round-${r.round}`, "aria-label": `Watch round ${r.round}` }, plate(grid, { title: `Round ${r.round} grid in three inks`,
-              layers: rounds[i].plays.map(x => ({ ink: READERS[x.persona].ink, words: solvedBy(grid, x), off: distance(x.words_solved) })) })),
-            h("div", { class: "strips" }, IDS.map(p => strip(READERS[p].ink, r.personas[p].solved, { name: READERS[p].short, note: r.personas[p].gave_up && "gave up" }))));
-        }))),
-      h("section", {}, h("h2", {}, "Expected against solved"), h("p", {}, "A short gap between the two marks means the maker understood its readers."), legend, roundsChart(log),
+      h("section", {}, h("h2", {}, log.length === 1 || up ? "The training rounds" : "The training rounds alone show no improvement"),
+        h("p", {}, `Readers on target, round by round: ${scores} of 3. After each round the maker looks only at how they played, changes itself, and makes the next puzzle from another day.`),
+        official && h("p", {}, "Rounds 1 and 2 were too easy. Round 3 went too far the other way: 6 of its 8 clues needed a detail from the article. The maker then added hints, and rounds 4 and 5 were too easy for everybody. After both it wrote stricter notes about hints."),
+        comparison && h("p", {}, `Round ${last.round} was still made by version ${last.creator_version} of the maker. What it learned from that round was first put to the test on the unseen days above.`),
+        !finals.length && inks,
+        h("ol", { class: "proofs" }, log.map((r, i) => proof(`Round ${r.round}`, r.news_date, rounds[i], `round-${r.round}`, r.personas)))),
+      h("section", {}, h("h2", {}, "Expected against solved"), h("p", {}, `A short gap between the two marks means the maker understood its readers. Round by round it was off by ${log.map(r => num(IDS.reduce((sum, p) => sum + Math.abs(r.personas[p].solved - r.personas[p].predicted), 0) / IDS.length)).join(", ")} words on average.`), legend, roundsChart(log),
         table("Words solved and expected, by round", ["Round", ...IDS.flatMap(p => [`${READERS[p].short}: solved`, "expected"])],
           log.map(r => [r.round, ...IDS.flatMap(p => [`${r.personas[p].solved}${r.personas[p].gave_up ? " (gave up)" : ""}`, num(r.personas[p].predicted)])]))),
       h("section", {}, h("h2", {}, "What the maker changed"), changes(log))],
-    h("section", {}, comparison ? compared(comparison) : empty("Not tested on unseen days yet", "This part compares the first maker with the trained one on days that no round used.", "python3 -m engine compare\npython3 -m engine site")));
+    !comparison && h("section", {}, empty("Not tested on unseen days yet", "This part compares the first maker with the trained one on days that no round used.", "python3 -m engine compare\npython3 -m engine site")));
 }

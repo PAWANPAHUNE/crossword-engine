@@ -12,7 +12,7 @@ const CHOICES = [
   ["Predict each reader's score with a small statistical model", "Ask the language model how hard a word is", "A forecast built from a handful of numbers can be checked against what happened, and it learns from few games."],
   ["Lay out the grid with code", "Ask the language model to draw the grid", "Code can guarantee that all words connect and every crossing is a real word."],
   ["Never test a draft on the readers", "Try many drafts and keep the one that scores best", "That would hide whether the maker learned anything."],
-  ["Compare the first and the trained maker on new days", "Point at the five rounds alone", "News differs from day to day, so a better round may only be an easier day."],
+  ["Compare the first and the trained maker on new days", "Point at the five rounds alone", "News differs from day to day, so one good or bad round says little."],
   ["Seal the reader off from the maker", "Let the two share notes or code", "The maker may learn only from how the readers play."],
 ];
 const UNLIKE = [
