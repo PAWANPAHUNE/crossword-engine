@@ -41,7 +41,9 @@ Each command takes `--days 2026-12-21 2026-12-22 ...`, `--out FOLDER` and `--fak
 ## How a puzzle is made
 
 1. **News** (`news.py`). The New Indian Express, plus its sister site Cinema Express for entertainment. Up to 12 articles
-   per topic, dated that day in India. `robots.txt` is obeyed, one page a second, and each day is fetched once.
+   per topic, dated that day in India (the sites list by UTC day, so the end of the day before is read too). `robots.txt`
+   is obeyed, one page a second, and each day is fetched once, which takes about two minutes. A topic with fewer than 4
+   articles stops the run with a clear message.
 2. **Propose** (`creator.py`, Claude Opus 5.6). For each topic 14 answers, at least 6 of them in a headline and 6 not, each
    with up to three clues: *direct* (a definition or known fact), *headline* (leans on the headline) and *body* (needs a
    detail from the text).

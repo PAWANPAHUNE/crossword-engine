@@ -31,6 +31,7 @@ SOURCES = {
         ("hindi", "english", "tamil", "telugu", "malayalam", "kannada", "international", "ott"), "entertainment"),
 }
 MOST, LEAST, MIN_WORDS = 12, 4, 120
+VERSION = 2  # raise it when a day's news is put together in another way; days cached before that are fetched again
 IST = timezone(timedelta(hours=5, minutes=30))
 SKIP_PATH = re.compile(r"/(press-releases?|sponsored|partner-content|brand-?\w*)/")
 SKIP_TITLE = re.compile(r"\b(sponsored|advertorial|horoscope|astrology|on this day|this day in history|(gold|petrol|fuel) "
@@ -86,9 +87,14 @@ class Fetcher:
         raise NewsError(f"could not read {url}: {problem}")
 
 
-def parse_sitemap(xml: str, site: str) -> list[str]:
-    found = re.findall(r"<loc>\s*(?:<!\[CDATA\[)?\s*([^\s\]<]+)", xml)
-    urls = (quote(html.unescape(url), safe="%/:?&=#+,;@!$'()*~") for url in found)  # some links hold accented letters
+def parse_sitemap(xml: str, site: str, since: datetime | None = None) -> list[str]:
+    """Links to pages of the site; with `since`, without those that were last changed before it."""
+    urls = []
+    for block in xml.split("</url>"):
+        link = re.search(r"<loc>\s*(?:<!\[CDATA\[)?\s*([^\s\]<]+)", block)
+        changed = re.search(r"<lastmod>\s*(\d{4}-\d\d-\d\dT[\d:.]+(?:Z|[+-]\d\d:\d\d))\s*</lastmod>", block)
+        if link and not (since and changed and datetime.fromisoformat(changed[1]) < since):
+            urls.append(quote(html.unescape(link[1]), safe="%/:?&=#+,;@!$'()*~"))  # some links hold accented letters
     return [url for url in urls if url.startswith(site + "/")]
 
 
@@ -128,9 +134,13 @@ def count_topics(articles: list[Article]) -> dict[str, int]:
 
 
 def _collect(day: str, get: Callable[[str], str], log: Callable[[str], None]) -> list[Article]:
+    # The sitemaps go by UTC, so what came out before 05:30 in India is listed under the day before.
+    midnight = datetime.fromisoformat(day).replace(tzinfo=IST)
+    eve = (midnight - timedelta(days=1)).date().isoformat()
     links: dict[str, list[str]] = {}
     for site in SOURCES:
-        links[site] = list(dict.fromkeys(parse_sitemap(get(SITEMAP.format(site=site, day=day)), site)))
+        links[site] = list(dict.fromkeys(parse_sitemap(get(SITEMAP.format(site=site, day=day)), site)
+                                         + parse_sitemap(get(SITEMAP.format(site=site, day=eve)), site, midnight)))
         log(f"{day}: {len(links[site])} links on {site}; sections: "
             + ", ".join(f"{name} {n}" for name, n in Counter(map(_section, links[site])).most_common()))
     articles: list[Article] = []
@@ -172,9 +182,9 @@ def load_day(day: str, cache: Path = CACHE, get: Callable[[str], str] | None = N
     path = cache / f"{day}.json"
     if path.exists():
         cached = json.loads(path.read_text(encoding="utf-8"))
-        if isinstance(cached, dict) and cached["sources"] == list(SOURCES):
+        if isinstance(cached, dict) and cached.get("version") == VERSION:
             return cached["articles"]
-        log(f"{day} was cached from other news sites than the ones in use now; fetching it again")
+        log(f"{day} was cached in an older way; fetching it again")
     if day >= datetime.now(IST).date().isoformat():
         log(f"warning: {day} is not over in India; its cached news will be incomplete")
     articles = _collect(day, get or Fetcher().get, log)
@@ -184,7 +194,7 @@ def load_day(day: str, cache: Path = CACHE, get: Callable[[str], str] | None = N
                         + f"; each topic needs at least {LEAST}")
     cache.mkdir(parents=True, exist_ok=True)
     part = path.with_suffix(".part")
-    part.write_text(json.dumps({"sources": list(SOURCES), "articles": articles}, ensure_ascii=False, indent=1),
+    part.write_text(json.dumps({"version": VERSION, "articles": articles}, ensure_ascii=False, indent=1),
                     encoding="utf-8")
     part.replace(path)
     return articles

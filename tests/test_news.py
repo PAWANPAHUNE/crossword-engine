@@ -9,7 +9,7 @@ from urllib.error import HTTPError, URLError
 from engine import news
 
 FIXTURES = Path(__file__).parent / "fixtures"
-DAY = "2026-01-05"
+DAY, EVE = "2026-01-05", "2026-01-04"
 SITE = "https://www.newindianexpress.com"
 CINEMA = "https://www.cinemaexpress.com"
 
@@ -19,16 +19,20 @@ def page(headline, published=f"{DAY}T06:00:00Z", words=150):
     return f'<script type="application/ld+json">{json.dumps(data)}</script>'
 
 
-def site(pages, cinema={}):
-    """A get() over the made-up pages of both sites: {path: html or exception}."""
+def site(pages, cinema={}, eve={}):
+    """A get() over the made-up pages of both sites: {path: html or exception}. `eve` is in the first site's sitemap of the
+    day before: {path: (last change, html)}."""
     everything = {SITE + path: page for path, page in pages.items()} | {CINEMA + path: p for path, p in cinema.items()}
 
     def get(url):
         for home in (SITE, CINEMA):
+            if url == f"{home}/sitemap/sitemap-daily-{EVE}.xml":
+                return "".join(f"<url><loc>{SITE}{p}</loc><lastmod>{changed}</lastmod></url>" for p, (changed, _) in eve.items()
+                               if home == SITE)
             if url == f"{home}/sitemap/sitemap-daily-{DAY}.xml":
                 return "".join(f"<url><loc>{u}</loc></url>" for u in everything if u.startswith(home))
         get.pages.append(url)
-        found = everything[url]
+        found = everything.get(url) or eve[url.removeprefix(SITE)][1]
         if isinstance(found, Exception):
             raise found
         return found
@@ -139,10 +143,23 @@ class LoadDay(unittest.TestCase):
         cinema["/hindi/news/2026/Jan/05/old"] = page("Old film", published="2026-01-03T10:00:00Z")
         self.assertEqual(news.count_topics(self.load(site(pages, cinema)))["entertainment"], 4)
 
-    def test_day_cached_with_other_sources_is_fetched_again_and_says_so(self):
+    def test_early_hours_in_india_are_found_in_the_sitemap_of_the_day_before(self):
+        pages = {k: v for k, v in full_day().items() if not k.startswith("/sport")}
+        pages |= {f"/sport/2026/Jan/05/{i}": page(f"Day match {i}") for i in range(2)}
+        eve = {f"/sport/2026/Jan/04/night-{i}": (f"{EVE}T19:0{i}:00.000Z", page(f"Night match {i}", f"{EVE}T18:45:00Z"))
+               for i in range(2)}
+        eve["/sport/2026/Jan/04/changed-later"] = (f"{DAY}T03:00:00.000Z", page("Evening match", f"{EVE}T12:00:00Z"))
+        eve["/sport/2026/Jan/04/afternoon"] = (f"{EVE}T18:29:00.000Z", page("Afternoon match", f"{EVE}T10:00:00Z"))
+        get = site(pages, eve=eve)
+        found = [a["title"] for a in self.load(get) if a["topic"] == "sports"]
+        self.assertEqual(found, ["Day match 0", "Day match 1", "Night match 0", "Night match 1"])
+        self.assertFalse([u for u in get.pages if "afternoon" in u])  # cannot be from this day, so it is not even read
+
+    def test_day_cached_in_an_older_way_is_fetched_again_and_says_so(self):
         first = self.load(site(full_day()))
         path = self.dir / f"{DAY}.json"
-        for old in (first[:1], {"sources": [SITE], "articles": first[:1]}):
+        for old in (first[:1], {"sources": [SITE], "articles": first[:1]},
+                    {"version": news.VERSION - 1, "articles": first[:1]}):
             path.write_text(json.dumps(old))
             self.log.clear()
             self.assertEqual(self.load(site(full_day())), first)
