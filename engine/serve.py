@@ -3,6 +3,7 @@
 Runs started here are practice. They get a copy of the creator's state, and the result goes to a temporary folder.
 """
 import copy
+import errno
 import json
 import logging
 import tempfile
@@ -54,7 +55,7 @@ class Handler(SimpleHTTPRequestHandler):
         if not self._local():
             return
         if self.path == "/api/status":
-            self._json(200, {"live": True, "busy": self.busy.locked(), "fake": type(self.llm).__name__ == "FakeModel"})
+            self._json(200, {"live": True, "busy": self.busy.locked(), "fake": bool(getattr(self.llm, "fake", False))})
         else:
             super().do_GET()
 
@@ -121,7 +122,13 @@ def make_server(run_puzzle: Callable, state, llm, web: Path = WEB, port: int = 8
 
 
 def serve(run_puzzle: Callable, state, llm, web: Path = WEB, port: int = 8000) -> None:
-    with make_server(run_puzzle, state, llm, web, port) as server:
+    try:
+        server = make_server(run_puzzle, state, llm, web, port)
+    except OSError as error:
+        if error.errno != errno.EADDRINUSE:
+            raise
+        server = make_server(run_puzzle, state, llm, web, 0)  # another program has the port: take any free one
+    with server:
         print(f"Open http://127.0.0.1:{server.server_port} (stop with Ctrl+C)", flush=True)
         try:
             server.serve_forever()

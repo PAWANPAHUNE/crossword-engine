@@ -40,6 +40,13 @@ class SiteTest(unittest.TestCase):
         self.assertFalse((self.web / "data" / "final-1.json").exists())
         self.assertFalse((self.web / "data" / "round-2.trace.json").exists())
 
+    def test_a_run_with_the_fake_model_is_marked_as_made_up(self):
+        (self.out / "SAMPLE").unlink()
+        (self.out / "state").mkdir()
+        for fake in (True, False):
+            (self.out / "state" / "creator_v0.json").write_text(json.dumps({"fake": fake}))
+            self.assertEqual(build_site(self.out, self.web)["sample"], fake)
+
     def test_a_bad_puzzle_stops_the_build_and_keeps_the_old_site(self):
         build_site(self.out, self.web)
         path = self.out / "finals" / "final-2.json"

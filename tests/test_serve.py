@@ -5,8 +5,9 @@ import threading
 import unittest
 from http.client import HTTPConnection
 from pathlib import Path
+from unittest.mock import patch
 
-from engine.serve import make_server
+from engine.serve import make_server, serve
 
 SAMPLE = Path(__file__).parent / "fixtures" / "site_output" / "finals"
 PUZZLE = json.loads((SAMPLE / "final-1.json").read_text())
@@ -107,6 +108,13 @@ class ServeTest(unittest.TestCase):
         for s in burst:
             with s, s.makefile("rb") as answer:
                 self.assertIn(b"200", answer.readline())
+
+    def test_takes_another_port_when_this_one_is_busy(self):
+        self.start(None)
+        with patch("engine.serve.Server.serve_forever", side_effect=KeyboardInterrupt), patch("builtins.print") as said:
+            serve(None, {}, None, port=self.server.server_port)
+        self.assertRegex(said.call_args_list[0].args[0], r"^Open http://127\.0\.0\.1:\d+ ")
+        self.assertNotIn(str(self.server.server_port), said.call_args_list[0].args[0])
 
     def test_serves_the_site_on_this_computer_only(self):
         self.start(None)

@@ -20,10 +20,16 @@ def _read(path: Path) -> tuple[bytes, object]:
         raise SiteError(f"{path} is not valid JSON: {error}") from error
 
 
+def _made_up(out: Path) -> bool:
+    """The sample in tests/fixtures, or a run with the fake model. The page then says so on every screen."""
+    start = out / "state" / "creator_v0.json"
+    return (out / "SAMPLE").exists() or (start.exists() and bool(_read(start)[1].get("fake")))
+
+
 def build_site(out: Path, web: Path = WEB) -> dict:
     """Checks every file before it touches web/data/, so a bad run never replaces a good site."""
     files: dict[str, bytes] = {}
-    index = {"sample": (out / "SAMPLE").exists(), "finals": [], "rounds": [], "traces": []}
+    index = {"sample": _made_up(out), "finals": [], "rounds": [], "traces": []}
     for group, name in (("finals", "final"), ("rounds", "round")):
         found = [p for p in (out / group).glob(f"{name}-*.json") if re.fullmatch(rf"{name}-\d+", p.stem)]
         for path in sorted(found, key=lambda p: int(p.stem.split("-")[1])):

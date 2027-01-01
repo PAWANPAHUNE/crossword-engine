@@ -2,14 +2,11 @@ import { READERS, IDS, h, icon, squares, plate, strip, source, distance, day, pl
 
 const STAGES = [["news", "Reading the news"], ["candidates", "Suggesting words and clues"], ["checks", "Throwing out the bad ones"], ["layout", "Choosing the grid"], ["turn", "Three readers play"], ["result", "Counting the result"]];
 
-// The engine's events carry more or less detail; show what is there.
+// What one engine event says, in a few words.
 function detail(e) {
-  const count = v => Array.isArray(v) ? v.length : typeof v === "number" ? v : null;
-  const topics = e.topics || e.counts || e.proposed;
-  const rejected = e.rejected_by_code != null ? e.rejected_by_code + e.rejected_by_model : count(e.rejected), kept = count(e.kept ?? e.usable), considered = count(e.candidates_considered ?? e.candidates ?? e.count);
-  return e.message || [count(e.articles) != null && plural(count(e.articles), "article"),
-    topics && typeof topics === "object" && !Array.isArray(topics) && Object.entries(topics).map(([k, v]) => `${v} ${k.replaceAll("_", " ")}`).join(", "),
-    considered != null && plural(considered, "idea"), kept != null && `${kept} usable`, rejected != null && `${rejected} clues or ideas dropped`].filter(Boolean).join(", ");
+  const topics = e.proposed || e.articles;
+  return [topics && Object.entries(topics).map(([k, v]) => `${v} ${k.replaceAll("_", " ")}`).join(", "),
+    e.usable != null && `${e.usable} usable`, e.rejected_by_code != null && `${e.rejected_by_code + e.rejected_by_model} clues or ideas dropped`].filter(Boolean).join(", ");
 }
 
 async function* events(response) {
