@@ -71,29 +71,40 @@ def _fit(answer: str, direction: str, row: int, col: int, letters: dict, used: s
     dr, dc = STEP[direction]
     if (row - dr, col - dc) in letters or (row + len(answer) * dr, col + len(answer) * dc) in letters:
         return 0
-    crossed = 0
-    for (r, c), letter in zip(_cells(answer, direction, row, col), answer):
-        if (r, c) in letters:
-            if letters[r, c] != letter or (r, c, direction) in used:
+    crossed, r, c = 0, row, col
+    for letter in answer:
+        there = letters.get((r, c))
+        if there is not None:
+            if there != letter or (r, c, direction) in used:
                 return 0
             crossed += 1
         elif (r + dc, c + dr) in letters or (r - dc, c - dr) in letters:  # would touch a parallel word
             return 0
+        r += dr
+        c += dc
     return crossed
 
 
 def _options(pool: list[str], letters: dict, used: set) -> tuple[list[Placed], list[int]]:
     rows, cols = [r for r, _ in letters], [c for _, c in letters]
     top, bottom, left, right = min(rows), max(rows), min(cols), max(cols)
+    # A letter can only be crossed in the direction that no word runs through it yet.
+    free = [(r, c, letter, d) for (r, c), letter in letters.items() for d in STEP if (r, c, d) not in used]
     options, weights = [], []
     for answer in pool:
-        places = {(d, r - i * dr, c - i * dc) for (r, c), letter in letters.items() for i, own in enumerate(answer)
-                  if own == letter for d, (dr, dc) in STEP.items()}
-        for direction, row, col in sorted(places):
-            dr, dc = STEP[direction]
-            reach = len(answer) - 1
-            if max(bottom, row + reach * dr) - min(top, row) >= SIZE or max(right, col + reach * dc) - min(left, col) >= SIZE:
+        reach = len(answer) - 1
+        places = set()
+        for r, c, letter, direction in free:
+            if letter not in answer:
                 continue
+            for i, own in enumerate(answer):
+                if own == letter:
+                    row, col = (r, c - i) if direction == "across" else (r - i, c)
+                    # The whole layout has to stay inside 9x9.
+                    if (bottom - row < SIZE and right - col < SIZE
+                            and (col + reach - left < SIZE if direction == "across" else row + reach - top < SIZE)):
+                        places.add((direction, row, col))
+        for direction, row, col in sorted(places):
             if crossed := _fit(answer, direction, row, col, letters, used):
                 options.append((answer, direction, row, col))
                 weights.append(8 ** (crossed - 1))  # prefer words that cross more than one other

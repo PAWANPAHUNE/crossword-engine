@@ -11,6 +11,7 @@ from engine import news
 FIXTURES = Path(__file__).parent / "fixtures"
 DAY = "2026-01-05"
 SITE = "https://www.newindianexpress.com"
+CINEMA = "https://www.cinemaexpress.com"
 
 
 def page(headline, published=f"{DAY}T06:00:00Z", words=150):
@@ -18,15 +19,16 @@ def page(headline, published=f"{DAY}T06:00:00Z", words=150):
     return f'<script type="application/ld+json">{json.dumps(data)}</script>'
 
 
-def site(pages):
-    """A get() over made-up pages: {path: html or exception}."""
-    urls = "".join(f"<url><loc>{SITE}{path}</loc></url>" for path in pages)
+def site(pages, cinema={}):
+    """A get() over the made-up pages of both sites: {path: html or exception}."""
+    everything = {SITE + path: page for path, page in pages.items()} | {CINEMA + path: p for path, p in cinema.items()}
 
     def get(url):
-        if url == news.SITEMAP.format(day=DAY):
-            return f"<urlset>{urls}</urlset>"
+        for home in (SITE, CINEMA):
+            if url == f"{home}/sitemap/sitemap-daily-{DAY}.xml":
+                return "".join(f"<url><loc>{u}</loc></url>" for u in everything if u.startswith(home))
         get.pages.append(url)
-        found = pages[url.removeprefix(SITE)]
+        found = everything[url]
         if isinstance(found, Exception):
             raise found
         return found
@@ -43,7 +45,7 @@ def full_day(n=5, **extra):
 
 class Parsing(unittest.TestCase):
     def test_sitemap_reads_cdata_and_ignores_images_and_other_sites(self):
-        urls = news.parse_sitemap((FIXTURES / "sitemap.xml").read_text())
+        urls = news.parse_sitemap((FIXTURES / "sitemap.xml").read_text(), SITE)
         self.assertEqual(urls, [
             f"{SITE}/sport/cricket/2026/Jan/05/harbour-town-win",
             f"{SITE}/states/kerala/2026/Jan/05/skipped-section",
@@ -52,7 +54,7 @@ class Parsing(unittest.TestCase):
         ])
 
     def test_accented_link_is_made_safe_to_request(self):
-        self.assertEqual(news.parse_sitemap(f"<loc>{SITE}/india/caf\u00e9-50%25-off</loc>"),
+        self.assertEqual(news.parse_sitemap(f"<loc>{SITE}/india/caf\u00e9-50%25-off</loc>", SITE),
                          [f"{SITE}/india/caf%C3%A9-50%25-off"])
 
     def test_article_is_cleaned_and_dated_in_ist(self):
@@ -121,6 +123,31 @@ class LoadDay(unittest.TestCase):
 
         self.assertEqual(self.load(no_network), first)
 
+    def test_cinema_express_fills_entertainment_up_to_the_cap_after_the_first_source(self):
+        cinema = {f"/{s}/news/2026/Jan/05/{s}-{i}": page(f"{s} film {i}") for s in ("tamil", "english") for i in range(9)}
+        articles = self.load(site(full_day(5), cinema))
+        urls = [a["url"] for a in articles if a["topic"] == "entertainment"]
+        self.assertEqual(len(urls), 12)
+        self.assertTrue(all(u.startswith(SITE) for u in urls[:5]))
+        self.assertTrue(all(u.startswith(CINEMA) for u in urls[5:]))
+        self.assertEqual({u.split("/")[3] for u in urls[5:]}, {"tamil", "english"})
+        self.assertFalse([a for a in articles if a["topic"] != "entertainment" and a["url"].startswith(CINEMA)])
+
+    def test_cinema_express_alone_is_enough_entertainment(self):
+        pages = {k: v for k, v in full_day().items() if not k.startswith("/entertainment")}
+        cinema = {f"/hindi/news/2026/Jan/05/{i}": page(f"Film {i}") for i in range(4)}
+        cinema["/hindi/news/2026/Jan/05/old"] = page("Old film", published="2026-01-03T10:00:00Z")
+        self.assertEqual(news.count_topics(self.load(site(pages, cinema)))["entertainment"], 4)
+
+    def test_day_cached_with_other_sources_is_fetched_again_and_says_so(self):
+        first = self.load(site(full_day()))
+        path = self.dir / f"{DAY}.json"
+        for old in (first[:1], {"sources": [SITE], "articles": first[:1]}):
+            path.write_text(json.dumps(old))
+            self.log.clear()
+            self.assertEqual(self.load(site(full_day())), first)
+            self.assertTrue([line for line in self.log if "fetching it again" in line])
+
     def test_bad_date_is_refused(self):
         with self.assertRaises(ValueError):
             news.load_day("../secret", self.dir, site({}), self.log.append)
@@ -147,6 +174,13 @@ class Fetching(unittest.TestCase):
         self.assertEqual({r.get_header("User-agent") for r in self.requests},
                          {"dubdub-crossword-assignment (student project)"})
         self.assertEqual(self.sleeps, [1, 1])
+
+    def test_reads_the_robots_file_of_each_site(self):
+        get = self.fetcher("one", "User-agent: *\nDisallow: /\n").get
+        get(SITE + "/a")
+        with self.assertRaisesRegex(news.NewsError, "robots.txt"):
+            get(CINEMA + "/b")
+        self.assertEqual([r.full_url for r in self.requests], [SITE + "/robots.txt", SITE + "/a", CINEMA + "/robots.txt"])
 
     def test_refuses_when_any_agent_is_disallowed(self):
         for agent in ("ClaudeBot", "Claude-User", "*"):

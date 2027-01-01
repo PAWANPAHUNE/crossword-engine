@@ -2,6 +2,7 @@
 import re
 import unicodedata
 from collections.abc import Iterable
+from difflib import SequenceMatcher
 
 from engine.news import Article
 
@@ -38,12 +39,20 @@ def clue_problem(answer: str, clue: object) -> str | None:
     """Why this clue cannot be used, or None."""
     if not isinstance(clue, str) or not clue.strip():
         return "clue is empty"
+    if "__" in clue:
+        return "clue is a sentence with a blank"
     if answer.lower() in re.sub(r"[^a-z]", "", clue.lower()):  # the rule in check_puzzle.py
         return "clue contains the answer"
     for word in re.findall(r"[A-Z]+", _plain(clue).upper()):
         if (len(word) >= 4 and word in answer) or _stem(word) == _stem(answer):
             return f"clue uses a form of the answer: {word}"
     return None
+
+
+def _copies(clue: str, source: str) -> bool:
+    """Is the clue just the source sentence with a word or two changed?"""
+    mine, theirs = (re.findall(r"[a-z0-9']+", _plain(text).lower()) for text in (clue, source))
+    return SequenceMatcher(None, mine, theirs, autojunk=False).ratio() > 0.75
 
 
 def _problem(item: dict, articles: dict[str, Article]) -> str | None:
@@ -64,35 +73,38 @@ def _problem(item: dict, articles: dict[str, Article]) -> str | None:
     return None
 
 
-def usable_candidates(items: Iterable[object], articles: Iterable[Article]) -> tuple[list[dict], list[str]]:
-    """Returns (kept, reasons for everything dropped).
+def usable_candidates(items: Iterable[object], articles: Iterable[Article]) -> tuple[list[dict], list[dict[str, str]]]:
+    """Returns (kept, dropped). Everything dropped, a whole candidate or one clue, is {answer, reason}.
 
     A kept candidate has only its usable clues, plus topic, length and answer_in_headline worked out here.
     """
     by_id = {a["id"]: a for a in articles}
     kept: dict[str, dict] = {}
-    dropped: list[str] = []
+    dropped: list[dict[str, str]] = []
     for item in items:
         if not isinstance(item, dict):
-            dropped.append("candidate is not an object")
+            dropped.append({"answer": "", "reason": "candidate is not an object"})
             continue
         answer = item.get("answer")
+        name = str(answer or "")
         problem = _problem(item, by_id) or ("answer is already used" if answer in kept else None)
         if problem:
-            dropped.append(f"{answer}: {problem}")
+            dropped.append({"answer": name, "reason": problem})
             continue
+        article = by_id[item["article_id"]]
         clues = []
         for clue in item["clues"] if isinstance(item.get("clues"), list) else []:
             style, text = (clue.get("style"), clue.get("text")) if isinstance(clue, dict) else (None, None)
             bad = clue_problem(answer, text) if style in STYLES else "unknown clue style"
+            if not bad and (_copies(text, article["title"]) or _copies(text, item["evidence"])):
+                bad = "clue copies the article"
             if bad:
-                dropped.append(f"{answer}: {bad}")
+                dropped.append({"answer": name, "reason": bad})
             else:
                 clues.append({"style": style, "text": text.strip()})
         if not clues:
-            dropped.append(f"{answer}: no usable clue")
+            dropped.append({"answer": name, "reason": "no usable clue"})
             continue
-        article = by_id[item["article_id"]]
         kept[answer] = {"answer": answer, "article_id": article["id"], "evidence": item["evidence"], "clues": clues,
                         "topic": article["topic"], "length": len(answer),
                         "answer_in_headline": answer_in_text(answer, article["title"])}

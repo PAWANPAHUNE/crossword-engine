@@ -1,4 +1,4 @@
-"""One day's news from The New Indian Express: `python3 -m engine.news 2026-12-14`."""
+"""One day's news from The New Indian Express and Cinema Express: `python3 -m engine.news 2026-12-15`."""
 import html
 import json
 import re
@@ -16,15 +16,19 @@ from urllib.parse import quote, urlsplit
 from urllib.request import Request, urlopen
 from urllib.robotparser import RobotFileParser
 
-SITE = "https://www.newindianexpress.com"
-SITEMAP = SITE + "/sitemap/sitemap-daily-{day}.xml"
+SITEMAP = "{site}/sitemap/sitemap-daily-{day}.xml"
 USER_AGENT = "dubdub-crossword-assignment (student project)"
 ROBOT_NAMES = ("ClaudeBot", "Claude-User", "*")
 CACHE = Path(__file__).parent.parent / "data" / "news"
-TOPICS = {
-    "sport": "sports", "cricket": "sports",
-    "entertainment": "entertainment",
-    "india": "current_affairs", "nation": "current_affairs", "business": "current_affairs", "world": "current_affairs",
+TOPICS = ("sports", "entertainment", "current_affairs")
+# Site -> its sections (first part of the path) -> topic. Sections that are not here are skipped. The order of the
+# sites counts: a later one only fills what the earlier ones leave open.
+SOURCES = {
+    "https://www.newindianexpress.com": {
+        "sport": "sports", "cricket": "sports", "entertainment": "entertainment", "india": "current_affairs",
+        "nation": "current_affairs", "business": "current_affairs", "world": "current_affairs"},
+    "https://www.cinemaexpress.com": dict.fromkeys(
+        ("hindi", "english", "tamil", "telugu", "malayalam", "kannada", "international", "ott"), "entertainment"),
 }
 MOST, LEAST, MIN_WORDS = 12, 4, 120
 IST = timezone(timedelta(hours=5, minutes=30))
@@ -52,16 +56,17 @@ class Fetcher:
 
     def __init__(self, open_: Callable = urlopen, sleep: Callable[[float], None] = time.sleep):
         self._open, self._sleep = open_, sleep
-        self._robots: RobotFileParser | None = None
+        self._robots: dict[str, RobotFileParser] = {}
         self._started = False
 
     def get(self, url: str) -> str:
-        if self._robots is None:
+        site = "{0.scheme}://{0.netloc}".format(urlsplit(url))
+        if site not in self._robots:
             robots = RobotFileParser()
-            robots.parse(self._request(SITE + "/robots.txt").splitlines())
-            self._robots = robots
+            robots.parse(self._request(site + "/robots.txt").splitlines())
+            self._robots[site] = robots
         for name in ROBOT_NAMES:
-            if not self._robots.can_fetch(name, url):
+            if not self._robots[site].can_fetch(name, url):
                 raise NewsError(f"robots.txt does not allow {name} to read {url}")
         return self._request(url)
 
@@ -81,10 +86,10 @@ class Fetcher:
         raise NewsError(f"could not read {url}: {problem}")
 
 
-def parse_sitemap(xml: str) -> list[str]:
+def parse_sitemap(xml: str, site: str) -> list[str]:
     found = re.findall(r"<loc>\s*(?:<!\[CDATA\[)?\s*([^\s\]<]+)", xml)
     urls = (quote(html.unescape(url), safe="%/:?&=#+,;@!$'()*~") for url in found)  # some links hold accented letters
-    return [url for url in urls if url.startswith(SITE + "/")]
+    return [url for url in urls if url.startswith(site + "/")]
 
 
 def _clean(text: str) -> str:
@@ -119,19 +124,23 @@ def _section(url: str) -> str:
 
 
 def count_topics(articles: list[Article]) -> dict[str, int]:
-    return {topic: sum(a["topic"] == topic for a in articles) for topic in dict.fromkeys(TOPICS.values())}
+    return {topic: sum(a["topic"] == topic for a in articles) for topic in TOPICS}
 
 
 def _collect(day: str, get: Callable[[str], str], log: Callable[[str], None]) -> list[Article]:
-    urls = list(dict.fromkeys(parse_sitemap(get(SITEMAP.format(day=day)))))
-    log(f"{day}: {len(urls)} links; sections: "
-        + ", ".join(f"{name} {n}" for name, n in Counter(map(_section, urls)).most_common()))
+    links: dict[str, list[str]] = {}
+    for site in SOURCES:
+        links[site] = list(dict.fromkeys(parse_sitemap(get(SITEMAP.format(site=site, day=day)), site)))
+        log(f"{day}: {len(links[site])} links on {site}; sections: "
+            + ", ".join(f"{name} {n}" for name, n in Counter(map(_section, links[site])).most_common()))
     articles: list[Article] = []
     titles: set[str] = set()
-    for topic in dict.fromkeys(TOPICS.values()):
-        # Take turns between sections, so that one busy section does not fill the topic.
-        sections = [[u for u in urls if _section(u) == name] for name, t in TOPICS.items() if t == topic]
-        queue = [u for turn in zip_longest(*sections) for u in turn if u]
+    for topic in TOPICS:
+        queue: list[str] = []
+        for site, topic_of in SOURCES.items():
+            # Take turns between sections, so that one busy section does not fill the topic.
+            sections = [[u for u in links[site] if _section(u) == name] for name, t in topic_of.items() if t == topic]
+            queue += [u for turn in zip_longest(*sections) for u in turn if u]
         kept = 0
         for url in queue:
             if kept == MOST:
@@ -162,7 +171,10 @@ def load_day(day: str, cache: Path = CACHE, get: Callable[[str], str] | None = N
     day = date.fromisoformat(day).isoformat()
     path = cache / f"{day}.json"
     if path.exists():
-        return json.loads(path.read_text(encoding="utf-8"))
+        cached = json.loads(path.read_text(encoding="utf-8"))
+        if isinstance(cached, dict) and cached["sources"] == list(SOURCES):
+            return cached["articles"]
+        log(f"{day} was cached from other news sites than the ones in use now; fetching it again")
     if day >= datetime.now(IST).date().isoformat():
         log(f"warning: {day} is not over in India; its cached news will be incomplete")
     articles = _collect(day, get or Fetcher().get, log)
@@ -172,7 +184,8 @@ def load_day(day: str, cache: Path = CACHE, get: Callable[[str], str] | None = N
                         + f"; each topic needs at least {LEAST}")
     cache.mkdir(parents=True, exist_ok=True)
     part = path.with_suffix(".part")
-    part.write_text(json.dumps(articles, ensure_ascii=False, indent=1), encoding="utf-8")
+    part.write_text(json.dumps({"sources": list(SOURCES), "articles": articles}, ensure_ascii=False, indent=1),
+                    encoding="utf-8")
     part.replace(path)
     return articles
 

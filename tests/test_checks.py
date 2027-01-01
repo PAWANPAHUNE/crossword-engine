@@ -74,7 +74,7 @@ class UsableCandidates(unittest.TestCase):
                 item = candidate() | changes
                 kept, dropped = checks.usable_candidates([item], [ARTICLE])
                 self.assertEqual(kept, [])
-                self.assertIn(reason, dropped[-1])
+                self.assertIn(reason, dropped[-1]["reason"])
 
     def test_only_the_bad_clue_is_dropped(self):
         clues = [{"style": "direct", "text": "Two wickets make a pitch"}, {"style": "body", "text": "Moss took the last one"}]
@@ -84,7 +84,18 @@ class UsableCandidates(unittest.TestCase):
 
     def test_repeated_answer_and_non_dict_are_dropped(self):
         kept, dropped = checks.usable_candidates([candidate(), candidate(), "junk"], [ARTICLE])
-        self.assertEqual((len(kept), len(dropped)), (1, 2))
+        self.assertEqual(len(kept), 1)
+        self.assertEqual(dropped, [{"answer": "WICKET", "reason": "answer is already used"},
+                                   {"answer": "", "reason": "candidate is not an object"}])
+
+    def test_headline_or_quote_with_a_hole_in_it_is_no_clue(self):
+        for text in ("Harbour Town's late ___ stuns New Delhi", "Harbour Town's late something stuns New Delhi",
+                     "Ira Moss took the final one in New Delhi", "Final ____ of the day"):
+            kept, dropped = self.one(clues=[{"style": "headline", "text": text}])
+            self.assertEqual(kept, [], text)
+            self.assertRegex(dropped[0]["reason"], "copies|blank")
+        kept, _ = self.one(clues=[{"style": "headline", "text": "It fell late, to the shock of New Delhi"}])
+        self.assertEqual(len(kept), 1)
 
 
 if __name__ == "__main__":

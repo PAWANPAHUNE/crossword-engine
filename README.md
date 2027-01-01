@@ -1,39 +1,120 @@
-# News crossword engine
+# News crossword engine that learns
 
-Python 3.12, standard library only. Run everything from this folder.
+Two agents. The **creator** turns one day's news into a 9x9 crossword of 8 connected words. The **player** solves it as
+three personas who read different parts of the news. After every puzzle the creator looks at how they did and changes
+itself, so that each of them solves 5 or 6 of the 8 words. Nobody steps in between rounds.
+
+## Set up
+
+- Python 3.12. No packages to install.
+- For real runs: [Claude Code](https://claude.com/claude-code), installed and signed in, with its program on the `PATH`.
+  To use another sign-in folder, set `CROSSWORD_CLAUDE_CONFIG_DIR`.
+
+Run everything from this folder.
+
+## Commands
 
 ```
-python3 -m unittest discover -s tests          # tests, no network
-python3 -m engine.news 2026-12-31              # fetch one day's news into data/news/ (not in Git)
+python3 -m engine rounds       # learn: 5 rounds on 21-25 Dec 2026
+python3 -m engine compare      # first creator against the last, on 26-28 Dec, which neither has seen
+python3 -m engine finals       # the 3 puzzles of the trained creator, 29-31 Dec
+python3 check_puzzle.py output/finals/final-?.json
+
+python3 -m unittest discover -s tests        # no network, no model
 ```
 
-## Building blocks
+Each command takes `--days 2026-12-21 2026-12-22 ...`, `--out FOLDER` and `--fake`.
 
-News comes from The New Indian Express. `robots.txt` is checked first and pages are read one at a time,
-a second apart. A day is fetched once and then read from the cache.
+- `--fake` uses made-up news and a stand-in model. It is offline, free and quick, and writes to `output-fake/` unless you
+  name a folder. It shows that the loop works, not how good the creator is; the reports say so at the top.
+- **Stopped?** Give the same command again. Finished puzzles are never made or played again, and every model answer is
+  kept in `data/cache/`. At a usage limit the run waits and tries again every 10 minutes.
+- A folder holds one run. Other days, another kind of model or a changed player are refused instead of mixed in.
+
+| Written to `output/` | What it is |
+| --- | --- |
+| `improvement_log.md`, `.json` | one entry per round: solves, expected solves, what the creator changed and why |
+| `rounds/`, `finals/` | the puzzles with all three plays, and beside each a `.trace.json` with every step |
+| `compare/comparison.md`, `.json` | the first creator (v0) against the last (v5) |
+| `state/creator_v0.json` to `creator_v5.json` | everything the creator knows after each round |
+
+## How a puzzle is made
+
+1. **News** (`news.py`). The New Indian Express, plus its sister site Cinema Express for entertainment. Up to 12 articles
+   per topic, dated that day in India. `robots.txt` is obeyed, one page a second, and each day is fetched once.
+2. **Propose** (`creator.py`, Claude Opus 5.6). For each topic 14 answers, at least 6 of them in a headline and 6 not, each
+   with up to three clues: *direct* (a definition or known fact), *headline* (leans on the headline) and *body* (needs a
+   detail from the text).
+3. **Check by code** (`checks.py`). The quote is really in the article, the answer is really in the quote, and the clue
+   does not hold the answer, a related word, a blank or a copy of the headline.
+4. **Check by model** (Opus). Is each clue true, fair, clear and in good taste? It is told not to judge difficulty. No
+   draft is ever shown to the player.
+5. **Choose** (`grid.py`, `learner.py`). Up to 200 valid grids are built and the one with the best expected result is
+   kept. Always: one word per article, every topic, at least 2 answers in their headline and 2 not, at least 2 clue
+   styles, and no clue that names another answer of the grid.
+
+## How it learns
+
+Only from how the player played. `learner.py` and `creator.py` never read the player's prompts or what it reads.
+
+- **Numbers.** A logistic regression of "will this persona solve this word?". It looks at the persona, whether the word is
+  from their own topic, whether the answer stands in its headline, the clue style, the length and the crossings. It starts
+  at 70% for everything, and is fitted again on all plays after each round. From it comes each persona's chance of solving
+  exactly 5 or 6 words of a grid, and the creator takes the grid and clues where the three chances add up highest.
+  Variety, crossings and lively clues count only a little, to decide between grids that are nearly as good.
+- **Words.** After each round Opus reads the answers, clues and wrong guesses and rewrites a list of at most 8 lessons,
+  each with its evidence. They go into the next *propose* prompt.
+- **Is it real?** The log puts the expected solves next to the actual ones. `compare` lets v0 and v5 make puzzles from the
+  same unseen days, plays each 3 times per persona, and states how small the sample is.
+
+Known limits of the numbers:
+
+- Words are treated as independent, though one solved word gives letters to the next.
+- A word that a persona never got to, because it gave up, is not counted. Those tend to be the hard ones, so the expected
+  solves are probably a little too high for a persona that often gives up.
+
+## The player
+
+`player.py`, Claude Haiku 5.5: one fixed prompt per persona, one new call per turn, with no tools, files or memory. It gets
+every headline, and the first 600 words of the articles in its own topic, put together from the day's news without looking
+at the puzzle. After that come the clues, lengths, known letters and its own wrong guesses: never an answer, a source or a
+hint about which articles were used. A missed word can be tried again only when a crossing gives it a new letter. A hash of
+its model, prompts and rules is in every log entry, and a run stops if it changes.
+
+## What a run costs in model calls
+
+Counted from a `--fake` run. The stand-in rarely gets a second try at a word, so expect more player calls with the real
+model.
+
+| | Opus 5.6 | Haiku 5.5 (the player) |
+| --- | --- | --- |
+| One round | 5: three to propose, one to check, one for the lessons | 22 to 24, one per turn |
+| `rounds` (5 puzzles) | 25 | 117 |
+| `compare` (6 puzzles, 18 times three plays) | 24 | 411 |
+| `finals` (3 puzzles) | 12 | 72 |
+
+If the first answers give no valid grid, that puzzle takes 4 more Opus calls. A player call is roughly 5,000 to 10,000
+tokens, nearly all of it the news it reads. Every command prints its calls and tokens at the end.
+
+## For other code
 
 ```python
-# engine/news.py
-load_day(day, cache=CACHE, get=None, log=print) -> list[Article]
-    # Article: {id, title, url, published_date, topic, body}; ids look like "sports-3"
-    # raises NewsError when a topic has fewer than 4 articles
-count_topics(articles) -> dict[str, int]
+from engine.run import run_puzzle
+from engine.llm import ClaudeCLI, FakeModel
+from engine.learner import new_state            # or json.load of output/state/creator_v5.json
 
-# engine/checks.py
-usable_candidates(items, articles) -> (kept, dropped_reasons)
-    # item: {answer, article_id, evidence, clues: [{style, text}]}, straight from the model
-    # kept: the same with only its usable clues, plus topic, length, answer_in_headline
-answer_in_text(answer, text) -> bool
-clue_problem(answer, clue) -> str | None
-
-# engine/grid.py
-find_layouts(answers, count=200, seed=0, attempts=5000, article_of=None, accept=...) -> list[Layout]
-    # article_of: {answer: article_id}, at most one word per article
-    # accept(frozenset of the 8 answers) -> bool, for rules about the mix (topics, headline or not)
-    # Layout: .grid (9 strings), .slots (id, direction, row, col, answer); row and col count from 1
-    # may return fewer than `count`, or none
-crossings(layout) -> dict[answer, int]
-make_puzzle(layout, puzzle_id, news_date, details, plays=None) -> dict
-    # details[answer]: {clue, topic, source}; source may be the Article itself
-    # raises ValueError when check_puzzle.py objects; without plays it uses empty placeholder plays
+puzzle, trace = run_puzzle("2026-12-31", new_state([]), FakeModel(), "live-1", on_event=print)
 ```
+
+It writes no puzzle file and learns nothing. `on_event` gets these, in this order; nothing before the first `turn` holds
+an answer:
+
+| `type` | Other fields |
+| --- | --- |
+| `news` | `news_date`, `articles` {topic: number} |
+| `candidates` | `proposed` {topic: number} |
+| `checks` | `usable`, `rejected_by_code`, `rejected_by_model` (`candidates` and `checks` come again after a second request) |
+| `layout` | `grid` (9 strings, `.` for a letter, `#` for empty), `words` [{id, direction, row, col, length, clue}] |
+| `turn` | `persona`, `word`, `pattern_before`, `guess`, `correct`, `miss_streak` |
+| `result` | `persona`, `words_solved`, `gave_up` |
+| `learn` | `round`, `version`, `weight_changes`, `lessons_added`, `lessons_removed` (only from `rounds`) |
